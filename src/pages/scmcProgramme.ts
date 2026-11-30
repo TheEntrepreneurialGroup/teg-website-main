@@ -1,6 +1,6 @@
 /**
  * Programme of the Supply Chain Management Conference, 8 December 2026,
- * from "Agenda überarbeitet" (DOCX, 26 Nov 2026, second revision). Sessions carry speakers and an
+ * from the final agenda in Notion (as of 28 Nov 2026, 18:00). Sessions carry speakers and an
  * abstract; logistics items (check-in, breaks, lunch) stay one quiet line.
  */
 import type { PageLang } from "../i18n/pageLang";
@@ -84,6 +84,19 @@ const lustig: ProgrammeSpeaker = {
 const kroeber: ProgrammeSpeaker = {
   name: "Jochen Kröber",
   role: same("Partner, Horváth – Head of SCM & Production"),
+};
+
+const liao: ProgrammeSpeaker = {
+  name: "Yuhui Liao",
+  role: {
+    de: "Rechtsanwalt; Partner, Shaohe Law Firm",
+    en: "Lawyer; Partner, Shaohe Law Firm",
+  },
+};
+
+const kaddour: ProgrammeSpeaker = {
+  name: "Ahmed Kaddour",
+  role: same("Product Manager, Litigo Solutions"),
 };
 
 const schueller: ProgrammeSpeaker = {
@@ -171,10 +184,7 @@ export const programme: ProgrammeItem[] = [
       },
       { name: "Dr. Stefan Kluge", role: same("VP Operations, ams Osram") },
     ],
-    moderator: {
-      name: "Ahmed Kaddour",
-      role: same("Product Manager, Litigo Solutions"),
-    },
+    moderator: kaddour,
     abstract: {
       de: "Von der Ausführung zur Steuerung: Wie Automatisierung Rollen verändert und Constraint Ownership, Governance und klare Accountability zur Grundlage resilienter Supply Chains macht.",
       en: "From execution to control: how automation changes roles and makes constraint ownership, governance and clear accountability the foundation of resilient supply chains.",
@@ -190,7 +200,7 @@ export const programme: ProgrammeItem[] = [
     quiet: true,
   },
   {
-    time: "13:30–15:00",
+    time: "13:30–14:30",
     kind: { de: "Kurz-Impulse", en: "Short talks" },
     title: same("Industry Briefings"),
     abstract: {
@@ -218,23 +228,11 @@ export const programme: ProgrammeItem[] = [
           role: same("Lead Climate Risk Solutions, Swiss Re"),
         },
       },
-      // Open, still to be filled by an industry.
-      null,
-      // By country and trade.
+      // By country and trade. Liao comes last and leads into the legal panel.
       {
         startsGroup: true,
         industry: { de: "Zoll", en: "Customs" },
         speaker: schueller,
-      },
-      {
-        industry: {
-          de: "Chinesische Exportkontrollen",
-          en: "Chinese export controls",
-        },
-        speaker: {
-          name: "Yuhui Liao",
-          role: { de: "Rechtsanwalt", en: "Lawyer" },
-        },
       },
       {
         industry: {
@@ -246,24 +244,56 @@ export const programme: ProgrammeItem[] = [
           role: same("Head, German Office, Polish Investment & Trade Agency"),
         },
       },
-      // Speaker still open; HKETO expected.
+      // Working title; topic and role still to be confirmed.
       {
         industry: {
-          de: "Handel Deutschland–Hongkong",
-          en: "Germany–Hong Kong trade",
+          de: "Tochtergesellschaften in China",
+          en: "Subsidiaries in China",
         },
-        note: {
-          de: "Voraussichtlich Hong Kong Economic and Trade Office (HKETO)",
-          en: "Expected: Hong Kong Economic and Trade Office (HKETO)",
+        // The guest shares the slot; the briefing row shows one name.
+        speaker: {
+          name: "Christoph Hezel",
+          role: {
+            de: "Taylor Wessing; mit Dr. Joachim Glatter, DCJV",
+            en: "Taylor Wessing; with Dr. Joachim Glatter, DCJV",
+          },
         },
       },
-      // Two more slots for the extra half hour.
-      null,
-      null,
+      {
+        industry: {
+          de: "Chinesische Exportkontrollen",
+          en: "Chinese export controls",
+        },
+        speaker: liao,
+      },
     ],
   },
   {
-    time: "15:05–15:50",
+    time: "14:35–15:05",
+    kind: { de: "Rechtspanel", en: "Legal panel" },
+    title: {
+      de: "Lieferketten im Konflikt: Lieferketten-Compliance im Spannungsfeld zwischen EU, USA und China",
+      en: "Supply chains in conflict: supply chain compliance between the EU, the US and China",
+    },
+    speakers: [
+      {
+        name: "Dr. Mansur Pour Rafsendjani",
+        role: same("Partner, Noerr"),
+      },
+      {
+        name: "Dr. Julia Pfeil",
+        role: { de: "Partnerin, Dentons", en: "Partner, Dentons" },
+      },
+      liao,
+    ],
+    moderator: kaddour,
+    abstract: {
+      de: "Drei kurze Statements aus europäischer, amerikanischer und chinesischer Sicht, danach Diskussion: Lieferkettengesetze, Exportkontrolle und was sie für das Sourcing bedeuten.",
+      en: "Three short statements from the European, American and Chinese perspective, followed by discussion: supply chain legislation, export controls and what they mean for sourcing.",
+    },
+  },
+  {
+    time: "15:10–15:55",
     kind: PANEL,
     title: {
       de: "Lizenz statt Lieferung? Chinas Exportkontrollen, Rare-Earth-Abhängigkeit und die Frage nach dem richtigen Zulieferer",
@@ -295,7 +325,7 @@ export const programme: ProgrammeItem[] = [
     },
   },
   {
-    time: "15:50–16:10",
+    time: "15:55–16:10",
     kind: BREAK,
     title: {
       de: "Nachmittagssnack und Kaffee",
@@ -329,10 +359,10 @@ export const programme: ProgrammeItem[] = [
       en: "Climate change, supply risks, cost pressure, digitalisation and shifting consumer preferences challenge the industry hard. Innovation in raw-material supply, production and sustainability, and turning the brewery into a flexible bioprocess platform, make the supply chain the decisive factor for success.",
     },
   },
-  // PwC Legal possibly joins; not listed until confirmed.
+  // Dr. Marc Ruttloff (Gleiss Lutz) possibly joins; not listed until confirmed.
   {
     time: "17:10–17:50",
-    kind: PANEL,
+    kind: { de: "Impuls und Podium", en: "Opening talk and panel" },
     title: {
       de: "Resilienz statt Verlagerung: Wie Zoll- und Handelsabkommen Lieferketten im US-China-Konflikt krisenfest machen",
       en: "Resilience instead of relocation: how customs and trade agreements make supply chains crisis-proof in the US–China conflict",
@@ -346,6 +376,7 @@ export const programme: ProgrammeItem[] = [
           en: "Director General, Taipei Representative Office in Munich",
         },
       },
+      { name: "Alexander Friedrich", role: same("PwC Legal") },
     ],
     abstract: {
       de: "Ob „China+1“, Vietnam oder Indien: Wie wird das resilient?",
