@@ -156,6 +156,26 @@
   object-fit: cover;
   object-position: 50% 35%;
 }
+/* About cover, wide screens: the panel's edge bows 2px towards the photo
+   and casts a faint shadow, about 3px wide, onto it (see CoverEdge in
+   About.tsx). Narrow screens carry no such edge. */
+.ev.landing .cover .cover-edge {
+  display: none;
+}
+@media (min-width: 961px) {
+  .ev.landing.about .cover .cover-edge {
+    display: block;
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    width: 6px;
+    height: 100%;
+    overflow: visible;
+    fill: var(--stage);
+    filter: drop-shadow(1px 0 1.5px rgb(0 0 0 / 0.45));
+  }
+}
 /* Narrow screens: the photo opens the page at full width and the black
    text panel rises over its lower edge (the Selection move), so the
    photo is the first thing seen instead of following a long text. */

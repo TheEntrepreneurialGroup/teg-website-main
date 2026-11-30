@@ -16,6 +16,29 @@ import { PageLang, useLocalizePath, usePageLang } from "../i18n/pageLang";
 import { OrganisationSchema } from "../seo/EventSchema";
 import { localize as localizeText, upcomingConferences } from "./eventsData";
 
+/* Edge between the cover panel and the photo, wide screens only: the
+   panel's edge bows 2px towards the photo and casts a faint shadow onto
+   it (the shadow is set in landing.css). Drawn in a 6 x 100 box stretched
+   to the photo's height (x is in px); the shape is a sliver of panel
+   colour, 1.5px wide at the ends so the shadow has something to fall
+   from over the whole height. Narrow screens carry no such edge. (Red
+   and gold stripes along this edge were tried and dropped.) */
+const COVER_EDGE = `M0 0L${Array.from({ length: 51 }, (_, i) => {
+  const t = i / 50;
+  return `${(1.5 + 8 * t * (1 - t)).toFixed(2)} ${(t * 100).toFixed(0)}`;
+}).join("L")}L0 100Z`;
+
+const CoverEdge = () => (
+  <svg
+    className="cover-edge"
+    viewBox="0 0 6 100"
+    preserveAspectRatio="none"
+    aria-hidden="true"
+  >
+    <path d={COVER_EDGE} />
+  </svg>
+);
+
 // Companies and institutions that sent speakers, hosts or partners to TEG
 // events (site data and the TEG Luma calendar, 2025 to 2026).
 const partnerNames = [
@@ -561,6 +584,7 @@ const About: React.FC = () => {
           </div>
           <div className="cover-photo">
             <img src="/shared/heroes/hero-home.avif" alt={t.hero.photoAlt} />
+            <CoverEdge />
           </div>
         </div>
         <div className="facts-strip">
