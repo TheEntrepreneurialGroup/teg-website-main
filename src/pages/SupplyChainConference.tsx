@@ -42,6 +42,8 @@ const partners = [
   { name: "Infineon", logo: `${ASSET}/partners/infineon.webp` },
   { name: "Horváth", logo: `${ASSET}/partners/horvath.webp` },
   { name: "MHP – A Porsche Company", logo: `${ASSET}/partners/mhp.webp` },
+  // Heavy black wordmark: set smaller so it sits level with the others.
+  { name: "ACON Holding", logo: `${ASSET}/partners/acon.svg`, height: 28 },
 ];
 
 /**
@@ -540,7 +542,12 @@ const SupplyChainConference: React.FC = () => {
             <p>{t.supportedBy}</p>
             <div className="row">
               {partners.map((partner) => (
-                <img key={partner.name} src={partner.logo} alt={partner.name} />
+                <img
+                  key={partner.name}
+                  src={partner.logo}
+                  alt={partner.name}
+                  style={{ height: partner.height }}
+                />
               ))}
             </div>
           </div>
