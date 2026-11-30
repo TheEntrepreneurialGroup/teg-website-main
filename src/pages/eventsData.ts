@@ -179,8 +179,8 @@ export const upcomingEveningEvents: EveningEvent[] = [
       en: "19 January 2027",
     },
     location: {
-      de: "München",
-      en: "Munich",
+      de: "VoiceLine, München",
+      en: "VoiceLine, Munich",
     },
     topic: {
       de: "Rethinking the Sales Funnel: was heute wirklich Kunden bringt",

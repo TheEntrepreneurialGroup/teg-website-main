@@ -160,6 +160,63 @@
   }
 }
 
+/* Partner strip under the hero, as on the SCMC page: one row per group,
+   every label stays with its logos. */
+.ev.ess .partners .wrap {
+  flex-direction: column;
+  align-items: flex-start;
+}
+.ev.ess .partner-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 48px;
+  max-width: 100%;
+}
+.ev.ess .partners a {
+  display: flex;
+  text-decoration: none;
+}
+.ev.ess .partners .logo {
+  display: flex;
+  align-items: center;
+}
+/* Association: logo with its name underneath, the whole block links out.
+   The label lines up with the logos, not with logo plus name. */
+.ev.ess .partner-group.associations {
+  align-items: flex-start;
+}
+.ev.ess .partner-group.associations > p {
+  line-height: 44px;
+}
+.ev.ess .partner-group.associations .row {
+  align-items: flex-start;
+}
+.ev.ess .association {
+  flex-direction: column;
+  gap: 8px;
+  max-width: 300px;
+  color: var(--ink-muted);
+}
+.ev.ess .association .logo {
+  height: 44px;
+}
+.ev.ess .association .name {
+  font-size: 13px;
+  line-height: 1.4;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--line);
+}
+.ev.ess .association:hover .name {
+  color: var(--ink);
+  text-decoration-color: currentColor;
+}
+@media (max-width: 720px) {
+  .ev.ess .partner-group.associations .row {
+    column-gap: 24px;
+  }
+}
 /* Section headings one step below the house size, as on the SCMC page. */
 .ev.ess .h2 {
   font-size: clamp(30px, 4vw, 44px);

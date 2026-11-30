@@ -34,6 +34,12 @@ interface Affiliation {
   logo?: string;
 }
 
+const BDVM: Affiliation = {
+  name: "Bundesverband der Vertriebsmanager",
+  url: "https://www.dievertriebsmanager.de/",
+  logo: "vertriebsmanager",
+};
+
 /** Language-neutral speaker data; role and bio live in `copy`, same order. */
 const speakers: {
   name: string;
@@ -43,14 +49,7 @@ const speakers: {
   {
     name: "Heinz-Georg Geissler",
     photo: "heinz_georg_geissler",
-    affiliations: [
-      {
-        name: "Bundesverband der Vertriebsmanager",
-        url: "https://www.dievertriebsmanager.de/",
-        logo: "vertriebsmanager",
-      },
-      { name: "WelikeU", url: "https://www.welikeu.de/" },
-    ],
+    affiliations: [BDVM, { name: "WelikeU", url: "https://www.welikeu.de/" }],
   },
   {
     name: "Christopher Stützel",
@@ -81,6 +80,38 @@ const speakers: {
       },
     ],
   },
+];
+
+/** Partner strip under the hero, as on the SCMC page. Same order as
+ *  `partnerGroups` in `copy`; `h` evens out the logo shapes. Associations
+ *  carry their name under the logo, since few guests know them. */
+const partnerGroups: {
+  name: string;
+  url: string;
+  logo: string;
+  h: number;
+  caption?: string;
+}[][] = [
+  [
+    { ...BDVM, logo: "bdvm.svg", h: 34, caption: BDVM.name },
+    // The federal umbrella association.
+    {
+      name: "CDH",
+      url: "https://cdh.de/cdh/",
+      logo: "cdh.webp",
+      h: 40,
+      caption:
+        "CDH Centralvereinigung Deutscher Wirtschaftsverbände für Handelsvermittlung und Vertrieb",
+    },
+  ],
+  [
+    {
+      name: "VoiceLine",
+      url: "https://voiceline.ai/",
+      logo: "voiceline.svg",
+      h: 26,
+    },
+  ],
 ];
 
 const copy = {
@@ -165,6 +196,7 @@ const copy = {
       },
     ],
     affiliationsLabel: "Unternehmen",
+    partnerGroups: ["Partnerverbände", "Partner und Location Host"],
     audienceHeading: "Für wen ist der Summit?",
     audienceIntro:
       "Für Menschen, die im Enterprise Sales selbst Verantwortung tragen:",
@@ -181,7 +213,7 @@ const copy = {
     register: "Zur Anmeldung",
     terms: [
       ["Datum", "19. Januar 2027", "Einlass ab 17 Uhr"],
-      ["Ort", "München"],
+      ["Ort", "VoiceLine, München"],
       [
         "Format",
         "Vier Fachvorträge",
@@ -279,6 +311,7 @@ const copy = {
       },
     ],
     affiliationsLabel: "Companies",
+    partnerGroups: ["Partner associations", "Partner and location host"],
     audienceHeading: "Who is the summit for?",
     audienceIntro:
       "For those who carry responsibility in enterprise sales themselves:",
@@ -295,7 +328,7 @@ const copy = {
     register: "Register",
     terms: [
       ["Date", "19 January 2027", "Doors open at 5 pm"],
-      ["Location", "Munich"],
+      ["Location", "VoiceLine, Munich"],
       [
         "Format",
         "Four expert talks",
@@ -397,6 +430,45 @@ const EnterpriseSalesSummit: React.FC = () => {
               {t.viewSpeakers}
             </a>
           </div>
+        </div>
+      </section>
+
+      <section className="partners" aria-label={t.partnerGroups.join(", ")}>
+        <div className="wrap">
+          {partnerGroups.map((group, i) => (
+            <div
+              className={
+                group.some((partner) => partner.caption)
+                  ? "partner-group associations"
+                  : "partner-group"
+              }
+              key={t.partnerGroups[i]}
+            >
+              <p>{t.partnerGroups[i]}</p>
+              <div className="row">
+                {group.map((partner) => (
+                  <a
+                    key={partner.name}
+                    className={partner.caption ? "association" : undefined}
+                    href={partner.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span className="logo">
+                      <img
+                        src={`${ASSET}/partners/${partner.logo}`}
+                        alt={partner.caption ? "" : partner.name}
+                        style={{ height: partner.h }}
+                      />
+                    </span>
+                    {partner.caption && (
+                      <span className="name">{partner.caption}</span>
+                    )}
+                  </a>
+                ))}
+              </div>
+            </div>
+          ))}
         </div>
       </section>
 
