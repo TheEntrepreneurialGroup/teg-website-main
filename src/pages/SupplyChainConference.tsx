@@ -82,6 +82,12 @@ const associations = [
     height: 26,
   },
   {
+    name: "CNBW China Netzwerk Baden-Württemberg",
+    url: "https://china-bw.net/de",
+    logo: `${ASSET}/partners/cnbw.svg`,
+    height: 40,
+  },
+  {
     name: "RMA Risk Management & Rating Association",
     url: "https://rma-ev.org/",
     logo: `${ASSET}/partners/rma.webp`,
