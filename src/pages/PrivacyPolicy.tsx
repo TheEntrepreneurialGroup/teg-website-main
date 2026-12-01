@@ -17,7 +17,9 @@ const PrivacyPolicy: React.FC = () => {
               dieser Website ist:
             </p>
             <p>
-              <strong>The Entrepreneurial Group e. V.</strong>
+              <strong>TEG Executive Education (TEG e.V.)</strong>
+              <br />
+              Vereinsregister: Amtsgericht München, VR 11822
               <br />
               Kaulbachstrasse 64
               <br />
@@ -223,9 +225,9 @@ const PrivacyPolicy: React.FC = () => {
             <p>
               Bewerbungen für die Young Business Leadership Academy nehmen wir
               über unser eigenes Bewerbungsportal unter application.myteg-ev.de
-              entgegen. Verantwortlich ist auch dort The Entrepreneurial Group
-              e. V. Für die Verarbeitung Ihrer Daten im Bewerbungsportal gilt
-              die dortige{" "}
+              entgegen. Verantwortlich ist auch dort TEG Executive Education
+              (TEG e.V.). Für die Verarbeitung Ihrer Daten im Bewerbungsportal
+              gilt die dortige{" "}
               <a
                 href="https://application.myteg-ev.de/rechtliches/privacy"
                 target="_blank"

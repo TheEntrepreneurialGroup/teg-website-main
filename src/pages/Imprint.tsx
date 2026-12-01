@@ -16,10 +16,14 @@ const Imprint: React.FC = () => {
                 Contact Info:
               </h3>
               <p className="mb-1 font-normal">
-                The Entrepreneurial Group e. V.
+                TEG Executive Education (TEG e.V.)
               </p>
               <p className="mb-1">Kaulbachstrasse 64</p>
               <p className="mb-1">80539 München</p>
+              <p className="mb-1">
+                Eingetragen in das Vereinsregister, Amtsgericht München, VR
+                11822
+              </p>
               <br />
               <p className="mb-1">
                 <strong>Email:</strong> info+website@teg-ev.de
@@ -48,14 +52,6 @@ const Imprint: React.FC = () => {
                 Jonathan Babelotzky, Lucas Zierenberg, Yassin Aboushelib, Ahmed
                 Kaddour
               </p>
-            </div>
-
-            <div className="mb-6 p-6 border border-border  bg-muted">
-              <h3 className="text-lg font-normal mb-2 text-primary">
-                Register Entry:
-              </h3>
-              <p className="mb-1">Register court: Munich</p>
-              <p className="mb-1">Register number: VR 11822</p>
             </div>
 
             <div className="mb-6 p-6 border border-border  bg-muted">
