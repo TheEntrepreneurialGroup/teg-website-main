@@ -250,13 +250,9 @@ export const programme: ProgrammeItem[] = [
           de: "Tochtergesellschaften in China",
           en: "Subsidiaries in China",
         },
-        // The guest shares the slot; the briefing row shows one name.
         speaker: {
           name: "Christoph Hezel",
-          role: {
-            de: "Taylor Wessing; mit Dr. Joachim Glatter, DCJV",
-            en: "Taylor Wessing; with Dr. Joachim Glatter, DCJV",
-          },
+          role: same("Taylor Wessing"),
         },
       },
       {
