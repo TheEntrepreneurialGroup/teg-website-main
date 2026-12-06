@@ -250,6 +250,10 @@ const copy = {
       mainTitle: "Auswahl",
       mainText:
         "Wir laden jeden Monat zu Interviews ein, die Einladungen versenden wir jeweils zum Monatsanfang. Die Plätze eines Semesters vergeben wir fortlaufend: Je später du dich bewirbst, desto weniger sind noch frei.",
+      nextRound: (date: string) =>
+        `Die Frist für die nächste Auswahlrunde ist der ${date}.`,
+      lastRound: (semester: string, date: string) =>
+        `Die letzte Auswahlrunde für den Start im ${semester} findet am ${date} statt.`,
       interviewsTitle: "Interviews",
       interviewsText:
         "Auswahlinterviews in unserem eigenen TEG Office sowie eine Eignungsdiagnostik (Persönlichkeits- und Logiktest), ob du dich für Personalverantwortung eignest.",
@@ -534,6 +538,10 @@ const copy = {
       mainTitle: "Selection",
       mainText:
         "We invite candidates to interview every month and send the invitations at the start of each month. Places for a semester are awarded on a rolling basis: the later you apply, the fewer remain.",
+      nextRound: (date: string) =>
+        `The deadline for the next selection round is ${date}.`,
+      lastRound: (semester: string, date: string) =>
+        `The final selection round for a start in the ${semester} takes place on ${date}.`,
       interviewsTitle: "Interviews",
       interviewsText:
         "Selection interviews at our own TEG office, together with an aptitude assessment (personality and logic test) of whether you are suited to leading people.",
@@ -706,6 +714,11 @@ const ForStudents: React.FC = () => {
   const t = copy[lang];
   const [yblaStart, setYblaStart] = useState(0);
   const yblaSemesters = yblaStarts[yblaStart];
+  // Erst im Browser berechnen: die Seite wird vorgerendert, das Datum des
+  // Builds wäre sonst eingebrannt.
+  const [nextRound, setNextRound] = useState<Date | null>(null);
+  useEffect(() => setNextRound(nextYblaRound(new Date())), []);
+  const lastRound = lastYblaRound(yblaSemesters[0].kickoff);
 
   return (
     <div className="bg-white min-h-screen text-slate-900 font-sans [overflow-x:clip] text-left">
@@ -1072,6 +1085,17 @@ const ForStudents: React.FC = () => {
                   <p className="text-slate-500 mt-2 max-w-sm text-left">
                     {t.roadmap.mainText}
                   </p>
+                  <p className="text-slate-600 mt-3 max-w-sm font-medium text-left">
+                    {nextRound &&
+                      nextRound < lastRound &&
+                      `${t.roadmap.nextRound(formatYblaDate(nextRound, lang))} `}
+                    {t.roadmap.lastRound(
+                      lang === "en"
+                        ? yblaSemesters[0].name.en.toLowerCase()
+                        : yblaSemesters[0].name.de,
+                      formatYblaDate(lastRound, lang),
+                    )}
+                  </p>
                 </div>
               </div>
               <div className="relative flex flex-col md:flex-row md:justify-center items-start md:items-center pl-12 md:pl-0 text-left text-left">
@@ -1287,6 +1311,36 @@ const yblaStarts: YblaSemester[][] = [
 ];
 
 const yblaDate = (iso: string) => new Date(`${iso}T12:00:00`);
+
+const formatYblaDate = (d: Date, lang: PageLang) =>
+  lang === "en"
+    ? d.toLocaleDateString("en-GB", {
+        day: "numeric",
+        month: "short",
+        year: "numeric",
+      })
+    : d.toLocaleDateString("de-DE", {
+        day: "2-digit",
+        month: "2-digit",
+        year: "numeric",
+      });
+
+// Frist der nächsten Auswahlrunde: der erste Sonntag eines Monats, der nach
+// heute liegt.
+const nextYblaRound = (today: Date) => {
+  for (let offset = 0; ; offset++) {
+    const d = new Date(today.getFullYear(), today.getMonth() + offset, 1, 12);
+    d.setDate(1 + ((7 - d.getDay()) % 7));
+    if (d.toDateString() !== today.toDateString() && d > today) return d;
+  }
+};
+
+// Letzte Auswahlrunde: der Sonntag knapp zwei Wochen vor dem Kick-Off-Freitag.
+const lastYblaRound = (kickoff: string) => {
+  const d = yblaDate(kickoff);
+  d.setDate(d.getDate() - 12);
+  return d;
+};
 
 const formatYblaDay = (iso: string, lang: PageLang) => {
   const d = yblaDate(iso);
