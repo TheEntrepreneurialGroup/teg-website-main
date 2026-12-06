@@ -256,7 +256,7 @@ const copy = {
         `Die letzte Auswahlrunde für den Start im ${semester} findet am ${date} statt.`,
       interviewsTitle: "Interviews",
       interviewsText:
-        "Auswahlinterviews in unserem TEG Büro direkt am Englischen Garten sowie eine Eignungsdiagnostik (Persönlichkeits- und Logiktest), ob du dich für Personalverantwortung eignest.",
+        "Auswahlinterviews in unserem TEG Büro direkt am Englischen Garten. Wir lernen dich kennen und prüfen deine Eignung, nach Uni-Abschluss Personalverantwortung zu übernehmen.",
       interviewsBadge: "Im TEG Büro",
       kickoffBadge: "Kick-Off Event",
       kickoffTitle: "Start des Programms",
@@ -544,7 +544,7 @@ const copy = {
         `The final selection round for a start in the ${semester} takes place on ${date}.`,
       interviewsTitle: "Interviews",
       interviewsText:
-        "Selection interviews at our TEG office right by the English Garden, together with an aptitude assessment (personality and logic test) of whether you are suited to leading people.",
+        "Selection interviews at our TEG office right by the English Garden. We get to know you and assess your aptitude to take on responsibility for people after graduating.",
       interviewsBadge: "At the TEG office",
       kickoffBadge: "Kick-off event",
       kickoffTitle: "Programme start",
