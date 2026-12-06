@@ -256,8 +256,7 @@ const copy = {
       interviewsBadge: "Im TEG Office",
       kickoffBadge: "Kick-Off Event",
       kickoffTitle: "Start des Programms",
-      kickoffText: (dates: string) =>
-        `Freitagabend, ${dates}. Die Teilnahme ist verpflichtend für alle neuen Member.`,
+      kickoffText: (dates: string) => `Freitagabend, ${dates}`,
       startLabel: "Dein Start",
       startPrefix: "Start im",
       semesterLabels: ["1. Semester", "2. Semester", "3. Semester"],
@@ -541,8 +540,7 @@ const copy = {
       interviewsBadge: "At the TEG office",
       kickoffBadge: "Kick-off event",
       kickoffTitle: "Programme start",
-      kickoffText: (dates: string) =>
-        `Friday evening, ${dates}. Attendance is mandatory for all new members.`,
+      kickoffText: (dates: string) => `Friday evening, ${dates}`,
       startLabel: "Your start",
       startPrefix: "Start in",
       semesterLabels: ["1st semester", "2nd semester", "3rd semester"],
