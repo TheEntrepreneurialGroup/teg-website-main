@@ -1123,11 +1123,16 @@ const ForStudents: React.FC = () => {
                     </h3>
                     <p className="text-slate-500 mt-2">{semester.name[lang]}</p>
                   </div>
-                  <ul className="md:w-1/2 md:pl-20 space-y-1 font-medium text-slate-600 tabular-nums">
-                    {semester.days.map((day) => (
-                      <li key={day}>{formatYblaDay(day, lang)}</li>
-                    ))}
-                  </ul>
+                  <div className="md:w-1/2 md:pl-20">
+                    <h4 className="mb-2 font-bold text-[#0F2B57]">
+                      Management Workshops {i + 1}
+                    </h4>
+                    <ul className="space-y-1 font-medium text-slate-600 tabular-nums">
+                      {semester.days.map((day) => (
+                        <li key={day}>{formatYblaDay(day, lang)}</li>
+                      ))}
+                    </ul>
+                  </div>
                 </div>
               ))}
             </div>
