@@ -8,7 +8,7 @@ import {
   Target,
   CheckCircle2,
   Calendar,
-  Clock,
+  MapPin,
   Info,
   TrendingUp,
   Code2,
@@ -253,19 +253,14 @@ const copy = {
       interviewsTitle: "Interviews",
       interviewsText:
         "Auswahlinterviews in unserem eigenen TEG Office sowie eine Eignungsdiagnostik (Persönlichkeits- und Logiktest), ob du dich für Personalverantwortung eignest.",
-      interviewsBadge:
-        "Letzte Interviewwoche für den Start zum Sommersemester 2027: 26.04. – 02.05.2027",
+      interviewsBadge: "Im TEG Office",
       kickoffBadge: "Kick-Off Event",
       kickoffTitle: "Start des Programms",
-      kickoffText:
-        "In der Woche nach den Interviews, Freitagabend und Samstag ganztags. Nächster Termin: 07. & 08.05.2027. Die Teilnahme ist verpflichtend für alle neuen Member.",
-      datesTitle: "Termine nach Semesterstart",
-      datesTabs: [
-        "Start im Sommersemester 2027",
-        "Start im Wintersemester 2027/28",
-        "Start im Sommersemester 2028",
-      ],
-      datesLabels: { kickoff: "Kick-Off", ybla: "YBLA" },
+      kickoffText: (dates: string) =>
+        `Freitagabend und Samstag ganztags: ${dates}. Die Teilnahme ist verpflichtend für alle neuen Member.`,
+      startLabel: "Dein Start",
+      startPrefix: "Start im",
+      semesterLabels: ["1. Semester", "2. Semester", "3. Semester"],
     },
     cta: {
       title: "Bewirb dich jetzt, und werde Teil von TEG!",
@@ -543,19 +538,14 @@ const copy = {
       interviewsTitle: "Interviews",
       interviewsText:
         "Selection interviews at our own TEG office, together with an aptitude assessment (personality and logic test) of whether you are suited to leading people.",
-      interviewsBadge:
-        "Final interview week for a start in the summer semester 2027: 26 Apr – 2 May 2027",
+      interviewsBadge: "At the TEG office",
       kickoffBadge: "Kick-off event",
       kickoffTitle: "Programme start",
-      kickoffText:
-        "In the week after the interviews, Friday evening and all day Saturday. Next dates: 7 & 8 May 2027. Attendance is mandatory for all new members.",
-      datesTitle: "Dates by starting semester",
-      datesTabs: [
-        "Start in summer semester 2027",
-        "Start in winter semester 2027/28",
-        "Start in summer semester 2028",
-      ],
-      datesLabels: { kickoff: "Kick-off", ybla: "YBLA" },
+      kickoffText: (dates: string) =>
+        `Friday evening and all day Saturday: ${dates}. Attendance is mandatory for all new members.`,
+      startLabel: "Your start",
+      startPrefix: "Start in",
+      semesterLabels: ["1st semester", "2nd semester", "3rd semester"],
     },
     cta: {
       title: "Apply now and become part of TEG.",
@@ -716,6 +706,8 @@ const ForStudents: React.FC = () => {
   const lang = usePageLang();
   const localize = useLocalizePath();
   const t = copy[lang];
+  const [yblaStart, setYblaStart] = useState(0);
+  const yblaSemesters = yblaStarts[yblaStart];
 
   return (
     <div className="bg-white min-h-screen text-slate-900 font-sans [overflow-x:clip] text-left">
@@ -1018,11 +1010,34 @@ const ForStudents: React.FC = () => {
           </span>
         </div>
         <div className="container-custom relative z-10 text-left">
-          <div className="mb-16 text-left">
+          <div className="mb-10 text-left">
             <h2 className="text-4xl md:text-5xl font-black uppercase tracking-tighter text-[#0F2B57] mb-4 text-left">
               {t.roadmap.title}
             </h2>
             <div className="h-1.5 w-24 bg-[#B7860B] text-left" />
+          </div>
+          <div
+            role="tablist"
+            aria-label={t.roadmap.startLabel}
+            className="mb-16 flex flex-col md:flex-row md:gap-10 border-l-2 md:border-l-0 md:border-b-2 border-slate-100"
+          >
+            {yblaStarts.map(([first], i) => (
+              <button
+                key={first.kickoff}
+                type="button"
+                role="tab"
+                aria-selected={yblaStart === i}
+                onClick={() => setYblaStart(i)}
+                className={`-ml-0.5 md:ml-0 md:-mb-0.5 px-4 md:px-0 py-2.5 md:py-3 text-left text-sm font-bold border-l-2 md:border-l-0 md:border-b-2 transition-colors ${
+                  yblaStart === i
+                    ? "border-[#B7860B] text-[#0F2B57]"
+                    : "border-transparent text-slate-400 hover:text-[#0F2B57]"
+                }`}
+              >
+                {t.roadmap.startPrefix}{" "}
+                {lang === "en" ? first.name.en.toLowerCase() : first.name.de}
+              </button>
+            ))}
           </div>
           <div className="relative text-left">
             <div className="absolute left-4 md:left-1/2 top-0 bottom-0 w-0.5 bg-slate-100 -translate-x-1/2 hidden md:block text-left" />
@@ -1073,7 +1088,7 @@ const ForStudents: React.FC = () => {
                 </div>
                 <div className="md:w-1/2 md:pl-20 text-left">
                   <div className="inline-flex items-center gap-2 px-4 py-2 bg-blue-50 text-[#0F2B57] rounded-full text-[10px] font-black uppercase tracking-widest border border-blue-100 text-left">
-                    <Clock size={14} className="text-[#B7860B]" />{" "}
+                    <MapPin size={14} className="text-[#B7860B]" />{" "}
                     {t.roadmap.interviewsBadge}
                   </div>
                 </div>
@@ -1092,13 +1107,33 @@ const ForStudents: React.FC = () => {
                     {t.roadmap.kickoffTitle}
                   </h3>
                   <p className="text-slate-600 mt-2 max-w-sm font-medium text-left">
-                    {t.roadmap.kickoffText}
+                    {t.roadmap.kickoffText(
+                      formatYblaKickoff(yblaSemesters[0].kickoff, lang),
+                    )}
                   </p>
                 </div>
               </div>
+              {yblaSemesters.map((semester, i) => (
+                <div
+                  key={semester.kickoff}
+                  className="relative flex flex-col md:flex-row md:justify-center items-start md:items-center pl-12 md:pl-0 text-left"
+                >
+                  <div className="absolute left-0 md:left-1/2 w-8 h-8 rounded-full bg-white border-4 border-[#0F2B57] md:-translate-x-1/2 z-20 shadow-lg" />
+                  <div className="md:w-1/2 md:pr-20 mb-4 md:mb-0 text-left md:text-right">
+                    <h3 className="text-xl font-bold text-[#0F2B57] uppercase tracking-tight">
+                      {t.roadmap.semesterLabels[i]}
+                    </h3>
+                    <p className="text-slate-500 mt-2">{semester.name[lang]}</p>
+                  </div>
+                  <ul className="md:w-1/2 md:pl-20 space-y-1 font-medium text-slate-600 tabular-nums">
+                    {semester.days.map((day) => (
+                      <li key={day}>{formatYblaDay(day, lang)}</li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
             </div>
           </div>
-          <YblaDates />
         </div>
       </section>
 
@@ -1207,115 +1242,82 @@ const programImages = [
   "/events/converted/fireside-chat-2025.webp",
 ];
 
-// YBLA-Termine je Startsemester (Tabs)
-type YblaDate = { date: string; kind: "kickoff" | "ybla" };
+// YBLA-Termine: Kick-Off (Freitagabend) und die YBLA-Samstage je Semester.
+// Sommersemester 2029 ist aus 2028 abgeleitet (gleiche Samstage, ein Tag früher).
+type YblaSemester = {
+  name: Record<PageLang, string>;
+  kickoff: string;
+  days: string[];
+};
 
-const yblaSemesters: YblaDate[][] = [
-  [
-    { date: "2027-05-07", kind: "kickoff" },
-    { date: "2027-05-08", kind: "ybla" },
-    { date: "2027-05-29", kind: "ybla" },
-    { date: "2027-06-19", kind: "ybla" },
-    { date: "2027-07-10", kind: "ybla" },
-  ],
-  [
-    { date: "2027-11-05", kind: "kickoff" },
-    { date: "2027-11-06", kind: "ybla" },
-    { date: "2027-11-27", kind: "ybla" },
-    { date: "2027-12-11", kind: "ybla" },
-  ],
-  [
-    { date: "2028-05-05", kind: "kickoff" },
-    { date: "2028-05-06", kind: "ybla" },
-    { date: "2028-05-27", kind: "ybla" },
-    { date: "2028-06-17", kind: "ybla" },
-    { date: "2028-07-08", kind: "ybla" },
-  ],
+const ss27: YblaSemester = {
+  name: { de: "Sommersemester 2027", en: "Summer semester 2027" },
+  kickoff: "2027-05-07",
+  days: ["2027-05-08", "2027-05-29", "2027-06-19", "2027-07-10"],
+};
+const ws27: YblaSemester = {
+  name: { de: "Wintersemester 2027/28", en: "Winter semester 2027/28" },
+  kickoff: "2027-11-05",
+  days: ["2027-11-06", "2027-11-27", "2027-12-11"],
+};
+const ss28: YblaSemester = {
+  name: { de: "Sommersemester 2028", en: "Summer semester 2028" },
+  kickoff: "2028-05-05",
+  days: ["2028-05-06", "2028-05-27", "2028-06-17", "2028-07-08"],
+};
+const ws28: YblaSemester = {
+  name: { de: "Wintersemester 2028/29", en: "Winter semester 2028/29" },
+  kickoff: "2028-11-03",
+  days: ["2028-11-04", "2028-11-25", "2028-12-09"],
+};
+const ss29: YblaSemester = {
+  name: { de: "Sommersemester 2029", en: "Summer semester 2029" },
+  kickoff: "2029-05-04",
+  days: ["2029-05-05", "2029-05-26", "2029-06-16", "2029-07-07"],
+};
+
+// Je Startsemester die drei Programmsemester.
+const yblaStarts: YblaSemester[][] = [
+  [ss27, ws27, ss28],
+  [ws27, ss28, ws28],
+  [ss28, ws28, ss29],
 ];
 
-const YblaDates = () => {
-  const lang = usePageLang();
-  const t = copy[lang].roadmap;
-  const [active, setActive] = useState(0);
-  const locale = lang === "en" ? "en-GB" : "de-DE";
-  const format = (iso: string) => {
-    const d = new Date(`${iso}T12:00:00`);
-    return {
-      weekday: d.toLocaleDateString(locale, { weekday: "short" }),
-      day:
-        lang === "en"
-          ? d.toLocaleDateString(locale, {
-              day: "numeric",
-              month: "short",
-              year: "numeric",
-            })
-          : d.toLocaleDateString(locale, {
-              day: "2-digit",
-              month: "2-digit",
-              year: "numeric",
-            }),
-    };
-  };
+const yblaDate = (iso: string) => new Date(`${iso}T12:00:00`);
 
-  return (
-    <div className="mt-24 max-w-3xl mx-auto text-left">
-      <h3 className="text-xl font-bold text-[#0F2B57] uppercase tracking-tight mb-6">
-        {t.datesTitle}
-      </h3>
-      <div
-        role="tablist"
-        aria-label={t.datesTitle}
-        className="flex flex-col md:flex-row md:gap-8 border-l-2 md:border-l-0 md:border-b-2 border-slate-100"
-      >
-        {t.datesTabs.map((label, i) => (
-          <button
-            key={label}
-            type="button"
-            role="tab"
-            id={`ybla-dates-tab-${i}`}
-            aria-selected={active === i}
-            aria-controls="ybla-dates-panel"
-            onClick={() => setActive(i)}
-            className={`-ml-0.5 md:ml-0 md:-mb-0.5 px-4 md:px-0 py-2.5 md:py-3 text-left text-sm font-bold border-l-2 md:border-l-0 md:border-b-2 transition-colors ${
-              active === i
-                ? "border-[#B7860B] text-[#0F2B57]"
-                : "border-transparent text-slate-400 hover:text-[#0F2B57]"
-            }`}
-          >
-            {label}
-          </button>
-        ))}
-      </div>
-      <ul
-        role="tabpanel"
-        id="ybla-dates-panel"
-        aria-labelledby={`ybla-dates-tab-${active}`}
-        className="mt-4 divide-y divide-slate-100"
-      >
-        {yblaSemesters[active].map(({ date, kind }) => {
-          const f = format(date);
-          return (
-            <li
-              key={date}
-              className="flex items-baseline gap-4 py-3.5 tabular-nums"
-            >
-              <span className="w-8 text-sm text-slate-400">{f.weekday}</span>
-              <span className="w-32 font-bold text-[#0F2B57]">{f.day}</span>
-              <span
-                className={
-                  kind === "kickoff"
-                    ? "font-bold text-[#B7860B]"
-                    : "text-slate-600"
-                }
-              >
-                {t.datesLabels[kind]}
-              </span>
-            </li>
-          );
-        })}
-      </ul>
-    </div>
-  );
+const formatYblaDay = (iso: string, lang: PageLang) => {
+  const d = yblaDate(iso);
+  return lang === "en"
+    ? d.toLocaleDateString("en-GB", {
+        weekday: "short",
+        day: "numeric",
+        month: "short",
+        year: "numeric",
+      })
+    : `${d.toLocaleDateString("de-DE", { weekday: "short" })}, ${d.toLocaleDateString(
+        "de-DE",
+        { day: "2-digit", month: "2-digit", year: "numeric" },
+      )}`;
+};
+
+// Kick-Off: Freitagabend und der Samstag danach, z. B. "07. & 08.05.2027".
+const formatYblaKickoff = (iso: string, lang: PageLang) => {
+  const fri = yblaDate(iso);
+  const sat = new Date(fri);
+  sat.setDate(fri.getDate() + 1);
+  if (lang === "en") {
+    return `${fri.getDate()} & ${sat.toLocaleDateString("en-GB", {
+      day: "numeric",
+      month: "short",
+      year: "numeric",
+    })}`;
+  }
+  const two = (n: number) => String(n).padStart(2, "0");
+  return `${two(fri.getDate())}. & ${sat.toLocaleDateString("de-DE", {
+    day: "2-digit",
+    month: "2-digit",
+    year: "numeric",
+  })}`;
 };
 
 // Programm-Aufbau als Timeline mit Semester-Karten
