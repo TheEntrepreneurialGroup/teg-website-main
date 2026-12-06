@@ -719,6 +719,7 @@ const ForStudents: React.FC = () => {
   const [nextRound, setNextRound] = useState<Date | null>(null);
   useEffect(() => setNextRound(nextYblaRound(new Date())), []);
   const lastRound = lastYblaRound(yblaSemesters[0].kickoff);
+  const showNextRound = nextRound !== null && nextRound < lastRound;
 
   return (
     <div className="bg-white min-h-screen text-slate-900 font-sans [overflow-x:clip] text-left">
@@ -1086,15 +1087,20 @@ const ForStudents: React.FC = () => {
                     {t.roadmap.mainText}
                   </p>
                   <p className="text-slate-600 mt-3 max-w-sm font-medium text-left">
-                    {nextRound &&
-                      nextRound < lastRound &&
+                    {showNextRound &&
                       `${t.roadmap.nextRound(formatYblaDate(nextRound, lang))} `}
-                    {t.roadmap.lastRound(
-                      lang === "en"
-                        ? yblaSemesters[0].name.en.toLowerCase()
-                        : yblaSemesters[0].name.de,
-                      formatYblaDate(lastRound, lang),
-                    )}
+                    <span
+                      className={
+                        showNextRound ? "font-normal text-slate-500" : undefined
+                      }
+                    >
+                      {t.roadmap.lastRound(
+                        lang === "en"
+                          ? yblaSemesters[0].name.en.toLowerCase()
+                          : yblaSemesters[0].name.de,
+                        formatYblaDate(lastRound, lang),
+                      )}
+                    </span>
                   </p>
                 </div>
               </div>
