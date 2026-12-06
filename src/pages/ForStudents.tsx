@@ -1261,7 +1261,7 @@ const ss27: YblaSemester = {
 const ws27: YblaSemester = {
   name: { de: "Wintersemester 2027/28", en: "Winter semester 2027/28" },
   kickoff: "2027-11-05",
-  days: ["2027-11-06", "2027-11-27", "2027-12-11"],
+  days: ["2027-11-06", "2027-11-27", "2027-12-11", "2028-01-15"],
 };
 const ss28: YblaSemester = {
   name: { de: "Sommersemester 2028", en: "Summer semester 2028" },
@@ -1271,7 +1271,7 @@ const ss28: YblaSemester = {
 const ws28: YblaSemester = {
   name: { de: "Wintersemester 2028/29", en: "Winter semester 2028/29" },
   kickoff: "2028-11-03",
-  days: ["2028-11-04", "2028-11-25", "2028-12-09"],
+  days: ["2028-11-04", "2028-11-25", "2028-12-09", "2029-01-20"],
 };
 const ss29: YblaSemester = {
   name: { de: "Sommersemester 2029", en: "Summer semester 2029" },
