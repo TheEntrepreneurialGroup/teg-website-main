@@ -257,7 +257,7 @@ const copy = {
       kickoffBadge: "Kick-Off Event",
       kickoffTitle: "Start des Programms",
       kickoffText: (dates: string) =>
-        `Freitagabend und Samstag ganztags: ${dates}. Die Teilnahme ist verpflichtend für alle neuen Member.`,
+        `Freitagabend, ${dates}. Die Teilnahme ist verpflichtend für alle neuen Member.`,
       startLabel: "Dein Start",
       startPrefix: "Start im",
       semesterLabels: ["1. Semester", "2. Semester", "3. Semester"],
@@ -542,7 +542,7 @@ const copy = {
       kickoffBadge: "Kick-off event",
       kickoffTitle: "Programme start",
       kickoffText: (dates: string) =>
-        `Friday evening and all day Saturday: ${dates}. Attendance is mandatory for all new members.`,
+        `Friday evening, ${dates}. Attendance is mandatory for all new members.`,
       startLabel: "Your start",
       startPrefix: "Start in",
       semesterLabels: ["1st semester", "2nd semester", "3rd semester"],
@@ -1300,25 +1300,19 @@ const formatYblaDay = (iso: string, lang: PageLang) => {
       )}`;
 };
 
-// Kick-Off: Freitagabend und der Samstag danach, z. B. "07. & 08.05.2027".
-const formatYblaKickoff = (iso: string, lang: PageLang) => {
-  const fri = yblaDate(iso);
-  const sat = new Date(fri);
-  sat.setDate(fri.getDate() + 1);
-  if (lang === "en") {
-    return `${fri.getDate()} & ${sat.toLocaleDateString("en-GB", {
-      day: "numeric",
-      month: "short",
-      year: "numeric",
-    })}`;
-  }
-  const two = (n: number) => String(n).padStart(2, "0");
-  return `${two(fri.getDate())}. & ${sat.toLocaleDateString("de-DE", {
-    day: "2-digit",
-    month: "2-digit",
-    year: "numeric",
-  })}`;
-};
+// Kick-Off am Freitagabend, z. B. "07.05.2027".
+const formatYblaKickoff = (iso: string, lang: PageLang) =>
+  lang === "en"
+    ? yblaDate(iso).toLocaleDateString("en-GB", {
+        day: "numeric",
+        month: "short",
+        year: "numeric",
+      })
+    : yblaDate(iso).toLocaleDateString("de-DE", {
+        day: "2-digit",
+        month: "2-digit",
+        year: "numeric",
+      });
 
 // Programm-Aufbau als Timeline mit Semester-Karten
 /*
