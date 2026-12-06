@@ -256,8 +256,8 @@ const copy = {
         `Die letzte Auswahlrunde für den Start im ${semester} findet am ${date} statt.`,
       interviewsTitle: "Interviews",
       interviewsText:
-        "Auswahlinterviews in unserem eigenen TEG Office sowie eine Eignungsdiagnostik (Persönlichkeits- und Logiktest), ob du dich für Personalverantwortung eignest.",
-      interviewsBadge: "Im TEG Office",
+        "Auswahlinterviews in unserem TEG Büro direkt am Englischen Garten sowie eine Eignungsdiagnostik (Persönlichkeits- und Logiktest), ob du dich für Personalverantwortung eignest.",
+      interviewsBadge: "Im TEG Büro",
       kickoffBadge: "Kick-Off Event",
       kickoffTitle: "Start des Programms",
       kickoffText: (dates: string) => `Freitagabend, ${dates}`,
@@ -544,7 +544,7 @@ const copy = {
         `The final selection round for a start in the ${semester} takes place on ${date}.`,
       interviewsTitle: "Interviews",
       interviewsText:
-        "Selection interviews at our own TEG office, together with an aptitude assessment (personality and logic test) of whether you are suited to leading people.",
+        "Selection interviews at our TEG office right by the English Garden, together with an aptitude assessment (personality and logic test) of whether you are suited to leading people.",
       interviewsBadge: "At the TEG office",
       kickoffBadge: "Kick-off event",
       kickoffTitle: "Programme start",
