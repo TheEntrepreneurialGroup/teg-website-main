@@ -246,10 +246,10 @@ const copy = {
       earlyText:
         "Die Bewerbung ist jederzeit offen. Du wählst selbst, in welchem der drei kommenden Semester du starten möchtest. Zusagen geben wir bis zu ein Jahr im Voraus.",
       earlyBadge: "Jederzeit offen",
-      mainBadge: "Laufend",
+      mainBadge: "Monatlich",
       mainTitle: "Auswahl",
       mainText:
-        "Wer sich frühzeitig bewirbt, wird schon vor Semesterstart zum Interview eingeladen. Alle weiteren Bewerbungen für ein Semester sichten wir zum Semesterstart.",
+        "Wir laden jeden Monat zu Interviews ein, die Einladungen versenden wir jeweils zum Monatsanfang. Die Plätze eines Semesters vergeben wir fortlaufend: Je später du dich bewirbst, desto weniger sind noch frei.",
       interviewsTitle: "Interviews",
       interviewsText:
         "Auswahlinterviews in unserem eigenen TEG Office sowie eine Eignungsdiagnostik (Persönlichkeits- und Logiktest), ob du dich für Personalverantwortung eignest.",
@@ -530,10 +530,10 @@ const copy = {
       earlyText:
         "Applications are open at any time. You choose in which of the next three semesters you would like to start. We confirm places up to a year in advance.",
       earlyBadge: "Open at any time",
-      mainBadge: "Ongoing",
+      mainBadge: "Monthly",
       mainTitle: "Selection",
       mainText:
-        "Those who apply early are invited to interview before the semester begins. All further applications for a semester are reviewed at the start of that semester.",
+        "We invite candidates to interview every month and send the invitations at the start of each month. Places for a semester are awarded on a rolling basis: the later you apply, the fewer remain.",
       interviewsTitle: "Interviews",
       interviewsText:
         "Selection interviews at our own TEG office, together with an aptitude assessment (personality and logic test) of whether you are suited to leading people.",
