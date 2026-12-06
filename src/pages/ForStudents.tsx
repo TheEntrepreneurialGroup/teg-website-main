@@ -259,6 +259,13 @@ const copy = {
       kickoffTitle: "Start des Programms",
       kickoffText:
         "In der Woche nach den Interviews, Freitagabend und Samstag ganztags. Nächster Termin: 07. & 08.05.2027. Die Teilnahme ist verpflichtend für alle neuen Member.",
+      datesTitle: "Termine nach Semesterstart",
+      datesTabs: [
+        "Start im Sommersemester 2027",
+        "Start im Wintersemester 2027/28",
+        "Start im Sommersemester 2028",
+      ],
+      datesLabels: { kickoff: "Kick-Off", ybla: "YBLA" },
     },
     cta: {
       title: "Bewirb dich jetzt, und werde Teil von TEG!",
@@ -542,6 +549,13 @@ const copy = {
       kickoffTitle: "Programme start",
       kickoffText:
         "In the week after the interviews, Friday evening and all day Saturday. Next dates: 7 & 8 May 2027. Attendance is mandatory for all new members.",
+      datesTitle: "Dates by starting semester",
+      datesTabs: [
+        "Start in summer semester 2027",
+        "Start in winter semester 2027/28",
+        "Start in summer semester 2028",
+      ],
+      datesLabels: { kickoff: "Kick-off", ybla: "YBLA" },
     },
     cta: {
       title: "Apply now and become part of TEG.",
@@ -1084,6 +1098,7 @@ const ForStudents: React.FC = () => {
               </div>
             </div>
           </div>
+          <YblaDates />
         </div>
       </section>
 
@@ -1191,6 +1206,117 @@ const programImages = [
   "/events/converted/frontier-tech-conference-2025.webp",
   "/events/converted/fireside-chat-2025.webp",
 ];
+
+// YBLA-Termine je Startsemester (Tabs)
+type YblaDate = { date: string; kind: "kickoff" | "ybla" };
+
+const yblaSemesters: YblaDate[][] = [
+  [
+    { date: "2027-05-07", kind: "kickoff" },
+    { date: "2027-05-08", kind: "ybla" },
+    { date: "2027-05-29", kind: "ybla" },
+    { date: "2027-06-19", kind: "ybla" },
+    { date: "2027-07-10", kind: "ybla" },
+  ],
+  [
+    { date: "2027-11-05", kind: "kickoff" },
+    { date: "2027-11-06", kind: "ybla" },
+    { date: "2027-11-27", kind: "ybla" },
+    { date: "2027-12-11", kind: "ybla" },
+  ],
+  [
+    { date: "2028-05-05", kind: "kickoff" },
+    { date: "2028-05-06", kind: "ybla" },
+    { date: "2028-05-27", kind: "ybla" },
+    { date: "2028-06-17", kind: "ybla" },
+    { date: "2028-07-08", kind: "ybla" },
+  ],
+];
+
+const YblaDates = () => {
+  const lang = usePageLang();
+  const t = copy[lang].roadmap;
+  const [active, setActive] = useState(0);
+  const locale = lang === "en" ? "en-GB" : "de-DE";
+  const format = (iso: string) => {
+    const d = new Date(`${iso}T12:00:00`);
+    return {
+      weekday: d.toLocaleDateString(locale, { weekday: "short" }),
+      day:
+        lang === "en"
+          ? d.toLocaleDateString(locale, {
+              day: "numeric",
+              month: "short",
+              year: "numeric",
+            })
+          : d.toLocaleDateString(locale, {
+              day: "2-digit",
+              month: "2-digit",
+              year: "numeric",
+            }),
+    };
+  };
+
+  return (
+    <div className="mt-24 max-w-3xl mx-auto text-left">
+      <h3 className="text-xl font-bold text-[#0F2B57] uppercase tracking-tight mb-6">
+        {t.datesTitle}
+      </h3>
+      <div
+        role="tablist"
+        aria-label={t.datesTitle}
+        className="flex flex-col md:flex-row md:gap-8 border-l-2 md:border-l-0 md:border-b-2 border-slate-100"
+      >
+        {t.datesTabs.map((label, i) => (
+          <button
+            key={label}
+            type="button"
+            role="tab"
+            id={`ybla-dates-tab-${i}`}
+            aria-selected={active === i}
+            aria-controls="ybla-dates-panel"
+            onClick={() => setActive(i)}
+            className={`-ml-0.5 md:ml-0 md:-mb-0.5 px-4 md:px-0 py-2.5 md:py-3 text-left text-sm font-bold border-l-2 md:border-l-0 md:border-b-2 transition-colors ${
+              active === i
+                ? "border-[#B7860B] text-[#0F2B57]"
+                : "border-transparent text-slate-400 hover:text-[#0F2B57]"
+            }`}
+          >
+            {label}
+          </button>
+        ))}
+      </div>
+      <ul
+        role="tabpanel"
+        id="ybla-dates-panel"
+        aria-labelledby={`ybla-dates-tab-${active}`}
+        className="mt-4 divide-y divide-slate-100"
+      >
+        {yblaSemesters[active].map(({ date, kind }) => {
+          const f = format(date);
+          return (
+            <li
+              key={date}
+              className="flex items-baseline gap-4 py-3.5 tabular-nums"
+            >
+              <span className="w-8 text-sm text-slate-400">{f.weekday}</span>
+              <span className="w-32 font-bold text-[#0F2B57]">{f.day}</span>
+              <span
+                className={
+                  kind === "kickoff"
+                    ? "font-bold text-[#B7860B]"
+                    : "text-slate-600"
+                }
+              >
+                {t.datesLabels[kind]}
+              </span>
+            </li>
+          );
+        })}
+      </ul>
+    </div>
+  );
+};
 
 // Programm-Aufbau als Timeline mit Semester-Karten
 /*
