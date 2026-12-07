@@ -211,10 +211,6 @@ export const programme: ProgrammeItem[] = [
       // By industry.
       { industry: { de: "Brauindustrie", en: "Brewing" }, speaker: lustig },
       {
-        industry: { de: "Halbleiter", en: "Semiconductors" },
-        speaker: briegel,
-      },
-      {
         industry: { de: "Maschinenbau", en: "Mechanical engineering" },
         speaker: {
           name: "Michael Intelmann",
@@ -228,7 +224,7 @@ export const programme: ProgrammeItem[] = [
           role: same("Lead Climate Risk Solutions, Swiss Re"),
         },
       },
-      // By country and trade. Liao comes last and leads into the legal panel.
+      // By country and trade. Liao is second to last, Hezel closes the block.
       {
         startsGroup: true,
         industry: { de: "Zoll", en: "Customs" },
@@ -244,6 +240,13 @@ export const programme: ProgrammeItem[] = [
           role: same("Head, German Office, Polish Investment & Trade Agency"),
         },
       },
+      {
+        industry: {
+          de: "Chinesische Exportkontrollen",
+          en: "Chinese export controls",
+        },
+        speaker: liao,
+      },
       // Working title; topic and role still to be confirmed.
       {
         industry: {
@@ -254,13 +257,6 @@ export const programme: ProgrammeItem[] = [
           name: "Christoph Hezel",
           role: same("Taylor Wessing"),
         },
-      },
-      {
-        industry: {
-          de: "Chinesische Exportkontrollen",
-          en: "Chinese export controls",
-        },
-        speaker: liao,
       },
     ],
   },
@@ -372,7 +368,7 @@ export const programme: ProgrammeItem[] = [
           en: "Director General, Taipei Representative Office in Munich",
         },
       },
-      { name: "Alexander Friedrich", role: same("PwC Legal") },
+      { name: "Alexander Friedrich", role: same("PwC Legal GmbH") },
     ],
     abstract: {
       de: "Ob „China+1“, Vietnam oder Indien: Wie wird das resilient?",
