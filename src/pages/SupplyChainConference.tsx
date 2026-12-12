@@ -44,6 +44,8 @@ const partners = [
   { name: "MHP – A Porsche Company", logo: `${ASSET}/partners/mhp.webp` },
   // Heavy black wordmark: set smaller so it sits level with the others.
   { name: "ACON Holding", logo: `${ASSET}/partners/acon.svg`, height: 28 },
+  // Square-ish mark with the wordmark below: a bit taller to read at size.
+  { name: "PwC Legal", logo: `${ASSET}/partners/pwc.svg`, height: 52 },
 ];
 
 /**
