@@ -129,7 +129,7 @@ const copy = {
       annotations: {
         beck: "Ulrich Beck, als Student: TEG, danach: Global Vice President Finance Airbus Group und CFO Airbus Joint Ventures (2011–2023), Aufsichtsrat Rovsing",
         buddenberg:
-          "Dr. Hellmuth Buddenberg, Vorstandsvorsitzender der Deutschen BP (heute Aral und Castrol), Mentor, Initiator und Gründungsvorsitzender des TEG Kuratoriums",
+          "Dr. Hellmuth Buddenberg, Vorstandsvorsitzender der Deutschen BP AG (heute Aral und Castrol), Mentor, Initiator und Gründungsvorsitzender des TEG Kuratoriums",
         maiborn:
           "Volker Maiborn, als Student: TEG, danach: Aufsichtsrat MaibornWolff, CEO Ojemba",
       },
@@ -435,7 +435,7 @@ const copy = {
       annotations: {
         beck: "Ulrich Beck, as a student: TEG, today: Global Vice President Finance, Airbus Group, and CFO of Airbus joint ventures (2011–2023), supervisory board, Rovsing",
         buddenberg:
-          "Dr Hellmuth Buddenberg, Chairman of Deutsche BP (today Aral and Castrol), mentor, initiator and founding chairman of the TEG Kuratorium",
+          "Dr Hellmuth Buddenberg, Chairman of Deutsche BP AG (today Aral and Castrol), mentor, initiator and founding chairman of the TEG Kuratorium",
         maiborn:
           "Volker Maiborn, as a student: TEG, today: supervisory board, MaibornWolff, CEO Ojemba",
       },
