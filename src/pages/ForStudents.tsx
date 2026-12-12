@@ -211,7 +211,7 @@ const copy = {
         },
         {
           title: "Praxis:",
-          text: "Als Praxisprojekt organisierst du eine Industrie-Konferenz mit Top-Managern, als Abschlussarbeit führst du Interviews mit Führungskräften.",
+          text: "Du befragst vier hohe Führungskräfte zu einem Management-Thema deiner Wahl, schreibst darüber einen Artikel und leitest ein eigenes Projekt, etwa eine Industrie-Konferenz mit Top-Managern.",
         },
         {
           title: "Community:",
@@ -278,7 +278,7 @@ const copy = {
       title: "YBLA Programm-Aufbau",
       facts: [
         { val: "3", label: "Semester parallel zum Studium" },
-        { val: "8", label: "Module bis zum Abschluss" },
+        { val: "9", label: "Module bis zum Abschluss" },
         { val: "10–18 h", label: "pro Woche, abends & samstags" },
         { val: "8–15", label: "Plätze pro Semester" },
       ],
@@ -286,8 +286,19 @@ const copy = {
         {
           label: "1. Semester",
           title: "Einstieg",
-          subtitle: "Management Workshops 1 · Praxis-Modul 1",
+          subtitle:
+            "Industrie-Seminar · Management Workshops 1 · Praxis-Modul 1",
           modules: [
+            {
+              name: "Industrie-Seminar",
+              desc: "Im Studium gehst du in die Tiefe deines Fachs. Hier kommt der Blick aufs Ganze dazu: Du lernst eine Branche so gründlich kennen, dass du mit ihren Führungskräften mitreden kannst.",
+              points: [
+                "Die Spitze der Branche: die zwei, drei Konzerne, die den Ton angeben, und die Lebenswege der Menschen, die sie führen.",
+                "Das Geschäft dahinter: der Weg vom Rohstoff bis zum Verkauf und das Gewicht der Branche in der deutschen Wirtschaft.",
+                "Das Umfeld: welche Rolle Staat, Politik und Verbände spielen, wer die Risiken versichert und welche rechtlichen und geopolitischen Fragen die Branche gerade umtreiben.",
+                "Eine Arbeitsweise, die bleibt: dich schnell und gründlich in ein unbekanntes Feld einarbeiten und deine Ergebnisse vor anderen vertreten.",
+              ],
+            },
             {
               name: "Management Workshops 1",
               desc: "Workshops mit Führungskräften zu Karriere, Führungsebenen und Verantwortung.",
@@ -305,11 +316,21 @@ const copy = {
         {
           label: "2. Semester",
           title: "Verantwortung",
-          subtitle: "Management Workshops 2 · Praxis-Modul 2 · Projektleitung",
+          subtitle:
+            "Management Workshops 2 · Theoretische Arbeit · Praxis-Modul 2",
           modules: [
             {
               name: "Management Workshops 2",
               desc: "Weitere Workshops mit Führungskräften aus der Wirtschaft.",
+            },
+            {
+              name: "Theoretische Arbeit zu einem Management-Thema",
+              desc: "Zu Beginn des Semesters wählst du ein Management-Thema, das dich interessiert, und befragst dazu vier hohe Führungskräfte. Daraus schreibst du einen Artikel, wie man ihn in einer Wirtschaftszeitung lesen würde.",
+              points: [
+                "Die richtigen Fragen: Mit Literatur und eigenem Interviewkonzept gehst du vorbereitet ins Gespräch und hakst gezielt nach.",
+                "Vier Sichtweisen aus der Praxis: wie Menschen, die selbst Führungskräfte führen, über dein Thema denken und entscheiden.",
+                "Was du mitnimmst: Gespräche mit Führungskräften vorbereiten, führen und auf das Wesentliche verdichten.",
+              ],
             },
             {
               name: "Praxis-Modul 2",
@@ -319,16 +340,12 @@ const copy = {
                 "Gewinnung eines Mentors aus der Industrie zu deiner Fachrolle.",
               ],
             },
-            {
-              name: "Projektleitungs-Modul",
-              desc: "Du leitest ein eigenes Projekt, z. B. eine Industrie-Konferenz mit Top-Managern.",
-            },
           ],
         },
         {
           label: "3. Semester",
           title: "Führung",
-          subtitle: "Management Workshops 3 · Praxis-Modul 3 · Abschlussarbeit",
+          subtitle: "Management Workshops 3 · Praxis-Modul 3 · Projektleitung",
           modules: [
             {
               name: "Management Workshops 3",
@@ -339,8 +356,8 @@ const copy = {
               desc: "Abschluss der Mitarbeit im Fachteam.",
             },
             {
-              name: "Abschlussarbeit",
-              desc: "Eigene Arbeit auf Basis von Interviews mit Führungskräften.",
+              name: "Projektleitung",
+              desc: "Du leitest ein eigenes Projekt, z. B. eine Industrie-Konferenz mit Top-Managern.",
             },
           ],
         },
@@ -499,7 +516,7 @@ const copy = {
         },
         {
           title: "Practice:",
-          text: "As your practical project you organise an industry conference with top managers; for your final thesis you interview executives.",
+          text: "You interview four senior executives on a management topic of your choice, write an article about it and lead a project of your own, such as an industry conference with top managers.",
         },
         {
           title: "Community:",
@@ -566,7 +583,7 @@ const copy = {
       title: "YBLA Programme Structure",
       facts: [
         { val: "3", label: "Semesters alongside your studies" },
-        { val: "8", label: "Modules to graduation" },
+        { val: "9", label: "Modules to graduation" },
         { val: "10–18 h", label: "per week, evenings & Saturdays" },
         { val: "8–15", label: "Places per semester" },
       ],
@@ -574,8 +591,19 @@ const copy = {
         {
           label: "1st semester",
           title: "Foundations",
-          subtitle: "Management Workshops 1 · Practical Module 1",
+          subtitle:
+            "Industry Seminar · Management Workshops 1 · Practical Module 1",
           modules: [
+            {
+              name: "Industry Seminar",
+              desc: "Your degree takes you deep into your subject. This adds the big picture: you get to know one industry well enough to hold your own with the people who run it.",
+              points: [
+                "The top of the industry: the two or three corporations that set the tone, and the life stories of the people who lead them.",
+                "The business behind it: the path from raw material to sale, and the industry's weight in the German economy.",
+                "The wider context: the role of government, politics and industry associations, who insures the risks, and the legal and geopolitical questions the industry is facing right now.",
+                "A way of working that lasts: getting to grips with an unfamiliar field quickly and thoroughly, and standing behind your findings in front of others.",
+              ],
+            },
             {
               name: "Management Workshops 1",
               desc: "Workshops with executives on careers, levels of management and responsibility.",
@@ -594,11 +622,20 @@ const copy = {
           label: "2nd semester",
           title: "Responsibility",
           subtitle:
-            "Management Workshops 2 · Practical Module 2 · Project Leadership",
+            "Management Workshops 2 · Management Paper · Practical Module 2",
           modules: [
             {
               name: "Management Workshops 2",
               desc: "Further workshops with executives from business.",
+            },
+            {
+              name: "Paper on a Management Topic",
+              desc: "At the start of the semester you choose a management topic that interests you and interview four senior executives about it. From this you write an article of the kind you would read in a business newspaper.",
+              points: [
+                "The right questions: with the literature and your own interview concept, you go into each conversation prepared and probe deeper.",
+                "Four views from practice: how people who lead managers themselves think and decide about your topic.",
+                "What you take with you: preparing conversations with executives, conducting them and distilling what matters.",
+              ],
             },
             {
               name: "Practical Module 2",
@@ -608,17 +645,13 @@ const copy = {
                 "Recruiting a mentor from industry for your role.",
               ],
             },
-            {
-              name: "Project Leadership Module",
-              desc: "You lead a project of your own, e.g. an industry conference with top managers.",
-            },
           ],
         },
         {
           label: "3rd semester",
           title: "Leadership",
           subtitle:
-            "Management Workshops 3 · Practical Module 3 · Final Thesis",
+            "Management Workshops 3 · Practical Module 3 · Project Leadership",
           modules: [
             {
               name: "Management Workshops 3",
@@ -629,8 +662,8 @@ const copy = {
               desc: "Concluding your work in the specialist team.",
             },
             {
-              name: "Final Thesis",
-              desc: "A paper of your own, based on interviews with executives.",
+              name: "Project Leadership",
+              desc: "You lead a project of your own, e.g. an industry conference with top managers.",
             },
           ],
         },

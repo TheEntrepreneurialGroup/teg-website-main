@@ -17,7 +17,7 @@ const faqsDe: FaqEntry[] = [
   {
     question: "Ist TEG eine studentische Initiative?",
     answer: [
-      "Nein. TEG ist ein privatwirtschaftlich finanzierter Club zum Thema disziplinarische Führung, gegründet 1986. Führungskräfte engagieren sich als Referenten, Mentoren und Begleiter, im Beirat und im Kuratorium. Die Young Business Leadership Academy (YBLA) ist strukturiert und formalisiert, mit festen Terminen und einer wissenschaftlich abgenommenen Abschlussarbeit. Sie verbindet eine professionelle Executive Education mit einem Stipendienprogramm.",
+      "Nein. TEG ist ein privatwirtschaftlich finanzierter Club zum Thema disziplinarische Führung, gegründet 1986. Führungskräfte engagieren sich als Referenten, Mentoren und Begleiter, im Beirat und im Kuratorium. Die Young Business Leadership Academy (YBLA) ist strukturiert und formalisiert, mit festen Terminen und einer Arbeit zu einem Management-Thema, die von Promovierten bewertet wird. Sie verbindet eine professionelle Executive Education mit einem Stipendienprogramm.",
     ],
   },
   {
@@ -55,13 +55,13 @@ const faqsDe: FaqEntry[] = [
       "Ist die Teilnahme an der YBLA kostenlos, und lohnt sich der zeitliche Aufwand?",
     answer: [
       "Die Teilnahme an der YBLA ist für Ausgewählte kostenfrei. Sie wird von Ehemaligen getragen, die heute im Top-Management stehen. Es fällt lediglich der Mitgliedsbeitrag des Vereins von 30 € an. Es ist gute Tradition, dass TEGler später selbst die nächste Generation fördern.",
-      "Der Aufwand ist real: drei Semester lang 10 bis 18 Stunden pro Woche, abends und samstags, mit festen Terminen und einer wissenschaftlich betreuten Abschlussarbeit. Dafür erhältst du ein Abschlusszeugnis, das deine Führungsreife bestätigt, und hakst einen Teil der Führungsfortbildung ab, die du sonst später neben dem Beruf absolvieren würdest. Mit dem Abschluss bist du TEGler auf Lebenszeit.",
+      "Der Aufwand ist real: drei Semester lang 10 bis 18 Stunden pro Woche, abends und samstags, mit festen Terminen und einer Arbeit, für die du Literatur auswertest und vier Führungskräfte befragst. Dafür erhältst du ein Abschlusszeugnis, das deine Führungsreife bestätigt, und hakst einen Teil der Führungsfortbildung ab, die du sonst später neben dem Beruf absolvieren würdest. Mit dem Abschluss bist du TEGler auf Lebenszeit.",
     ],
   },
   {
-    question: "Wie läuft die Abschlussarbeit der YBLA ab?",
+    question: "Wie läuft die Theoretische Arbeit zu einem Management-Thema ab?",
     answer: [
-      "In der YBLA-Abschlussarbeit verbindest du Literatur und Interviews mit Führungskräften zu einem eigenen Fachbeitrag. Du wählst ein Thema aus der Reihe der Management-Workshops, das dich besonders beschäftigt hat. Dazu recherchierst du die Literatur und führst Interviews mit vier Führungskräften, die mindestens eine Abteilung leiten, also selbst Führungskräfte unter sich haben. Aus beidem entsteht ein Beitrag, wie Unternehmen bei diesem Thema entscheiden, handeln und sich aufstellen sollten. Die Arbeit wird wissenschaftlich abgenommen.",
+      "In der YBLA schreibst du im zweiten Semester eine Theoretische Arbeit zu einem Management-Thema: einen Artikel, wie man ihn in einer Wirtschaftszeitung lesen würde. Das Thema wählst du zu Beginn des Semesters frei, nach deinem Interesse. Du arbeitest dich in die Literatur ein, entwickelst ein Interviewkonzept und führst Interviews mit vier Führungskräften, die mindestens eine Abteilung leiten, also selbst Führungskräfte unter sich haben. Im Artikel verbindest du deinen eigenen Text mit Zitaten aus diesen Interviews. Promovierte lesen deine Arbeit, ordnen sie ein und bewerten sie.",
     ],
   },
   {
@@ -88,7 +88,7 @@ const faqsEn: FaqEntry[] = [
   {
     question: "Is TEG a student initiative?",
     answer: [
-      "No. TEG is a privately funded club devoted to line management, founded in 1986. Executives give their time as speakers, mentors and companions, and on the advisory board and Kuratorium. The Young Business Leadership Academy (YBLA) is structured and formalised, with fixed dates and a final thesis that is assessed to academic standards. It combines professional executive education with a scholarship programme.",
+      "No. TEG is a privately funded club devoted to line management, founded in 1986. Executives give their time as speakers, mentors and companions, and on the advisory board and Kuratorium. The Young Business Leadership Academy (YBLA) is structured and formalised, with fixed dates and a paper on a management topic, assessed by PhD holders. It combines professional executive education with a scholarship programme.",
     ],
   },
   {
@@ -125,13 +125,13 @@ const faqsEn: FaqEntry[] = [
     question: "Is the YBLA free of charge, and is it worth the time it takes?",
     answer: [
       "Participation in the YBLA is free of charge for those selected. It is supported by alumni who are now in top management. The only cost is the association’s membership fee of €30. It is a fine tradition that TEGlers later support the next generation themselves.",
-      "The commitment is real: for three semesters, 10 to 18 hours a week, in the evenings and on Saturdays, with fixed dates and an academically supervised final thesis. In return you receive a certificate attesting to your readiness to lead, and complete part of the leadership training you would otherwise take later alongside your job. On graduating you are a TEGler for life.",
+      "The commitment is real: for three semesters, 10 to 18 hours a week, in the evenings and on Saturdays, with fixed dates and a paper for which you work through the literature and interview four executives. In return you receive a certificate attesting to your readiness to lead, and complete part of the leadership training you would otherwise take later alongside your job. On graduating you are a TEGler for life.",
     ],
   },
   {
-    question: "How does the YBLA final thesis work?",
+    question: "How does the Paper on a Management Topic work?",
     answer: [
-      "In the YBLA final thesis you combine the literature with interviews with executives into a paper of your own. You choose a topic from the series of management workshops that particularly engaged you. You research the literature and interview four executives who lead at least a department, and so have managers reporting to them. From both emerges a paper on how companies should decide, act and organise themselves on this topic. The thesis is assessed to academic standards.",
+      "In the second semester of the YBLA you write a Paper on a Management Topic: an article of the kind you would read in a business newspaper. You choose the topic freely at the start of the semester, according to your interests. You work through the literature, develop an interview concept and interview four executives who lead at least a department, and so have managers reporting to them. In the article you combine your own text with quotes from these interviews. PhD holders read your paper, place it in context and assess it.",
     ],
   },
   {
