@@ -117,10 +117,7 @@ const speakers = [
   },
 ];
 
-const officeHourLinks = [
-  "https://luma.com/ob8f4f61",
-  "https://luma.com/vk3famb0",
-];
+const officeHourLinks = ["https://luma.com/4v5gsewr"];
 
 const copy = {
   de: {
@@ -175,10 +172,7 @@ const copy = {
       whatsapp: "WhatsApp-Gruppe mit regelmäßigen Infos für Studierende",
       whatsappLink: "Zur WhatsApp-Gruppe",
       officeHours: "Online-Sprechstunden zur Bewerbung",
-      officeHourSlots: [
-        "Mo., 19. Oktober, 20–21 Uhr",
-        "Fr., 23. Oktober, 20–21 Uhr (Last Minute)",
-      ],
+      officeHourSlots: ["Mo., 21. Dezember, 20–21 Uhr"],
       eventsText:
         "Du möchtest wissen, was die Unternehmensführungen deutscher Firmen heute bewegt? Bewirb dich für die Teilnahme bei einem unserer Events.",
       eventsLink: "Zum Event-Kalender",
@@ -482,10 +476,7 @@ const copy = {
       whatsapp: "WhatsApp group with regular updates for students",
       whatsappLink: "Join the WhatsApp group",
       officeHours: "Online office hours on the application",
-      officeHourSlots: [
-        "Mon, 19 October, 8–9 pm",
-        "Fri, 23 October, 8–9 pm (last minute)",
-      ],
+      officeHourSlots: ["Mon, 21 December, 8–9 pm"],
       eventsText:
         "Would you like to know what occupies the leadership of German companies today? Apply to attend one of our events.",
       eventsLink: "View the event calendar",
