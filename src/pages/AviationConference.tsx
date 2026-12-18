@@ -40,7 +40,7 @@ const copy = {
       "9:30 bis 18:00 Uhr",
       "Oberpfaffenhofen bei München",
     ],
-    lede: "Ein Tag für die Menschen, die über Flotten, Triebwerke, Lieferketten und den Luftverkehrsstandort Deutschland entscheiden. Vier Keynotes, drei Panels und zehn Industry Talks auf einer Bühne.",
+    lede: "Ein Tag für die Menschen, die über Flotten, Triebwerke, Lieferketten und den Luftverkehrsstandort Deutschland entscheiden. Vier Keynotes, drei Panels und dreizehn Industry Talks auf einer Bühne.",
     viewProgramme: "Zum Programm",
     becomePartner: "Als Partner mitwirken",
     partnerSubject: "Aviation Management Conference 2027: Partnerschaft",
@@ -48,8 +48,8 @@ const copy = {
     facts: [
       ["150–200", "Teilnehmende, Teilnahme auf Bewerbung"],
       [
-        "17",
-        "Programmpunkte: 4\u00a0Keynotes, 3\u00a0Panels, 10\u00a0Industry\u00a0Talks",
+        "20",
+        "Programmpunkte: 4\u00a0Keynotes, 3\u00a0Panels, 13\u00a0Industry\u00a0Talks",
       ],
       ["1", "Tag, eine Bühne"],
     ],
@@ -99,11 +99,11 @@ const copy = {
     ],
     programmeHeading: "Programm",
     programmeNote:
-      "Stand Dezember 2026. Die Themen stehen weitgehend, drei Talk-Slots sind noch offen. Die Besetzung geben wir Ende Februar 2027 bekannt.",
+      "Stand Dezember 2026. Die Themen stehen weitgehend, sechs Talk-Slots sind noch offen. Die Besetzung geben wir Ende Februar 2027 bekannt.",
     span: (from: string, to: string) => `${from} bis ${to} Uhr`,
     kinds: { keynote: "Keynote", panel: "Panel", talks: "Industry Talks" },
-    talkLength: "je 15 Minuten",
-    openSlot: "Offener Slot:",
+    talkLength: "je 10 Minuten",
+    openSlots: (n: number) => `${n} offene Slots:`,
     proposeTopic: "Thema einreichen",
     topicSubject: "Aviation Management Conference 2027: Themenvorschlag",
     joinHeading: "Teilnahme",
@@ -132,8 +132,8 @@ const copy = {
     involveSpeakers: {
       title: "Für Referentinnen und Referenten",
       text: [
-        "Keynotes dauern 30 Minuten, Panels 30 bis 40 Minuten, Industry Talks 15 Minuten. Thema und Zuschnitt stimmen wir vorab ab. Durch Panels und Fragerunden führen gebriefte Mitglieder der TEG.",
-        "Drei Talk-Slots halten wir für Einreichungen frei. Schreiben Sie uns Thema und Referentin oder Referent in wenigen Sätzen.",
+        "Keynotes dauern 30 Minuten, Panels 30 bis 40 Minuten, Industry Talks 10 Minuten. Thema und Zuschnitt stimmen wir vorab ab. Durch Panels und Fragerunden führen gebriefte Mitglieder der TEG.",
+        "Sechs Talk-Slots halten wir für Einreichungen frei. Schreiben Sie uns Thema und Referentin oder Referent in wenigen Sätzen.",
       ],
     },
     involvePartners: {
@@ -164,7 +164,7 @@ const copy = {
   },
   en: {
     when: ["3 June 2027", "9:30 am to 6:00 pm", "Oberpfaffenhofen near Munich"],
-    lede: "One day for the people who decide on fleets, engines, supply chains and Germany's future as an aviation location. Four keynotes, three panels and ten industry talks on one stage. The conference is held in German.",
+    lede: "One day for the people who decide on fleets, engines, supply chains and Germany's future as an aviation location. Four keynotes, three panels and thirteen industry talks on one stage. The conference is held in German.",
     viewProgramme: "View programme",
     becomePartner: "Become a partner",
     partnerSubject: "Aviation Management Conference 2027: Partnership",
@@ -172,8 +172,8 @@ const copy = {
     facts: [
       ["150–200", "Participants, by application"],
       [
-        "17",
-        "Sessions: 4\u00a0keynotes, 3\u00a0panels, 10\u00a0industry\u00a0talks",
+        "20",
+        "Sessions: 4\u00a0keynotes, 3\u00a0panels, 13\u00a0industry\u00a0talks",
       ],
       ["1", "Day, one stage"],
     ],
@@ -223,11 +223,11 @@ const copy = {
     ],
     programmeHeading: "Programme",
     programmeNote:
-      "As of December 2026. Most topics are set; three talk slots are still open. Speakers will be announced at the end of February 2027.",
+      "As of December 2026. Most topics are set; six talk slots are still open. Speakers will be announced at the end of February 2027.",
     span: (from: string, to: string) => `${from} to ${to}`,
     kinds: { keynote: "Keynote", panel: "Panel", talks: "Industry talks" },
-    talkLength: "15 minutes each",
-    openSlot: "Open slot:",
+    talkLength: "10 minutes each",
+    openSlots: (n: number) => `${n} open slots:`,
     proposeTopic: "submit a topic",
     topicSubject: "Aviation Management Conference 2027: Topic proposal",
     joinHeading: "Participation",
@@ -256,8 +256,8 @@ const copy = {
     involveSpeakers: {
       title: "For speakers",
       text: [
-        "Keynotes last 30 minutes, panels 30 to 40 minutes, industry talks 15 minutes. We agree on topic and angle in advance. Panels and Q&A sessions are moderated by briefed TEG members.",
-        "We are keeping three talk slots open for submissions. Send us your topic and speaker in a few sentences.",
+        "Keynotes last 30 minutes, panels 30 to 40 minutes, industry talks 10 minutes. We agree on topic and angle in advance. Panels and Q&A sessions are moderated by briefed TEG members.",
+        "We are keeping six talk slots open for submissions. Send us your topic and speaker in a few sentences.",
       ],
     },
     involvePartners: {
@@ -321,9 +321,6 @@ const supplyChain = {
   },
 };
 
-/** 0 → "01". Fokus and Programm share the numbers: same three blocks. */
-const num = (i: number) => String(i + 1).padStart(2, "0");
-
 const SessionRow: React.FC<{ session: Session; lang: PageLang; t: Copy }> = ({
   session,
   lang,
@@ -348,15 +345,14 @@ const SessionRow: React.FC<{ session: Session; lang: PageLang; t: Copy }> = ({
       )}
       {session.talks ? (
         <ul className="talk-list">
-          {session.talks.map((talk) =>
-            talk === "open" ? (
-              <li className="open" key={talk}>
-                {t.openSlot}{" "}
-                <a href={mailto(t.topicSubject)}>{t.proposeTopic}</a>
-              </li>
-            ) : (
-              <li key={talk.de}>{talk[lang]}</li>
-            ),
+          {session.talks.map((talk) => (
+            <li key={talk.de}>{talk[lang]}</li>
+          ))}
+          {session.openSlots && (
+            <li className="open">
+              {t.openSlots(session.openSlots)}{" "}
+              <a href={mailto(t.topicSubject)}>{t.proposeTopic}</a>
+            </li>
           )}
         </ul>
       ) : (
@@ -444,9 +440,8 @@ const AviationConference: React.FC = () => {
             <h2 className="h2">{t.focusHeading}</h2>
           </div>
           <div className="topics">
-            {t.focus.map((topic, i) => (
+            {t.focus.map((topic) => (
               <div className="topic" key={topic.title}>
-                <span className="n">{num(i)}</span>
                 <h3>{topic.title}</h3>
                 <ul>
                   {topic.points.map((point) => (
@@ -465,10 +460,9 @@ const AviationConference: React.FC = () => {
             <h2 className="h2">{t.programmeHeading}</h2>
             <p className="intro">{t.programmeNote}</p>
           </div>
-          {programme.map((block, i) => (
+          {programme.map((block) => (
             <div className="block" key={block.title.de}>
               <div className="block-head">
-                <span className="n">{num(i)}</span>
                 <h3>{block.title[lang]}</h3>
                 <p>
                   {t.span(

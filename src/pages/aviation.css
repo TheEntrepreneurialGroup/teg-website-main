@@ -259,25 +259,18 @@
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 0 56px;
 }
-/* Number, title and list share their rows, so the three lists start level
+/* Title and list share their rows, so the three lists start level
    whatever the length of the titles. */
 .ev.amc .topic {
   display: grid;
   grid-template-rows: subgrid;
-  grid-row: span 3;
+  grid-row: span 2;
   row-gap: 0;
   border-top: 0;
   padding-top: 0;
 }
-.ev.amc .topic .n,
-.ev.amc .block-head .n {
-  display: block;
-  font: 600 15px/1 var(--display);
-  font-variant-numeric: normal;
-  color: var(--accent);
-}
 .ev.amc .topic h3 {
-  margin-top: 14px;
+  margin-top: 0;
   font-size: 24px;
   line-height: 1.25;
 }
@@ -301,13 +294,17 @@
 .ev.amc .block + .block {
   margin-top: 112px;
 }
-/* The block's title stays in view while its sessions scroll past. */
+/* A block's title stands on one line with its first session, then stays in
+   view while the sessions scroll past. */
+.ev.amc .block {
+  align-items: baseline;
+}
 .ev.amc .block-head {
   position: sticky;
   top: calc(var(--site-nav-h) + 40px);
 }
 .ev.amc .block-head h3 {
-  margin: 14px 0 0;
+  margin: 0;
   font: 600 26px/1.22 var(--font);
   letter-spacing: -0.015em;
   text-wrap: pretty;
@@ -365,7 +362,7 @@
   line-height: 1.42;
   text-wrap: pretty;
 }
-/* A slot kept free: muted like the logistics rows, only the link stands out. */
+/* Slots kept free: muted like the logistics rows, only the link stands out. */
 .ev.amc .talk-list .open {
   color: var(--ink-muted);
 }
@@ -629,7 +626,6 @@
     row-gap: 36px;
   }
   .ev.amc .topic h3 {
-    margin-top: 8px;
     font-size: 19px;
   }
   .ev.amc .topic ul {
@@ -649,7 +645,6 @@
     margin-top: 56px;
   }
   .ev.amc .block-head h3 {
-    margin-top: 8px;
     font-size: 21px;
   }
   .ev.amc .block-head p {
