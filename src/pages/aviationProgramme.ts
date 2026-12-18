@@ -1,8 +1,13 @@
 /**
  * Programme of the Aviation Management Conference, 3 June 2027, as of
- * December 2026. Most topics are set and three talk slots, one per block, are
- * deliberately kept open for submissions. Speakers follow at the end of
- * February 2027, so no session carries a name yet.
+ * December 2026. Most topics are set and six talk slots are deliberately
+ * kept open for submissions. Speakers follow at the end of February 2027, so
+ * no session carries a name yet.
+ *
+ * Industry talks run 10 minutes: 5 from 11:40, 4 from 14:50, 4 from 16:35,
+ * each slot with 5 to 10 minutes to spare for changing over. The totals (13
+ * talks, 20 sessions, 6 open) also stand in words in AviationConference.tsx:
+ * in the lede, the key figures, the programme note and "Mitwirken".
  *
  * Only start times are published. A block's span is the one place with an end
  * time. Times are 24-hour "H:MM"; `formatTime` renders them per language.
@@ -19,15 +24,14 @@ export type SessionKind =
   | "break"
   | "closing";
 
-/** A slot kept free for submissions: no title, the page links to propose one. */
-const OPEN_SLOT = "open";
-
 export interface Session {
   start: string;
   kind: SessionKind;
   title: L;
   /** The 10-minute talks in an "Industry Talks" slot, by title. */
-  talks?: (L | typeof OPEN_SLOT)[];
+  talks?: L[];
+  /** Further talks in the same slot still open for submissions. */
+  openSlots?: number;
 }
 
 export interface ProgrammeBlock {
@@ -105,8 +109,8 @@ export const programme: ProgrammeBlock[] = [
             de: "KI mit Zulassung: Was in Entwicklung, Fertigung und Wartung schon geht",
             en: "Certified AI: what already works in development, production and maintenance",
           },
-          OPEN_SLOT,
         ],
+        openSlots: 2,
       },
       {
         start: "12:40",
@@ -152,8 +156,8 @@ export const programme: ProgrammeBlock[] = [
             de: "Flugzeuge fehlen: Wie Airlines mit Lieferverzug und stehenden Triebwerken planen",
             en: "Aircraft shortage: how airlines plan around delivery delays and grounded engines",
           },
-          OPEN_SLOT,
         ],
+        openSlots: 2,
       },
       { start: "15:35", kind: "break", title: COFFEE },
     ],
@@ -187,8 +191,8 @@ export const programme: ProgrammeBlock[] = [
             de: "Drohnenabwehr am Flughafen",
             en: "Counter-drone defence at airports",
           },
-          OPEN_SLOT,
         ],
+        openSlots: 2,
       },
       {
         start: "17:20",

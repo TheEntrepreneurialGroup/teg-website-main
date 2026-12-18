@@ -362,7 +362,7 @@
   line-height: 1.42;
   text-wrap: pretty;
 }
-/* A slot kept free: muted like the logistics rows, only the link stands out. */
+/* Slots kept free: muted like the logistics rows, only the link stands out. */
 .ev.amc .talk-list .open {
   color: var(--ink-muted);
 }
