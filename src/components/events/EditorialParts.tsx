@@ -114,19 +114,30 @@ export const CalendlyInline: React.FC<{ url: string; title: string }> = ({
 export interface ContactPerson {
   name: string;
   role: string;
-  /** Omitted until a portrait is at hand. */
+  /** Omitted until a portrait is at hand; the card then shows initials. */
   photo?: string;
   email: string;
   phone?: string;
   linkedin?: string;
 }
 
+/** "Markus Ramsauer" → "MR". */
+const initials = (name: string) =>
+  name
+    .split(" ")
+    .map((part) => part[0])
+    .join("");
+
 export const ContactCard: React.FC<{
   person: ContactPerson;
 }> = ({ person }) => (
   <article className="contact">
-    {person.photo && (
+    {person.photo ? (
       <img src={person.photo} alt={person.name} loading="lazy" />
+    ) : (
+      <div className="monogram" aria-hidden="true">
+        {initials(person.name)}
+      </div>
     )}
     <h3>{person.name}</h3>
     <p className="role">{person.role}</p>

@@ -498,7 +498,7 @@ const de = {
     "8. Dezember 2026 in München: ein Konferenztag zu Automatisierung und Geopolitik in der Lieferkette, mit 80 Teilnehmern.",
   "seo.aviationConference.title": "Aviation Management Conference 2027 | TEG",
   "seo.aviationConference.description":
-    "Aviation Management Conference der TEG am 3. Juni 2027 in München. Programm, Speaker und Anmeldung folgen in Kürze.",
+    "Frontier Civil Aviation: Konferenz am 3. Juni 2027 in Oberpfaffenhofen bei München zu Flotte, Triebwerken, Lieferkette und Standort Deutschland.",
   "seo.enterpriseSalesSummit.title":
     "Enterprise Sales Summit 2027 in München | TEG",
   "seo.enterpriseSalesSummit.description":

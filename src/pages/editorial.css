@@ -1203,6 +1203,16 @@
   aspect-ratio: 3 / 4;
   object-fit: cover;
 }
+/* Stands in for a portrait that is still to come, in the same format. */
+.ev .contact .monogram {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 3 / 4;
+  background: var(--accent);
+  color: var(--on-accent);
+  font: 500 clamp(22px, 5vw, 64px) / 1 var(--font);
+  letter-spacing: 0.02em;
+}
 .ev .contact h3 {
   font: 600 18px/1.25 var(--font);
   margin: 4px 0 0;
@@ -1362,7 +1372,8 @@
     row-gap: 4px;
     align-content: start;
   }
-  .ev .contact img {
+  .ev .contact img,
+  .ev .contact .monogram {
     grid-row: 1 / span 5;
     aspect-ratio: 4 / 5;
   }

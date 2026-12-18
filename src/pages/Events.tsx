@@ -145,7 +145,7 @@ interface AgendaItem {
   date: string;
   location?: string;
   title: string;
-  theme: string;
+  theme?: string;
   /** Full sentences below the theme. */
   description?: string;
   details?: string[];
@@ -162,7 +162,7 @@ const AgendaRow: React.FC<{ item: AgendaItem; t: Copy }> = ({ item, t }) => {
       </p>
       <div className="what">
         <h3>{item.title}</h3>
-        <p className="theme">{item.theme}</p>
+        {item.theme && <p className="theme">{item.theme}</p>}
         {item.description && <p className="summary">{item.description}</p>}
         {item.details && item.details.length > 0 && (
           <p className="details">{item.details.join(" · ")}</p>
@@ -243,9 +243,13 @@ const Events: React.FC = () => {
                       date: text(conf.date),
                       location: conf.location && text(conf.location),
                       title: text(conf.title),
+                      // The "to be announced" line stands in only while a
+                      // conference has nothing to say about its content.
                       theme: conf.theme
                         ? text(conf.theme)
-                        : t.conferencePending,
+                        : conf.description
+                          ? undefined
+                          : t.conferencePending,
                       description: conf.description && text(conf.description),
                       details: conf.details?.map(text),
                       page: localizePath(conf.page),

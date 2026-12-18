@@ -95,8 +95,12 @@ export const upcomingConferences: UpcomingConference[] = [
       en: "3 June 2027",
     },
     location: {
-      de: "München",
-      en: "Munich",
+      de: "Oberpfaffenhofen bei München",
+      en: "Oberpfaffenhofen near Munich",
+    },
+    description: {
+      de: "Frontier Civil Aviation: ein Tag zu Flotte, Triebwerken, Lieferkette und Luftverkehrsstandort Deutschland. Das Programm ist online, die Besetzung folgt Ende Februar 2027.",
+      en: "Frontier Civil Aviation: one day on fleets, engines, supply chains and Germany as an aviation location. The programme is online; speakers will be announced at the end of February 2027.",
     },
     page: "/conferences/aviation-management-conference",
   },
