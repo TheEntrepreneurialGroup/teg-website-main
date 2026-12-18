@@ -1,7 +1,8 @@
 /**
  * Programme of the Aviation Management Conference, 3 June 2027, as of
- * December 2026. The topics are set; speakers follow at the end of February
- * 2027, so no session carries a name yet.
+ * December 2026. Most topics are set and three talk slots, one per block, are
+ * deliberately kept open for submissions. Speakers follow at the end of
+ * February 2027, so no session carries a name yet.
  *
  * Only start times are published. A block's span is the one place with an end
  * time. Times are 24-hour "H:MM"; `formatTime` renders them per language.
@@ -18,12 +19,15 @@ export type SessionKind =
   | "break"
   | "closing";
 
+/** A slot kept free for submissions: no title, the page links to propose one. */
+const OPEN_SLOT = "open";
+
 export interface Session {
   start: string;
   kind: SessionKind;
   title: L;
-  /** Titles of the 15-minute talks in an "Industry Talks" slot. */
-  talks?: L[];
+  /** The 15-minute talks in an "Industry Talks" slot, by title. */
+  talks?: (L | typeof OPEN_SLOT)[];
 }
 
 export interface ProgrammeBlock {
@@ -98,13 +102,10 @@ export const programme: ProgrammeBlock[] = [
             en: "Civil and defence: two customers, one supply chain",
           },
           {
-            de: "Weniger Teile, weniger Lieferanten: Wie 3D-Druck komplexe Baugruppen vereinfacht",
-            en: "Fewer parts, fewer suppliers: how 3D printing simplifies complex assemblies",
-          },
-          {
             de: "KI mit Zulassung: Was in Entwicklung, Fertigung und Wartung schon geht",
             en: "Certified AI: what already works in development, production and maintenance",
           },
+          OPEN_SLOT,
         ],
       },
       {
@@ -148,13 +149,10 @@ export const programme: ProgrammeBlock[] = [
             en: "Skilled staff: where will pilots, technicians and engineers come from?",
           },
           {
-            de: "SAF: Was kostet die Quote, und wer liefert?",
-            en: "SAF: what does the mandate cost, and who delivers?",
-          },
-          {
             de: "Flugzeuge fehlen: Wie Airlines mit Lieferverzug und stehenden Triebwerken planen",
             en: "Aircraft shortage: how airlines plan around delivery delays and grounded engines",
           },
+          OPEN_SLOT,
         ],
       },
       { start: "15:35", kind: "break", title: COFFEE },
@@ -186,13 +184,10 @@ export const programme: ProgrammeBlock[] = [
             en: "Air traffic control: more capacity with AI and remote towers",
           },
           {
-            de: "Automatisierung am Flughafen: Was sich auf dem Vorfeld rechnet",
-            en: "Airport automation: what pays off on the apron",
-          },
-          {
             de: "Drohnenabwehr am Flughafen",
             en: "Counter-drone defence at airports",
           },
+          OPEN_SLOT,
         ],
       },
       {
