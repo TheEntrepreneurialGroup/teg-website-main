@@ -40,7 +40,7 @@ const copy = {
       "9:30 bis 18:00 Uhr",
       "Oberpfaffenhofen bei München",
     ],
-    lede: "Ein Tag für die Menschen, die über Flotten, Triebwerke, Lieferketten und den Luftverkehrsstandort Deutschland entscheiden. Vier Keynotes, drei Panels und dreizehn Industry Talks auf einer Bühne.",
+    lede: "Ein Tag für die Menschen, die über Flotten, Triebwerke, Lieferketten und den Luftverkehrsstandort Deutschland entscheiden. Vier Keynotes, drei Panels und 13 kurze Industry Talks auf einer Bühne.",
     viewProgramme: "Zum Programm",
     becomePartner: "Als Partner mitwirken",
     partnerSubject: "Aviation Management Conference 2027: Partnerschaft",
@@ -79,7 +79,7 @@ const copy = {
       {
         title: "Betreiber: Luftrettung und Airlines",
         points: [
-          "Luftrettung als Innovationslabor",
+          "Luftrettung als Innovationstreiber",
           "Die nächste Hubschraubergeneration aus Sicht der Betreiber",
           "Airlines zwischen Lieferverzug und stehenden Triebwerken",
           "SAF: Kosten der Quote und Lieferfähigkeit",
@@ -103,7 +103,7 @@ const copy = {
     span: (from: string, to: string) => `${from} bis ${to} Uhr`,
     kinds: { keynote: "Keynote", panel: "Panel", talks: "Industry Talks" },
     talkLength: "je 10 Minuten",
-    openSlots: (n: number) => `${n} offene Slots:`,
+    openSlots: { 1: "Ein offener Slot:", 2: "Zwei offene Slots:" },
     proposeTopic: "Thema einreichen",
     topicSubject: "Aviation Management Conference 2027: Themenvorschlag",
     joinHeading: "Teilnahme",
@@ -132,8 +132,8 @@ const copy = {
     involveSpeakers: {
       title: "Für Referentinnen und Referenten",
       text: [
-        "Keynotes dauern 30 Minuten, Panels 30 bis 40 Minuten, Industry Talks 10 Minuten. Thema und Zuschnitt stimmen wir vorab ab. Durch Panels und Fragerunden führen gebriefte Mitglieder der TEG.",
-        "Sechs Talk-Slots halten wir für Einreichungen frei. Schreiben Sie uns Thema und Referentin oder Referent in wenigen Sätzen.",
+        "Eine Keynote besteht aus etwa 20 Minuten Vortrag und 10 Minuten Fragen, ein Panel aus 30 Minuten Gespräch und 10 Minuten Fragen. Industry Talks dauern 10 Minuten. Thema und Zuschnitt stimmen wir vorab ab. Durch Panels und Fragerunden führen gebriefte Mitglieder der TEG.",
+        "Sechs Talk-Slots von je 10 Minuten halten wir für Einreichungen frei. Schreiben Sie uns Thema und Referentin oder Referent in wenigen Sätzen.",
       ],
     },
     involvePartners: {
@@ -164,7 +164,7 @@ const copy = {
   },
   en: {
     when: ["3 June 2027", "9:30 am to 6:00 pm", "Oberpfaffenhofen near Munich"],
-    lede: "One day for the people who decide on fleets, engines, supply chains and Germany's future as an aviation location. Four keynotes, three panels and thirteen industry talks on one stage. The conference is held in German.",
+    lede: "One day for the people who decide on fleets, engines, supply chains and Germany's future as an aviation location. Four keynotes, three panels and 13 short industry talks on one stage. The conference is held in German.",
     viewProgramme: "View programme",
     becomePartner: "Become a partner",
     partnerSubject: "Aviation Management Conference 2027: Partnership",
@@ -203,7 +203,7 @@ const copy = {
       {
         title: "Operators: air rescue and airlines",
         points: [
-          "Air rescue as an innovation lab",
+          "Air rescue as a driver of innovation",
           "The next helicopter generation from the operators' point of view",
           "Airlines between delivery delays and grounded engines",
           "SAF: cost of the mandate and supply",
@@ -227,7 +227,7 @@ const copy = {
     span: (from: string, to: string) => `${from} to ${to}`,
     kinds: { keynote: "Keynote", panel: "Panel", talks: "Industry talks" },
     talkLength: "10 minutes each",
-    openSlots: (n: number) => `${n} open slots:`,
+    openSlots: { 1: "One open slot:", 2: "Two open slots:" },
     proposeTopic: "submit a topic",
     topicSubject: "Aviation Management Conference 2027: Topic proposal",
     joinHeading: "Participation",
@@ -256,8 +256,8 @@ const copy = {
     involveSpeakers: {
       title: "For speakers",
       text: [
-        "Keynotes last 30 minutes, panels 30 to 40 minutes, industry talks 10 minutes. We agree on topic and angle in advance. Panels and Q&A sessions are moderated by briefed TEG members.",
-        "We are keeping six talk slots open for submissions. Send us your topic and speaker in a few sentences.",
+        "A keynote is about 20 minutes of talk followed by 10 minutes of questions; a panel is 30 minutes of discussion followed by 10 minutes of questions. Industry talks last 10 minutes. We agree on topic and angle in advance. Panels and Q&A sessions are moderated by briefed TEG members.",
+        "We are keeping six talk slots of 10 minutes each open for submissions. Send us your topic and speaker in a few sentences.",
       ],
     },
     involvePartners: {
@@ -350,7 +350,7 @@ const SessionRow: React.FC<{ session: Session; lang: PageLang; t: Copy }> = ({
           ))}
           {session.openSlots && (
             <li className="open">
-              {t.openSlots(session.openSlots)}{" "}
+              {t.openSlots[session.openSlots]}{" "}
               <a href={mailto(t.topicSubject)}>{t.proposeTopic}</a>
             </li>
           )}
