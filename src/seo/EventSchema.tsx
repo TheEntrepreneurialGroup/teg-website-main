@@ -20,6 +20,8 @@ interface EventFacts {
   startDate: string;
   endDate?: string;
   venue?: { name: string; streetAddress: string };
+  /** Place name when the event is not in Munich. */
+  place?: Record<PageLang, string>;
   /** Language the event is held in. */
   inLanguage?: string;
   image?: string;
@@ -43,7 +45,13 @@ const facts: Record<string, EventFacts> = {
     price: "60",
   },
   "aviation-management-conference-2027": {
-    startDate: "2027-06-03",
+    startDate: "2027-06-03T09:30:00+02:00",
+    endDate: "2027-06-03T18:00:00+02:00",
+    place: {
+      de: "Oberpfaffenhofen bei München",
+      en: "Oberpfaffenhofen near Munich",
+    },
+    inLanguage: "de",
   },
   "enterprise-sales-summit-2027": {
     startDate: "2027-01-19T17:00:00+01:00",
@@ -68,7 +76,7 @@ function eventSchema(id: string, lang: PageLang) {
   );
   const fact = facts[id];
   if (!listed || !fact || !listed.page) return undefined;
-  const city = lang === "de" ? "München" : "Munich";
+  const city = fact.place?.[lang] ?? (lang === "de" ? "München" : "Munich");
   // Theme or topic first, then the sentences shown on /events.
   const headline = "theme" in listed ? listed.theme : listed.topic;
   const description = [headline, listed.description]

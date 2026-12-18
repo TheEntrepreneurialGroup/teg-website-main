@@ -488,7 +488,7 @@ const en = {
     "8 December 2026 in Munich: a conference day on automation and geopolitics in the supply chain, with 80 participants. Held in German.",
   "seo.aviationConference.title": "Aviation Management Conference 2027 | TEG",
   "seo.aviationConference.description":
-    "TEG Aviation Management Conference on 3 June 2027 in Munich. Held in German; programme, speakers and registration will be announced soon.",
+    "Frontier Civil Aviation: conference on 3 June 2027 in Oberpfaffenhofen near Munich on fleets, engines, supply chains and Germany as a location.",
   "seo.enterpriseSalesSummit.title":
     "Enterprise Sales Summit 2027 in Munich | TEG",
   "seo.enterpriseSalesSummit.description":
