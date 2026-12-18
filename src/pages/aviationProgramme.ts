@@ -31,7 +31,7 @@ export interface Session {
   /** The 10-minute talks in an "Industry Talks" slot, by title. */
   talks?: L[];
   /** Further talks in the same slot still open for submissions. */
-  openSlots?: number;
+  openSlots?: 1 | 2;
 }
 
 export interface ProgrammeBlock {
@@ -41,7 +41,7 @@ export interface ProgrammeBlock {
   sessions: Session[];
 }
 
-/** "13:50" → "13:50" in German, "1:50 pm" in English. */
+/** "13:40" → "13:40" in German, "1:40 pm" in English. */
 export function formatTime(time: string, lang: PageLang): string {
   if (lang === "de") return time;
   const [hours, minutes] = time.split(":").map(Number);
@@ -124,19 +124,19 @@ export const programme: ProgrammeBlock[] = [
       de: "Betreiber: Luftrettung und Airlines",
       en: "Operators: air rescue and airlines",
     },
-    from: "13:50",
+    from: "13:40",
     to: "15:35",
     sessions: [
       {
-        start: "13:50",
+        start: "13:40",
         kind: "keynote",
         title: {
-          de: "Luftrettung als Innovationslabor: Was ein Betreiber vom Hersteller verlangt",
-          en: "Air rescue as an innovation lab: what an operator expects from manufacturers",
+          de: "Luftrettung als Innovationstreiber: Was ein Betreiber vom Hersteller verlangt",
+          en: "Air rescue as a driver of innovation: what an operator expects from manufacturers",
         },
       },
       {
-        start: "14:20",
+        start: "14:10",
         kind: "panel",
         title: {
           de: "Schneller, sparsamer, teurer? Was die nächste Hubschraubergeneration für Betreiber bedeutet",
@@ -167,11 +167,11 @@ export const programme: ProgrammeBlock[] = [
       de: "Neue Hersteller, Infrastruktur, Standort",
       en: "New manufacturers, infrastructure, Germany as a location",
     },
-    from: "16:05",
+    from: "15:55",
     to: "18:00",
     sessions: [
       {
-        start: "16:05",
+        start: "15:55",
         kind: "panel",
         title: {
           de: "Neue Flugzeuge, neue Hersteller: Wer finanziert, wer lässt zu?",
