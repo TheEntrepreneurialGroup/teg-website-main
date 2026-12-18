@@ -99,10 +99,13 @@ const copy = {
     ],
     programmeHeading: "Programm",
     programmeNote:
-      "Stand Dezember 2026. Die Themen stehen, die Besetzung geben wir Ende Februar 2027 bekannt.",
+      "Stand Dezember 2026. Die Themen stehen weitgehend, drei Talk-Slots sind noch offen. Die Besetzung geben wir Ende Februar 2027 bekannt.",
     span: (from: string, to: string) => `${from} bis ${to} Uhr`,
     kinds: { keynote: "Keynote", panel: "Panel", talks: "Industry Talks" },
     talkLength: "je 15 Minuten",
+    openSlot: "Offener Slot:",
+    proposeTopic: "Thema einreichen",
+    topicSubject: "Aviation Management Conference 2027: Themenvorschlag",
     joinHeading: "Teilnahme",
     terms: [
       ["Datum", "3. Juni 2027, 9:30 bis 18:00 Uhr, danach Get-together"],
@@ -128,7 +131,10 @@ const copy = {
     involveHeading: "Mitwirken",
     involveSpeakers: {
       title: "Für Referentinnen und Referenten",
-      text: "Keynotes dauern 30 Minuten, Panels 30 bis 40 Minuten, Industry Talks 15 Minuten. Thema und Zuschnitt stimmen wir vorab ab. Durch Panels und Fragerunden führen gebriefte Mitglieder der TEG.",
+      text: [
+        "Keynotes dauern 30 Minuten, Panels 30 bis 40 Minuten, Industry Talks 15 Minuten. Thema und Zuschnitt stimmen wir vorab ab. Durch Panels und Fragerunden führen gebriefte Mitglieder der TEG.",
+        "Drei Talk-Slots halten wir für Einreichungen frei. Schreiben Sie uns Thema und Referentin oder Referent in wenigen Sätzen.",
+      ],
     },
     involvePartners: {
       title: "Als Partner",
@@ -217,10 +223,13 @@ const copy = {
     ],
     programmeHeading: "Programme",
     programmeNote:
-      "As of December 2026. The topics are set; speakers will be announced at the end of February 2027.",
+      "As of December 2026. Most topics are set; three talk slots are still open. Speakers will be announced at the end of February 2027.",
     span: (from: string, to: string) => `${from} to ${to}`,
     kinds: { keynote: "Keynote", panel: "Panel", talks: "Industry talks" },
     talkLength: "15 minutes each",
+    openSlot: "Open slot:",
+    proposeTopic: "submit a topic",
+    topicSubject: "Aviation Management Conference 2027: Topic proposal",
     joinHeading: "Participation",
     terms: [
       ["Date", "3 June 2027, 9:30 am to 6:00 pm, followed by a get-together"],
@@ -246,7 +255,10 @@ const copy = {
     involveHeading: "Get involved",
     involveSpeakers: {
       title: "For speakers",
-      text: "Keynotes last 30 minutes, panels 30 to 40 minutes, industry talks 15 minutes. We agree on topic and angle in advance. Panels and Q&A sessions are moderated by briefed TEG members.",
+      text: [
+        "Keynotes last 30 minutes, panels 30 to 40 minutes, industry talks 15 minutes. We agree on topic and angle in advance. Panels and Q&A sessions are moderated by briefed TEG members.",
+        "We are keeping three talk slots open for submissions. Send us your topic and speaker in a few sentences.",
+      ],
     },
     involvePartners: {
       title: "As a partner",
@@ -285,8 +297,10 @@ const contacts: Omit<ContactPerson, "role">[] = [
   // Portrait follows; until then the card shows his initials.
   { name: "Can Canitez", email: "can.canitez@teg-ev.de" },
 ];
-/** Receives the partner enquiries sent from the hero. */
-const partnerContact = contacts[0];
+/** Receives the partner enquiries and the topic proposals sent from the page. */
+const enquiries = contacts[0];
+const mailto = (subject: string) =>
+  `mailto:${enquiries.email}?subject=${encodeURIComponent(subject)}`;
 
 /**
  * The most recent conference leads the list. It is not in `pastConferences`
@@ -334,9 +348,16 @@ const SessionRow: React.FC<{ session: Session; lang: PageLang; t: Copy }> = ({
       )}
       {session.talks ? (
         <ul className="talk-list">
-          {session.talks.map((talk) => (
-            <li key={talk.de}>{talk[lang]}</li>
-          ))}
+          {session.talks.map((talk) =>
+            talk === "open" ? (
+              <li className="open" key={talk}>
+                {t.openSlot}{" "}
+                <a href={mailto(t.topicSubject)}>{t.proposeTopic}</a>
+              </li>
+            ) : (
+              <li key={talk.de}>{talk[lang]}</li>
+            ),
+          )}
         </ul>
       ) : (
         <h4>{session.title[lang]}</h4>
@@ -377,12 +398,7 @@ const AviationConference: React.FC = () => {
               {t.viewProgramme}
               <ArrowRight size={16} strokeWidth={1.5} aria-hidden="true" />
             </a>
-            <a
-              className="btn ghost"
-              href={`mailto:${partnerContact.email}?subject=${encodeURIComponent(
-                t.partnerSubject,
-              )}`}
-            >
+            <a className="btn ghost" href={mailto(t.partnerSubject)}>
               {t.becomePartner}
             </a>
           </div>
@@ -496,7 +512,9 @@ const AviationConference: React.FC = () => {
           <div className="involve">
             <div>
               <h3>{t.involveSpeakers.title}</h3>
-              <p>{t.involveSpeakers.text}</p>
+              {t.involveSpeakers.text.map((paragraph) => (
+                <p key={paragraph}>{paragraph}</p>
+              ))}
             </div>
             <div>
               <h3>{t.involvePartners.title}</h3>

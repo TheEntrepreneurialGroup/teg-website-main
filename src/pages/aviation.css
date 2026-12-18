@@ -365,6 +365,10 @@
   line-height: 1.42;
   text-wrap: pretty;
 }
+/* A slot kept free: muted like the logistics rows, only the link stands out. */
+.ev.amc .talk-list .open {
+  color: var(--ink-muted);
+}
 /* Welcome, breaks and closing: one quiet line each. */
 .ev.amc .session.quiet time {
   font-weight: 500;
@@ -412,6 +416,9 @@
 .ev.amc .involve ul {
   margin: 0;
 }
+.ev.amc .involve p + p {
+  margin-top: 12px;
+}
 .ev.amc .involve ul {
   list-style: none;
   padding: 0;
@@ -425,6 +432,7 @@
   grid-column: 1 / -1;
 }
 .ev.amc .involve-closing a,
+.ev.amc .talk-list a,
 .ev.amc .intro a {
   text-decoration: underline;
   text-decoration-thickness: 1px;
