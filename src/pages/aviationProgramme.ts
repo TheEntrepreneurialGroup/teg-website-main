@@ -26,7 +26,7 @@ export interface Session {
   start: string;
   kind: SessionKind;
   title: L;
-  /** The 15-minute talks in an "Industry Talks" slot, by title. */
+  /** The 10-minute talks in an "Industry Talks" slot, by title. */
   talks?: (L | typeof OPEN_SLOT)[];
 }
 

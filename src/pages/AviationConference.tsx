@@ -102,7 +102,7 @@ const copy = {
       "Stand Dezember 2026. Die Themen stehen weitgehend, drei Talk-Slots sind noch offen. Die Besetzung geben wir Ende Februar 2027 bekannt.",
     span: (from: string, to: string) => `${from} bis ${to} Uhr`,
     kinds: { keynote: "Keynote", panel: "Panel", talks: "Industry Talks" },
-    talkLength: "je 15 Minuten",
+    talkLength: "je 10 Minuten",
     openSlot: "Offener Slot:",
     proposeTopic: "Thema einreichen",
     topicSubject: "Aviation Management Conference 2027: Themenvorschlag",
@@ -132,7 +132,7 @@ const copy = {
     involveSpeakers: {
       title: "Für Referentinnen und Referenten",
       text: [
-        "Keynotes dauern 30 Minuten, Panels 30 bis 40 Minuten, Industry Talks 15 Minuten. Thema und Zuschnitt stimmen wir vorab ab. Durch Panels und Fragerunden führen gebriefte Mitglieder der TEG.",
+        "Keynotes dauern 30 Minuten, Panels 30 bis 40 Minuten, Industry Talks 10 Minuten. Thema und Zuschnitt stimmen wir vorab ab. Durch Panels und Fragerunden führen gebriefte Mitglieder der TEG.",
         "Drei Talk-Slots halten wir für Einreichungen frei. Schreiben Sie uns Thema und Referentin oder Referent in wenigen Sätzen.",
       ],
     },
@@ -226,7 +226,7 @@ const copy = {
       "As of December 2026. Most topics are set; three talk slots are still open. Speakers will be announced at the end of February 2027.",
     span: (from: string, to: string) => `${from} to ${to}`,
     kinds: { keynote: "Keynote", panel: "Panel", talks: "Industry talks" },
-    talkLength: "15 minutes each",
+    talkLength: "10 minutes each",
     openSlot: "Open slot:",
     proposeTopic: "submit a topic",
     topicSubject: "Aviation Management Conference 2027: Topic proposal",
@@ -256,7 +256,7 @@ const copy = {
     involveSpeakers: {
       title: "For speakers",
       text: [
-        "Keynotes last 30 minutes, panels 30 to 40 minutes, industry talks 15 minutes. We agree on topic and angle in advance. Panels and Q&A sessions are moderated by briefed TEG members.",
+        "Keynotes last 30 minutes, panels 30 to 40 minutes, industry talks 10 minutes. We agree on topic and angle in advance. Panels and Q&A sessions are moderated by briefed TEG members.",
         "We are keeping three talk slots open for submissions. Send us your topic and speaker in a few sentences.",
       ],
     },
@@ -320,9 +320,6 @@ const supplyChain = {
     en: "More than 20 speakers, including from Intel, Siltronic and ams Osram.",
   },
 };
-
-/** 0 → "01". Fokus and Programm share the numbers: same three blocks. */
-const num = (i: number) => String(i + 1).padStart(2, "0");
 
 const SessionRow: React.FC<{ session: Session; lang: PageLang; t: Copy }> = ({
   session,
@@ -444,9 +441,8 @@ const AviationConference: React.FC = () => {
             <h2 className="h2">{t.focusHeading}</h2>
           </div>
           <div className="topics">
-            {t.focus.map((topic, i) => (
+            {t.focus.map((topic) => (
               <div className="topic" key={topic.title}>
-                <span className="n">{num(i)}</span>
                 <h3>{topic.title}</h3>
                 <ul>
                   {topic.points.map((point) => (
@@ -465,10 +461,9 @@ const AviationConference: React.FC = () => {
             <h2 className="h2">{t.programmeHeading}</h2>
             <p className="intro">{t.programmeNote}</p>
           </div>
-          {programme.map((block, i) => (
+          {programme.map((block) => (
             <div className="block" key={block.title.de}>
               <div className="block-head">
-                <span className="n">{num(i)}</span>
                 <h3>{block.title[lang]}</h3>
                 <p>
                   {t.span(
