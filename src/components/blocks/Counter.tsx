@@ -25,7 +25,7 @@ const Counter = ({ value }: { value: string }) => {
         if (!entry.isIntersecting) return;
         observer.disconnect();
         controls = animate(0, numericValue, {
-          duration: 2,
+          duration: 0.8,
           ease: "easeOut",
           onUpdate: (latest) => setDisplayValue(Math.floor(latest)),
         });
