@@ -5,6 +5,7 @@ import {
   Linkedin,
   MousePointer2,
   ChevronRight,
+  ChevronDown,
   Target,
   CheckCircle2,
   Calendar,
@@ -260,6 +261,8 @@ const copy = {
     },
     program: {
       title: "YBLA Programm-Aufbau",
+      more: "Mehr",
+      less: "Weniger",
       facts: [
         { val: "3", label: "Semester parallel zum Studium" },
         { val: "9", label: "Module bis zum Abschluss" },
@@ -553,6 +556,8 @@ const copy = {
     },
     program: {
       title: "YBLA Programme Structure",
+      more: "More",
+      less: "Less",
       facts: [
         { val: "3", label: "Semesters alongside your studies" },
         { val: "9", label: "Modules to graduation" },
@@ -1461,6 +1466,16 @@ const HeroAnnotations = () => {
   );
 };
 
+const ProgramPoints = ({ points }: { points: readonly string[] }) => (
+  <ul className="mt-1 space-y-1 list-disc list-inside marker:text-white marker:text-xs">
+    {points.map((p) => (
+      <li key={p} className="text-slate-400 text-sm md:text-base leading-snug">
+        {p}
+      </li>
+    ))}
+  </ul>
+);
+
 const ProgramTimeline = () => {
   const t = copy[usePageLang()].program;
   const programSteps = t.steps;
@@ -1612,18 +1627,27 @@ const ProgramTimeline = () => {
                                 {m.desc}
                               </p>
                             )}
-                            {"points" in m && (
-                              <ul className="mt-1 space-y-1 list-disc list-inside marker:text-white marker:text-xs">
-                                {m.points.map((p) => (
-                                  <li
-                                    key={p}
-                                    className="text-slate-400 text-sm md:text-base leading-snug"
-                                  >
-                                    {p}
-                                  </li>
-                                ))}
-                              </ul>
-                            )}
+                            {"points" in m &&
+                              ("desc" in m ? (
+                                // Mit Beschreibung: Stichpunkte erst auf Klick
+                                <details className="group mt-1">
+                                  <summary className="inline-flex cursor-pointer list-none items-center gap-1 text-[#B7860B] hover:text-white text-xs font-bold uppercase tracking-[0.2em] transition-colors [&::-webkit-details-marker]:hidden">
+                                    <span className="group-open:hidden">
+                                      {t.more}
+                                    </span>
+                                    <span className="hidden group-open:inline">
+                                      {t.less}
+                                    </span>
+                                    <ChevronDown
+                                      size={14}
+                                      className="transition-transform group-open:rotate-180"
+                                    />
+                                  </summary>
+                                  <ProgramPoints points={m.points} />
+                                </details>
+                              ) : (
+                                <ProgramPoints points={m.points} />
+                              ))}
                           </div>
                         </li>
                       ))}
