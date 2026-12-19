@@ -161,7 +161,7 @@ const copy = {
       applicationLink: "Zur Bewerbung",
       whatsapp: "WhatsApp-Gruppe mit regelmäßigen Infos für Studierende",
       whatsappLink: "Zur WhatsApp-Gruppe",
-      officeHours: "Online-Sprechstunden zur Bewerbung",
+      officeHours: "Nächste Online-Sprechstunde zur Bewerbung",
       officeHourSlots: ["Mo., 21. Dezember, 20–21 Uhr"],
       eventsText:
         "Du möchtest wissen, was die Unternehmensführungen deutscher Firmen heute bewegt? Bewirb dich für die Teilnahme bei einem unserer Events.",
@@ -456,7 +456,7 @@ const copy = {
       applicationLink: "Apply",
       whatsapp: "WhatsApp group with regular updates for students",
       whatsappLink: "Join the WhatsApp group",
-      officeHours: "Online office hours on the application",
+      officeHours: "Next online office hours on the application",
       officeHourSlots: ["Mon, 21 December, 8–9 pm"],
       eventsText:
         "Would you like to know what occupies the leadership of German companies today? Apply to attend one of our events.",
