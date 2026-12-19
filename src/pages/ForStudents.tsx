@@ -147,11 +147,15 @@ const copy = {
           richten uns an <strong>alle Fachrichtungen und Studiengänge</strong>.
         </>
       ),
-      application: (
+      application: (date: string | null) => (
         <>
-          Bewerbung zur YBLA{" "}
-          <strong className="text-[#0F2B57]">jederzeit offen</strong>, für den
-          Start in einem der drei kommenden Semester
+          Bewerbung für die YBLA offen
+          {date && (
+            <>
+              , nächste Auswahlrunde am{" "}
+              <strong className="text-[#0F2B57]">{date}</strong>
+            </>
+          )}
         </>
       ),
       applicationLink: "Zur Bewerbung",
@@ -438,11 +442,15 @@ const copy = {
           <strong>all disciplines and degree programmes</strong>.
         </>
       ),
-      application: (
+      application: (date: string | null) => (
         <>
-          Applications for the YBLA are{" "}
-          <strong className="text-[#0F2B57]">open at any time</strong>, for a
-          start in any of the next three semesters
+          Applications for the YBLA are open
+          {date && (
+            <>
+              , next selection round on{" "}
+              <strong className="text-[#0F2B57]">{date}</strong>
+            </>
+          )}
         </>
       ),
       applicationLink: "Apply",
@@ -775,7 +783,9 @@ const ForStudents: React.FC = () => {
                     <Calendar size={20} className="text-[#B7860B]" />
                   </span>
                   <span>
-                    {t.intro.application}
+                    {t.intro.application(
+                      nextRound && formatYblaShortDate(nextRound, lang),
+                    )}
                     <a
                       href="https://application.myteg-ev.de/"
                       target="_blank"
@@ -1311,6 +1321,12 @@ const formatYblaDate = (d: Date, lang: PageLang) =>
         month: "2-digit",
         year: "numeric",
       });
+
+// Kurzes Datum ohne Jahr für den Intro-Bullet, z. B. "03.01." / "3 Jan".
+const formatYblaShortDate = (d: Date, lang: PageLang) =>
+  lang === "en"
+    ? d.toLocaleDateString("en-GB", { day: "numeric", month: "short" })
+    : d.toLocaleDateString("de-DE", { day: "2-digit", month: "2-digit" });
 
 // Frist der nächsten Auswahlrunde: der erste Sonntag eines Monats, der nach
 // heute liegt.
