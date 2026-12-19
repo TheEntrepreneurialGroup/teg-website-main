@@ -18,7 +18,6 @@ import {
   X,
   MessageCircle,
   Video,
-  Mic,
 } from "lucide-react";
 import Counter from "../components/blocks/Counter";
 import StudentFaq from "../components/sections/StudentFaq";
@@ -156,19 +155,6 @@ const copy = {
         </>
       ),
       applicationLink: "Zur Bewerbung",
-      series: (
-        <>
-          Lerne uns kennen beim{" "}
-          <strong className="text-[#0F2B57]">
-            TEG Management Talk Oktober 2026
-          </strong>{" "}
-          am 22. Oktober mit Jan Hiesserich, leitet als Group Chief Strategy
-          Officer einen Konzern mit 35 Tochterunternehmen, Heiner Thorborg,
-          besetzt als Headhunter C-Level-Positionen bei Konzernen wie Amazon,
-          BMW oder Microsoft, + 2 weitere.
-        </>
-      ),
-      seriesLink: "Zum Event",
       whatsapp: "WhatsApp-Gruppe mit regelmäßigen Infos für Studierende",
       whatsappLink: "Zur WhatsApp-Gruppe",
       officeHours: "Online-Sprechstunden zur Bewerbung",
@@ -460,19 +446,6 @@ const copy = {
         </>
       ),
       applicationLink: "Apply",
-      series: (
-        <>
-          Meet us at the{" "}
-          <strong className="text-[#0F2B57]">
-            TEG Management Talk October 2026
-          </strong>{" "}
-          on 22 October with Jan Hiesserich, who as Group Chief Strategy Officer
-          leads a group of 35 subsidiaries, Heiner Thorborg, who as a headhunter
-          fills C-level positions at companies such as Amazon, BMW and
-          Microsoft, and two further speakers.
-        </>
-      ),
-      seriesLink: "View event",
       whatsapp: "WhatsApp group with regular updates for students",
       whatsappLink: "Join the WhatsApp group",
       officeHours: "Online office hours on the application",
@@ -812,22 +785,6 @@ const ForStudents: React.FC = () => {
                       {t.intro.applicationLink} <ChevronRight size={14} />
                     </a>
                   </span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="h-7 flex items-center shrink-0">
-                    <Mic size={20} className="text-[#B7860B]" />
-                  </span>
-                  <div>
-                    {t.intro.series}
-                    <a
-                      href="https://luma.com/uecrvr40"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="mt-1 flex items-center gap-1 text-[#B7860B] hover:text-[#0F2B57] text-xs font-bold uppercase tracking-[0.2em] transition-colors"
-                    >
-                      {t.intro.seriesLink} <ChevronRight size={14} />
-                    </a>
-                  </div>
                 </li>
                 <li className="flex items-start gap-3">
                   <span className="h-7 flex items-center shrink-0">
