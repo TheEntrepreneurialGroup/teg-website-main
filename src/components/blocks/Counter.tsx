@@ -6,13 +6,15 @@ import { animate } from "framer-motion";
 // (Suchmaschinen, KI-Crawler, ohne JavaScript). Erst im Browser wird auf 0
 // zurückgesetzt und beim Hereinscrollen hochgezählt.
 
-// Nur die vordere Ziffer zählt hoch, die Stellenzahl bleibt fest:
-// 300 → 000, 100, 200, 300; 41 → 00, 10, 20, 30, 40, 41.
+// Nur die vordere Ziffer zählt hoch, die Stellenzahl bleibt fest und
+// die hinteren Stellen stehen ab dem ersten Schritt fest:
+// 300 → 000, 100, 200, 300; 41 → 00, 11, 21, 31, 41; 15 → 00, 15.
 const countSteps = (value: number) => {
   const unit = 10 ** (String(value).length - 1);
-  const steps: number[] = [];
-  for (let v = 0; v <= value; v += unit) steps.push(v);
-  if (steps[steps.length - 1] !== value) steps.push(value);
+  const rest = value % unit;
+  const steps = [0];
+  for (let lead = 1; lead * unit <= value; lead++)
+    steps.push(lead * unit + rest);
   return steps;
 };
 
