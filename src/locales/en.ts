@@ -465,7 +465,7 @@ const en = {
   "seo.students.title":
     "TEG for Students | Responsibility, network, and leadership development",
   "seo.students.description":
-    "Leadership development through real responsibility, mentoring, events and a strong alumni network. Taught in German; German at C1 level is required.",
+    "Leadership development through real responsibility, mentoring, events and access to a strong network of executives. Taught in German; German at C1 level is required.",
   "seo.companies.title":
     "Train the next generation of leaders: workshop, talk, mentoring | TEG",
   "seo.companies.description":
