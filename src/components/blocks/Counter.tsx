@@ -5,6 +5,8 @@ import { animate } from "framer-motion";
 // Rendert zuerst den echten Wert, damit er im vorgerenderten HTML steht
 // (Suchmaschinen, KI-Crawler, ohne JavaScript). Erst im Browser wird auf 0
 // zurückgesetzt und beim Hereinscrollen hochgezählt.
+const STEPS = 6;
+
 const Counter = ({ value }: { value: string }) => {
   const numericValue = parseInt(value.replace(/\D/g, ""));
   const suffix = value.replace(/[0-9]/g, "");
@@ -24,10 +26,14 @@ const Counter = ({ value }: { value: string }) => {
       ([entry]) => {
         if (!entry.isIntersecting) return;
         observer.disconnect();
-        controls = animate(0, numericValue, {
+        // Wenige ruhige Stufen statt jeder einzelnen Zahl
+        controls = animate(0, STEPS, {
           duration: 0.8,
           ease: "easeOut",
-          onUpdate: (latest) => setDisplayValue(Math.floor(latest)),
+          onUpdate: (latest) =>
+            setDisplayValue(
+              Math.round((Math.floor(latest) / STEPS) * numericValue),
+            ),
         });
       },
       { threshold: 0.5 },
