@@ -228,8 +228,8 @@ const copy = {
       ),
       earlyTitle: "Bewerbung",
       earlyText:
-        "Die Bewerbung ist jederzeit offen. Du wählst selbst, in welchem der drei kommenden Semester du starten möchtest. Zusagen geben wir bis zu ein Jahr im Voraus.",
-      earlyBadge: "Jederzeit offen",
+        "Bewirb dich jetzt für den Start in einem der drei kommenden Semester. Zusagen geben wir bis zu ein Jahr im Voraus, so sicherst du dir deinen Platz frühzeitig.",
+      earlyBadge: "Jetzt offen",
       mainBadge: "Monatlich",
       mainTitle: "Auswahl",
       mainText:
@@ -521,8 +521,8 @@ const copy = {
       ),
       earlyTitle: "Application",
       earlyText:
-        "Applications are open at any time. You choose in which of the next three semesters you would like to start. We confirm places up to a year in advance.",
-      earlyBadge: "Open at any time",
+        "Apply now for a start in any of the next three semesters. We confirm places up to a year in advance, so you can secure yours early.",
+      earlyBadge: "Open now",
       mainBadge: "Monthly",
       mainTitle: "Selection",
       mainText:
