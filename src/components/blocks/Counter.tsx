@@ -5,11 +5,21 @@ import { animate } from "framer-motion";
 // Rendert zuerst den echten Wert, damit er im vorgerenderten HTML steht
 // (Suchmaschinen, KI-Crawler, ohne JavaScript). Erst im Browser wird auf 0
 // zurückgesetzt und beim Hereinscrollen hochgezählt.
-const STEPS = 6;
+
+// Nur die vordere Ziffer zählt hoch, die Stellenzahl bleibt fest:
+// 300 → 000, 100, 200, 300; 41 → 00, 10, 20, 30, 40, 41.
+const countSteps = (value: number) => {
+  const unit = 10 ** (String(value).length - 1);
+  const steps: number[] = [];
+  for (let v = 0; v <= value; v += unit) steps.push(v);
+  if (steps[steps.length - 1] !== value) steps.push(value);
+  return steps;
+};
 
 const Counter = ({ value }: { value: string }) => {
   const numericValue = parseInt(value.replace(/\D/g, ""));
   const suffix = value.replace(/[0-9]/g, "");
+  const width = String(numericValue).length;
   const [displayValue, setDisplayValue] = useState(numericValue);
   const ref = useRef<HTMLSpanElement>(null);
 
@@ -21,19 +31,16 @@ const Counter = ({ value }: { value: string }) => {
     if (rect.top < window.innerHeight && rect.bottom > 0) return;
 
     setDisplayValue(0);
+    const steps = countSteps(numericValue);
     let controls: ReturnType<typeof animate> | undefined;
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (!entry.isIntersecting) return;
         observer.disconnect();
-        // Wenige ruhige Stufen statt jeder einzelnen Zahl
-        controls = animate(0, STEPS, {
+        controls = animate(0, steps.length - 1, {
           duration: 0.8,
-          ease: "easeOut",
-          onUpdate: (latest) =>
-            setDisplayValue(
-              Math.round((Math.floor(latest) / STEPS) * numericValue),
-            ),
+          ease: "linear",
+          onUpdate: (latest) => setDisplayValue(steps[Math.floor(latest)]),
         });
       },
       { threshold: 0.5 },
@@ -47,7 +54,7 @@ const Counter = ({ value }: { value: string }) => {
 
   return (
     <span ref={ref}>
-      {displayValue}
+      {String(displayValue).padStart(width, "0")}
       {suffix}
     </span>
   );
