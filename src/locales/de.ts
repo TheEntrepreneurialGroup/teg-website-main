@@ -475,7 +475,7 @@ const de = {
   "seo.students.title":
     "TEG für Studierende | Verantwortung, Netzwerk und Führungskompetenz",
   "seo.students.description":
-    "Werde Teil von TEG und entwickle Führungskompetenz durch echte Verantwortung, Mentoring, Events und Zugang zu einem starken Alumni-Netzwerk.",
+    "Werde Teil von TEG und entwickle Führungskompetenz durch echte Verantwortung, Mentoring, Events und Zugang zu einem starken Netzwerk mit Führungskräften.",
   "seo.companies.title":
     "Nachwuchsführungskräfte ausbilden: Workshop, Vortrag, Mentoring | TEG",
   "seo.companies.description":
