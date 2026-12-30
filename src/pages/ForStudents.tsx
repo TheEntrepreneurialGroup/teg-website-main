@@ -744,11 +744,11 @@ const ForStudents: React.FC = () => {
   const [nextRound, setNextRound] = useState<Date | null>(null);
   useEffect(() => setNextRound(nextYblaRound(new Date())), []);
   // Erst im Browser auswerten, damit das vorgerenderte HTML nicht vom
-  // Build-Zeitpunkt abhängt. null = noch nicht ausgewertet; bis dahin und im
-  // vorgerenderten HTML steht "derzeit keine geplant".
-  const [upcomingOfficeHours, setUpcomingOfficeHours] = useState<
-    number[] | null
-  >(null);
+  // Build-Zeitpunkt abhängt. Bis dahin und im vorgerenderten HTML stehen alle
+  // eingetragenen Termine, auch abgelaufene.
+  const [upcomingOfficeHours, setUpcomingOfficeHours] = useState<number[]>(() =>
+    officeHours.map((_, i) => i),
+  );
   useEffect(() => {
     const now = Date.now();
     setUpcomingOfficeHours(
@@ -851,11 +851,11 @@ const ForStudents: React.FC = () => {
                     <Video size={20} className="text-[#B7860B]" />
                   </span>
                   <span>
-                    {upcomingOfficeHours?.length
+                    {upcomingOfficeHours.length
                       ? t.intro.officeHours
                       : t.intro.officeHoursNone}
                     <span className="mt-1 flex flex-col gap-1">
-                      {upcomingOfficeHours?.map((i) => (
+                      {upcomingOfficeHours.map((i) => (
                         <a
                           key={officeHours[i].href}
                           href={officeHours[i].href}
