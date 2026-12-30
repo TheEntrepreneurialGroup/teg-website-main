@@ -14,9 +14,9 @@ const faqsDe: FaqEntry[] = [
     answer: [
       "Die meisten Teilnehmer der Young Business Leadership Academy (YBLA) kommen aus den Naturwissenschaften, der Technik, der Wirtschaft, den Rechtswissenschaften (Jura) und der Mathematik. Die YBLA richtet sich an alle Studiengänge.",
       "Rund ein Drittel jedes Jahrgangs studiert eine Naturwissenschaft, am häufigsten Biologie, gefolgt von Chemie und Biochemie. Aus der Technik kommen vor allem Maschinenbau, Elektrotechnik und Informatik, dazu in jedem Jahrgang ein bis zwei Teilnehmer aus der Luft- und Raumfahrt (Aerospace).",
-      "Der Studiengang entscheidet nicht über die Eignung. TEG wählt nach Leistung und nach Eignung für Führung aus, ohne Quoten für einzelne Fächer. Ob Führung zu dir passt, erkennst du daran, wie du in Projekten arbeitest.",
-      "Für die YBLA spricht: In Gruppenprojekten übernimmst du von dir aus die Initiative. Du hast eine klare Vorstellung davon, wie das Gesamtergebnis aussehen soll, und trittst dafür ein. Du diskutierst, verteilst Aufgaben und sorgst dafür, dass das Projekt vorankommt.",
-      "Erkennst du dich darin wieder, lohnt sich die Bewerbung, unabhängig von deinem Fach.",
+      "Diese Fächer haben eines gemeinsam: Von ihnen führen klare Wege in Positionen mit großer Personalverantwortung. Ein großer Teil der YBLA handelt davon, Führungskräfte zu führen und zu entwickeln, also von Organisationen mit mehreren Führungsebenen.",
+      "Daran kannst du auch bei einem seltenen Studiengang prüfen, ob die YBLA zu dir passt: Gibt es in deinem Feld Organisationen dieser Größe, und willst du dort ins mittlere oder obere Management? Wer Musik studiert und ins Management eines Musikkonzerns möchte, ist in der YBLA richtig. Wer ein Orchester leiten will, führt ebenfalls, nimmt aus der YBLA aber wenig mit.",
+      "Der Antrieb ist je nach Fach verschieden. Wer Wirtschaft studiert, will meist ein Unternehmen oder einen Geschäftsbereich verantworten. In Technik und Informatik ist es der Wunsch, große technische Vorhaben umzusetzen, die nur ein Team bauen kann. In den Naturwissenschaften ist es der Wunsch, Forschung Wirklichkeit werden zu lassen: Produkte entwickeln, Krankheiten heilen, Klimaprobleme lösen.",
     ],
   },
   {
@@ -52,7 +52,7 @@ const faqsDe: FaqEntry[] = [
     question:
       "Welche Führungslaufbahnen stehen Naturwissenschaftlern nach der YBLA offen?",
     answer: [
-      "Naturwissenschaftler aus der YBLA übernehmen Laborleitungen, führen im R&D-Management oder im Produktmanagement und gehen in die klassische Linienführung. Wer analytisch stark ist und zusätzlich führen kann, ist in forschungsnahen Unternehmen selten und entsprechend gefragt.",
+      "Naturwissenschaftler aus der YBLA übernehmen Laborleitungen, führen im R&D-Management oder im Produktmanagement und gehen in die klassische Linienführung. Der Antrieb ist meist derselbe: Es reicht ihnen nicht, Erkenntnisse zu liefern. Sie wollen, dass aus Forschung etwas wird, ein Produkt, eine Therapie oder eine Lösung für ein Klimaproblem. Wer analytisch stark ist und zusätzlich führen kann, ist in forschungsnahen Unternehmen selten und entsprechend gefragt.",
     ],
   },
   {
@@ -141,9 +141,9 @@ const faqsEn: FaqEntry[] = [
     answer: [
       "Most participants in the Young Business Leadership Academy (YBLA) come from the natural sciences, engineering, business, law and mathematics. The YBLA is open to all degree programmes.",
       "Around a third of every cohort studies a natural science, most often biology, followed by chemistry and biochemistry. From engineering, most come from mechanical engineering, electrical engineering and computer science, and every cohort includes one or two participants from aerospace.",
-      "Your degree programme does not decide whether you are suited. TEG selects on merit and on aptitude for leadership, without quotas for individual subjects. Whether leadership suits you shows in the way you work in projects.",
-      "Signs that point to the YBLA: in group projects you take the initiative of your own accord. You have a clear idea of what the overall result should look like, and you stand up for it. You discuss, assign tasks and make sure the project moves forward.",
-      "If you recognise yourself in this, applying is worthwhile, whatever your subject.",
+      "These subjects have one thing in common: clear paths lead from them into positions with responsibility for many people. A large part of the YBLA is about leading and developing managers, and so about organisations with several levels of management.",
+      "With a rare degree programme, too, this lets you check whether the YBLA suits you: are there organisations of that size in your field, and do you want to move into their middle or senior management? Someone who studies music and wants to go into the management of a music corporation is in the right place in the YBLA. Someone who wants to conduct an orchestra leads as well, but takes little away from the YBLA.",
+      "What drives people differs by subject. Those who study business usually want to be responsible for a company or a business unit. In engineering and computer science it is the wish to realise large technical projects that only a team can build. In the natural sciences it is the wish to turn research into reality: developing products, curing diseases, solving climate problems.",
     ],
   },
   {
@@ -179,7 +179,7 @@ const faqsEn: FaqEntry[] = [
     question:
       "Which leadership careers are open to natural scientists after the YBLA?",
     answer: [
-      "Natural scientists from the YBLA go on to head laboratories, to lead in R&D management or product management, and to take on classic line management. Those who are analytically strong and can also lead are rare in research-driven companies, and in demand accordingly.",
+      "Natural scientists from the YBLA go on to head laboratories, to lead in R&D management or product management, and to take on classic line management. What drives them is usually the same: delivering findings is not enough for them. They want research to become something, a product, a therapy or a solution to a climate problem. Those who are analytically strong and can also lead are rare in research-driven companies, and in demand accordingly.",
     ],
   },
   {
