@@ -390,7 +390,7 @@ const groupTitles = {
     engineering: "Engineering und Informatik",
     business: "Wirtschaftswissenschaften (BWL)",
     law: "Rechtswissenschaften (Jura)",
-    programme: "Programm und Ansehen",
+    programme: "Programm und Abschluss",
   },
   en: {
     audience: "Who is the YBLA for?",
@@ -399,7 +399,7 @@ const groupTitles = {
     engineering: "Engineering and computer science",
     business: "Business and economics",
     law: "Law",
-    programme: "Programme and reputation",
+    programme: "Programme and completion",
   },
 } satisfies Record<PageLang, Record<FaqGroup, string>>;
 
