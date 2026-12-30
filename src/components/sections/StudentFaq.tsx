@@ -37,6 +37,15 @@ const faqsDe: FaqEntry[] = [
     ],
   },
   {
+    question: "Ist die YBLA für Ingenieure und Informatiker geeignet?",
+    answer: [
+      "Ja, wenn du dich für Führung eignest. Die YBLA richtet sich an alle Fachrichtungen, auch an Maschinenbau, Elektrotechnik und Informatik. Kaum jemand nimmt sich im Ingenieurstudium vor, später Personalverantwortung zu tragen. Ob Führung zu dir passt, erkennst du deshalb eher an deiner Arbeitsweise als an deinem Berufsziel. Genau das prüft TEG auch im Auswahlverfahren.",
+      "Für Führung spricht: In Gruppenprojekten übernimmst du von dir aus die Initiative. Du hast eine klare Vorstellung davon, wie das Gesamtergebnis aussehen soll, und trittst dafür ein. Du diskutierst, verteilst Aufgaben und sorgst dafür, dass das Projekt vorankommt.",
+      "Für eine Fachlaufbahn spricht: Du arbeitest am liebsten konzentriert und für dich an einer klar umrissenen Aufgabe. Die technische Lösung reizt dich mehr als die Abstimmung mit anderen, und die Verantwortung für das Gesamtergebnis überlässt du gern jemand anderem. Dann wirst du als Fachkraft zufriedener, und die YBLA ist nicht das Richtige für dich.",
+      "Führung heißt nicht, die Technik aufzugeben. Wer eine Entwicklungsabteilung leitet, entscheidet über Architektur, Prioritäten und die Menschen, die daran arbeiten. Die YBLA bereitet auf diese Rolle vor, von der Teamleitung in der Entwicklung bis zum CTO.",
+    ],
+  },
+  {
     question:
       "Wie hilfreich ist TEG für Praktika, Unternehmensberatungen und Führungspositionen?",
     answer: [
@@ -129,6 +138,15 @@ const faqsEn: FaqEntry[] = [
       "Which leadership careers are open to natural scientists after the YBLA?",
     answer: [
       "Natural scientists from the YBLA go on to head laboratories, to lead in R&D management or product management, and to take on classic line management. Those who are analytically strong and can also lead are rare in research-driven companies, and in demand accordingly.",
+    ],
+  },
+  {
+    question: "Is the YBLA suitable for engineers and computer scientists?",
+    answer: [
+      "Yes, if you are suited to leadership. The YBLA is open to all fields of study, including mechanical engineering, electrical engineering and computer science. Hardly anyone studying engineering sets out to take on responsibility for staff later. Whether leadership suits you therefore shows more in the way you work than in your career goal. That is exactly what TEG assesses in the selection process, too.",
+      "Signs that point to leadership: in group projects you take the initiative of your own accord. You have a clear idea of what the overall result should look like, and you stand up for it. You discuss, assign tasks and make sure the project moves forward.",
+      "Signs that point to a specialist career: you prefer to work on your own, with full concentration, on a clearly defined task. The technical solution appeals to you more than coordinating with others, and you are happy to leave responsibility for the overall result to someone else. In that case you will be more content as a specialist, and the YBLA is not the right choice for you.",
+      "Leadership does not mean giving up technology. Whoever heads a development department decides on architecture, priorities and the people who work on them. The YBLA prepares you for this role, from team lead in development to CTO.",
     ],
   },
   {
