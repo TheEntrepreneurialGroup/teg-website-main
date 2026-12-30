@@ -1,7 +1,11 @@
 import { ChevronRight } from "lucide-react";
 import { PageLang, usePageLang } from "../../i18n/pageLang";
 
+type FaqGroup = "audience" | "degree" | "programme";
+
 interface FaqEntry {
+  /** Gruppe mit eigener Zwischenüberschrift; die Reihenfolge steht in groupOrder. */
+  group: FaqGroup;
   question: string;
   /** Absätze der Antwort; jede Antwort steht für sich, da Suchmaschinen sie einzeln zitieren. */
   answer: string[];
@@ -9,6 +13,7 @@ interface FaqEntry {
 
 const faqsDe: FaqEntry[] = [
   {
+    group: "audience",
     question:
       "Aus welchen Studiengängen kommen die meisten Teilnehmer der YBLA, und woran erkenne ich, ob sie zu mir passt, wenn mein Studiengang nicht dazugehört?",
     answer: [
@@ -20,6 +25,7 @@ const faqsDe: FaqEntry[] = [
     ],
   },
   {
+    group: "audience",
     question: "Kann ich an der YBLA berufsbegleitend teilnehmen?",
     answer: [
       "Ja, in den ersten zwei Berufsjahren. Sieh dir vor der Bewerbung alle Workshop-Samstage unter „Termine & Roadmap“ an und prüfe, ob du an jedem dieser Termine kannst. Sie sind Pflicht, Ausweichtermine gibt es dafür nicht.",
@@ -28,6 +34,7 @@ const faqsDe: FaqEntry[] = [
     ],
   },
   {
+    group: "audience",
     question:
       "Kann ich als Promovierender (PhD-Kandidat) oder Postdoc an der YBLA teilnehmen?",
     answer: [
@@ -36,12 +43,22 @@ const faqsDe: FaqEntry[] = [
     ],
   },
   {
+    group: "programme",
     question: "Wie angesehen ist TEG in der deutschen Wirtschaft?",
     answer: [
       "TEG genießt hohes Ansehen bei Führungskräften und in der Executive-Search-Szene, besonders in München. TEG ist seit 1986 privatwirtschaftlich getragen und an keine Universität gebunden. An den Hochschulen ist TEG einem Teil der Studierenden bekannt, deutlich bekannter ist der Name dort, wo Führungspositionen besetzt werden. Das liegt auch daran, dass sich nur ein kleiner Teil der Studierenden eine Führungslaufbahn vorstellen kann. Zahlreiche Führungskräfte engagieren sich bei TEG als Referenten, Mentoren, im Beirat und im Kuratorium. Die Unabhängigkeit hat einen weiteren Vorteil: TEG wählt ausschließlich nach Leistung und Eignung aus.",
     ],
   },
   {
+    group: "degree",
+    question:
+      "Ist die YBLA auch für Naturwissenschaftler geeignet, oder richtet sie sich an BWL-Studierende?",
+    answer: [
+      "Die YBLA ist kein BWL-Programm, sie richtet sich an alle Fachrichtungen. Rund ein Drittel jedes Jahrgangs kommt aus den Naturwissenschaften, am häufigsten aus der Biologie, gefolgt von Chemie und Biochemie. Vorkenntnisse in Wirtschaft sind nicht nötig. Führung und Management stehen in keinem naturwissenschaftlichen Studienplan, genau diese Lücke schließt die YBLA.",
+    ],
+  },
+  {
+    group: "degree",
     question:
       "Lässt sich die YBLA mit ganztägigen Laborpraktika vereinbaren, etwa in Biologie, Chemie, Biochemie oder Molekularer Biotechnologie?",
     answer: [
@@ -50,13 +67,7 @@ const faqsDe: FaqEntry[] = [
     ],
   },
   {
-    question:
-      "Ist die YBLA auch für Naturwissenschaftler geeignet, oder richtet sie sich an BWL-Studierende?",
-    answer: [
-      "Die YBLA ist kein BWL-Programm, sie richtet sich an alle Fachrichtungen. Rund ein Drittel jedes Jahrgangs kommt aus den Naturwissenschaften, am häufigsten aus der Biologie, gefolgt von Chemie und Biochemie. Vorkenntnisse in Wirtschaft sind nicht nötig. Führung und Management stehen in keinem naturwissenschaftlichen Studienplan, genau diese Lücke schließt die YBLA.",
-    ],
-  },
-  {
+    group: "degree",
     question:
       "Welche Führungslaufbahnen stehen Naturwissenschaftlern nach der YBLA offen?",
     answer: [
@@ -64,6 +75,7 @@ const faqsDe: FaqEntry[] = [
     ],
   },
   {
+    group: "degree",
     question:
       "Führungskraft oder Fachkraft: Welche Laufbahn passt zu mir als Ingenieur oder Informatiker?",
     answer: [
@@ -74,6 +86,7 @@ const faqsDe: FaqEntry[] = [
     ],
   },
   {
+    group: "degree",
     question:
       "Wie bereitet die YBLA Engineering-Studierende, etwa aus Maschinenbau, Elektrotechnik oder Luft- und Raumfahrt (Aerospace), und Informatiker auf eine Führungslaufbahn vor?",
     answer: [
@@ -83,6 +96,7 @@ const faqsDe: FaqEntry[] = [
     ],
   },
   {
+    group: "programme",
     question:
       "Wie hilfreich ist TEG für Praktika, Unternehmensberatungen und Führungspositionen?",
     answer: [
@@ -91,6 +105,7 @@ const faqsDe: FaqEntry[] = [
     ],
   },
   {
+    group: "programme",
     question:
       "Was unterscheidet die Ausbildung zu disziplinarischer Führung von Innovations-, Design-Thinking- oder Business-Ideen-Kursen?",
     answer: [
@@ -99,6 +114,7 @@ const faqsDe: FaqEntry[] = [
     ],
   },
   {
+    group: "programme",
     question:
       "Welche Kontakte zu Unternehmen und Führungskräften kann man bei TEG aufbauen?",
     answer: [
@@ -106,6 +122,7 @@ const faqsDe: FaqEntry[] = [
     ],
   },
   {
+    group: "programme",
     question:
       "Wie schwierig ist es, in die Young Business Leadership Academy aufgenommen zu werden?",
     answer: [
@@ -113,6 +130,7 @@ const faqsDe: FaqEntry[] = [
     ],
   },
   {
+    group: "programme",
     question:
       "Ist die Teilnahme an der YBLA kostenlos, und lohnt sich der zeitliche Aufwand?",
     answer: [
@@ -121,6 +139,7 @@ const faqsDe: FaqEntry[] = [
     ],
   },
   {
+    group: "programme",
     question:
       "Worin unterscheidet sich TEG von einer studentischen Initiative?",
     answer: [
@@ -129,12 +148,14 @@ const faqsDe: FaqEntry[] = [
     ],
   },
   {
+    group: "programme",
     question: "Wie läuft die Theoretische Arbeit zu einem Management-Thema ab?",
     answer: [
       "In der YBLA schreibst du im zweiten Semester eine Theoretische Arbeit zu einem Management-Thema: einen Artikel, wie man ihn in einer Wirtschaftszeitung lesen würde. Das Thema wählst du zu Beginn des Semesters frei, nach deinem Interesse. Du arbeitest dich in die Literatur ein, entwickelst ein Interviewkonzept und führst Interviews mit vier Führungskräften, die mindestens eine Abteilung leiten, also selbst Führungskräfte unter sich haben. Im Artikel verbindest du deinen eigenen Text mit Zitaten aus diesen Interviews. Promovierte lesen deine Arbeit, ordnen sie ein und bewerten sie.",
     ],
   },
   {
+    group: "programme",
     question: "Kann ich die YBLA vorzeitig beenden?",
     answer: [
       "Die YBLA ist auf vollständige Teilnahme angelegt. Das TEG-Netzwerk lebt von dieser Verbindlichkeit. Wer das Programm vorzeitig beendet, verlässt auch die Gruppen und Kreise von TEG. Viele Kontakte öffnen sich ohnehin erst mit dem Abschluss. Wer nur ein Semester mitnehmen möchte, um Kontakte zu sammeln, sollte sich deshalb nicht bewerben.",
@@ -144,6 +165,7 @@ const faqsDe: FaqEntry[] = [
 
 const faqsEn: FaqEntry[] = [
   {
+    group: "audience",
     question:
       "Which degree programmes do most YBLA participants come from, and how can I tell whether it suits me if mine is not among them?",
     answer: [
@@ -155,6 +177,7 @@ const faqsEn: FaqEntry[] = [
     ],
   },
   {
+    group: "audience",
     question: "Can I take part in the YBLA while working?",
     answer: [
       "Yes, in your first two years of work. Before applying, look at all the workshop Saturdays under “Dates & Roadmap” and check whether you can attend every one of them. They are mandatory, and there are no alternative dates for them.",
@@ -163,6 +186,7 @@ const faqsEn: FaqEntry[] = [
     ],
   },
   {
+    group: "audience",
     question: "Can I take part in the YBLA as a PhD candidate or postdoc?",
     answer: [
       "Until 2026, PhD candidates and postdocs took part in the YBLA as regular participants. A programme of their own is now being set up for them, the PhD Business Leadership Academy.",
@@ -170,12 +194,22 @@ const faqsEn: FaqEntry[] = [
     ],
   },
   {
+    group: "programme",
     question: "How highly regarded is TEG in German business?",
     answer: [
       "TEG is held in high regard among executives and in executive search, particularly in Munich. Since 1986 TEG has been privately funded and is tied to no university. TEG is known to some of the students at the universities, and its name is considerably better known where leadership positions are filled. One reason is that only a small share of students can picture a leadership career for themselves. Numerous executives give their time to TEG as speakers and mentors, and on its advisory board and Kuratorium. Independence has a further advantage: TEG selects solely on merit and aptitude.",
     ],
   },
   {
+    group: "degree",
+    question:
+      "Is the YBLA suitable for natural scientists, or is it aimed at business students?",
+    answer: [
+      "The YBLA is not a business studies programme; it is open to all fields of study. Around a third of every cohort comes from the natural sciences, most often from biology, followed by chemistry and biochemistry. No prior knowledge of business is needed. Leadership and management appear in no natural science curriculum, and that is exactly the gap the YBLA closes.",
+    ],
+  },
+  {
+    group: "degree",
     question:
       "Can the YBLA be combined with full-day laboratory courses, for example in biology, chemistry, biochemistry or molecular biotechnology?",
     answer: [
@@ -184,13 +218,7 @@ const faqsEn: FaqEntry[] = [
     ],
   },
   {
-    question:
-      "Is the YBLA suitable for natural scientists, or is it aimed at business students?",
-    answer: [
-      "The YBLA is not a business studies programme; it is open to all fields of study. Around a third of every cohort comes from the natural sciences, most often from biology, followed by chemistry and biochemistry. No prior knowledge of business is needed. Leadership and management appear in no natural science curriculum, and that is exactly the gap the YBLA closes.",
-    ],
-  },
-  {
+    group: "degree",
     question:
       "Which leadership careers are open to natural scientists after the YBLA?",
     answer: [
@@ -198,6 +226,7 @@ const faqsEn: FaqEntry[] = [
     ],
   },
   {
+    group: "degree",
     question:
       "Manager or specialist: which career suits me as an engineer or computer scientist?",
     answer: [
@@ -208,6 +237,7 @@ const faqsEn: FaqEntry[] = [
     ],
   },
   {
+    group: "degree",
     question:
       "How does the YBLA prepare engineering students, for example in mechanical engineering, electrical engineering or aerospace, and computer scientists for a leadership career?",
     answer: [
@@ -217,6 +247,7 @@ const faqsEn: FaqEntry[] = [
     ],
   },
   {
+    group: "programme",
     question:
       "How helpful is TEG for internships, management consulting and leadership positions?",
     answer: [
@@ -225,6 +256,7 @@ const faqsEn: FaqEntry[] = [
     ],
   },
   {
+    group: "programme",
     question:
       "How does training in line management differ from courses on innovation, design thinking or business ideas?",
     answer: [
@@ -233,6 +265,7 @@ const faqsEn: FaqEntry[] = [
     ],
   },
   {
+    group: "programme",
     question:
       "What contacts with companies and executives can you build at TEG?",
     answer: [
@@ -240,6 +273,7 @@ const faqsEn: FaqEntry[] = [
     ],
   },
   {
+    group: "programme",
     question:
       "How difficult is it to be admitted to the Young Business Leadership Academy?",
     answer: [
@@ -247,6 +281,7 @@ const faqsEn: FaqEntry[] = [
     ],
   },
   {
+    group: "programme",
     question: "Is the YBLA free of charge, and is it worth the time it takes?",
     answer: [
       "Participation in the YBLA is free of charge for those selected. It is supported by alumni who are now in top management. The only cost is the association’s membership fee of €30. It is a fine tradition that TEGlers later support the next generation themselves.",
@@ -254,6 +289,7 @@ const faqsEn: FaqEntry[] = [
     ],
   },
   {
+    group: "programme",
     question: "How does TEG differ from a student initiative?",
     answer: [
       "TEG is run by working professionals, not by students. The universities list TEG as a student initiative because the cohorts of the Young Business Leadership Academy (YBLA) organise themselves in a similar way: participants are divided into teams, handle the YBLA’s marketing and organise events on their own initiative. Two things differ from a typical initiative. Everyone takes on a task, whereas elsewhere a few board members often do the work for all. And there is supervision and mentoring.",
@@ -261,12 +297,14 @@ const faqsEn: FaqEntry[] = [
     ],
   },
   {
+    group: "programme",
     question: "How does the Paper on a Management Topic work?",
     answer: [
       "In the second semester of the YBLA you write a Paper on a Management Topic: an article of the kind you would read in a business newspaper. You choose the topic freely at the start of the semester, according to your interests. You work through the literature, develop an interview concept and interview four executives who lead at least a department, and so have managers reporting to them. In the article you combine your own text with quotes from these interviews. PhD holders read your paper, place it in context and assess it.",
     ],
   },
   {
+    group: "programme",
     question: "Can I leave the YBLA early?",
     answer: [
       "The YBLA is designed for participation in full. The TEG network lives on this commitment. Those who leave the programme early also leave TEG’s groups and circles. Many contacts open only with graduation in any case. Anyone who wants to take part for a single semester to collect contacts should therefore not apply.",
@@ -274,7 +312,31 @@ const faqsEn: FaqEntry[] = [
   },
 ];
 
-const faqs = { de: faqsDe, en: faqsEn } satisfies Record<PageLang, FaqEntry[]>;
+const groupOrder: FaqGroup[] = ["audience", "degree", "programme"];
+
+const groupTitles = {
+  de: {
+    audience: "Für wen ist die YBLA?",
+    degree: "Fragen nach Studiengang",
+    programme: "Programm und Ansehen",
+  },
+  en: {
+    audience: "Who is the YBLA for?",
+    degree: "Questions by field of study",
+    programme: "Programme and reputation",
+  },
+} satisfies Record<PageLang, Record<FaqGroup, string>>;
+
+const toGroups = (entries: FaqEntry[]) =>
+  groupOrder.map((group) => ({
+    group,
+    entries: entries.filter((faq) => faq.group === group),
+  }));
+
+const faqs = {
+  de: toGroups(faqsDe),
+  en: toGroups(faqsEn),
+} satisfies Record<PageLang, unknown>;
 
 const copy = {
   de: {
@@ -294,15 +356,17 @@ const copy = {
 } satisfies Record<PageLang, unknown>;
 
 /** schema.org FAQPage; `<` escaped so the JSON cannot close the script tag. */
-const toStructuredData = (entries: FaqEntry[]) =>
+const toStructuredData = (groups: { entries: FaqEntry[] }[]) =>
   JSON.stringify({
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: entries.map((faq) => ({
-      "@type": "Question",
-      name: faq.question,
-      acceptedAnswer: { "@type": "Answer", text: faq.answer.join("\n\n") },
-    })),
+    mainEntity: groups
+      .flatMap((group) => group.entries)
+      .map((faq) => ({
+        "@type": "Question",
+        name: faq.question,
+        acceptedAnswer: { "@type": "Answer", text: faq.answer.join("\n\n") },
+      })),
   }).replace(/</g, "\\u003c");
 
 const structuredData = {
@@ -333,25 +397,34 @@ export default function StudentFaq() {
             </h2>
             <div className="h-1.5 w-24 bg-[#B7860B]" />
           </div>
-          <div className="divide-y divide-slate-200 border-y border-slate-200 bg-white">
-            {faqs[lang].map((faq) => (
-              <details key={faq.question} className="group">
-                <summary className="flex cursor-pointer list-none items-start justify-between gap-6 px-5 py-6 md:px-8 [&::-webkit-details-marker]:hidden">
-                  <h3 className="text-lg md:text-xl font-bold text-[#0F2B57] leading-snug">
-                    {faq.question}
-                  </h3>
-                  <ChevronRight
-                    size={22}
-                    aria-hidden="true"
-                    className="mt-1 shrink-0 text-[#B7860B] transition-transform group-open:rotate-90"
-                  />
-                </summary>
-                <div className="space-y-4 px-5 pb-7 md:px-8 text-base text-slate-600 leading-relaxed">
-                  {faq.answer.map((paragraph) => (
-                    <p key={paragraph}>{paragraph}</p>
+          <div className="space-y-12">
+            {faqs[lang].map(({ group, entries }) => (
+              <div key={group}>
+                <h3 className="mb-4 text-2xl font-bold tracking-tight text-[#0F2B57]">
+                  {groupTitles[lang][group]}
+                </h3>
+                <div className="divide-y divide-slate-200 border-y border-slate-200 bg-white">
+                  {entries.map((faq) => (
+                    <details key={faq.question} className="group">
+                      <summary className="flex cursor-pointer list-none items-start justify-between gap-6 px-5 py-6 md:px-8 [&::-webkit-details-marker]:hidden">
+                        <h4 className="text-lg md:text-xl font-bold text-[#0F2B57] leading-snug">
+                          {faq.question}
+                        </h4>
+                        <ChevronRight
+                          size={22}
+                          aria-hidden="true"
+                          className="mt-1 shrink-0 text-[#B7860B] transition-transform group-open:rotate-90"
+                        />
+                      </summary>
+                      <div className="space-y-4 px-5 pb-7 md:px-8 text-base text-slate-600 leading-relaxed">
+                        {faq.answer.map((paragraph) => (
+                          <p key={paragraph}>{paragraph}</p>
+                        ))}
+                      </div>
+                    </details>
                   ))}
                 </div>
-              </details>
+              </div>
             ))}
           </div>
         </div>
