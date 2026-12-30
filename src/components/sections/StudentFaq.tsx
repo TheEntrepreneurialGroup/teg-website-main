@@ -3,6 +3,7 @@ import { PageLang, usePageLang } from "../../i18n/pageLang";
 
 type FaqGroup =
   | "audience"
+  | "commitment"
   | "science"
   | "engineering"
   | "business"
@@ -40,7 +41,7 @@ const faqsDe: FaqEntry[] = [
     ],
   },
   {
-    group: "audience",
+    group: "commitment",
     question:
       "Kann ich die YBLA absolvieren, wenn ich studiere und 20 Stunden pro Woche als Werkstudent arbeite?",
     answer: [
@@ -50,7 +51,7 @@ const faqsDe: FaqEntry[] = [
     ],
   },
   {
-    group: "audience",
+    group: "commitment",
     question: "Kann ich während der YBLA ein Vollzeit-Praktikum machen?",
     answer: [
       "Ja. Für das Semester, in dem du ein Vollzeit-Praktikum machst, empfiehlt die TEG, neben Praktikum und YBLA keine ECTS einzuplanen, also keine Lehrveranstaltungen und Prüfungen. Die Workshop-Samstage bleiben Pflicht. Prüfe vorab, ob du auch während des Praktikums an jedem dieser Termine kannst.",
@@ -218,7 +219,7 @@ const faqsEn: FaqEntry[] = [
     ],
   },
   {
-    group: "audience",
+    group: "commitment",
     question:
       "Can I complete the YBLA if I am studying and working 20 hours a week as a working student?",
     answer: [
@@ -228,7 +229,7 @@ const faqsEn: FaqEntry[] = [
     ],
   },
   {
-    group: "audience",
+    group: "commitment",
     question: "Can I do a full-time internship during the YBLA?",
     answer: [
       "Yes. For the semester in which you do a full-time internship, TEG recommends planning no ECTS credits alongside the internship and the YBLA, that is, no courses and no exams. The workshop Saturdays remain mandatory. Check in advance whether you can attend every one of them during the internship as well.",
@@ -373,6 +374,7 @@ const faqsEn: FaqEntry[] = [
 
 const groupOrder: FaqGroup[] = [
   "audience",
+  "commitment",
   "science",
   "engineering",
   "business",
@@ -383,6 +385,7 @@ const groupOrder: FaqGroup[] = [
 const groupTitles = {
   de: {
     audience: "Für wen ist die YBLA?",
+    commitment: "Zeitaufwand & Commitment",
     science: "Naturwissenschaften",
     engineering: "Engineering und Informatik",
     business: "Wirtschaftswissenschaften (BWL)",
@@ -391,6 +394,7 @@ const groupTitles = {
   },
   en: {
     audience: "Who is the YBLA for?",
+    commitment: "Time and commitment",
     science: "Natural sciences",
     engineering: "Engineering and computer science",
     business: "Business and economics",
