@@ -249,6 +249,9 @@ const copy = {
       startLabel: "Dein Start",
       startPrefix: "Start im",
       semesterLabels: ["1. Semester", "2. Semester", "3. Semester"],
+      excursionsTitle: "Geplante Exkursionen",
+      excursionsText:
+        "Die Teilnahme an Exkursionen ist freiwillig. Sie sind die Gelegenheit, den eigenen Batch besser kennenzulernen. Pflichttermine sind nur die Workshops.",
     },
     cta: {
       title: "Bewirb dich jetzt, und werde Teil von TEG!",
@@ -544,6 +547,9 @@ const copy = {
       startLabel: "Your start",
       startPrefix: "Start in",
       semesterLabels: ["1st semester", "2nd semester", "3rd semester"],
+      excursionsTitle: "Planned excursions",
+      excursionsText:
+        "Taking part in excursions is optional. They are a chance to get to know your own batch better. Only the workshops are mandatory dates.",
     },
     cta: {
       title: "Apply now and become part of TEG.",
@@ -1159,15 +1165,23 @@ const ForStudents: React.FC = () => {
                       ))}
                     </ul>
                     {semester.optional && (
-                      <p className="mt-3 text-sm text-slate-500 tabular-nums">
-                        {formatYblaRange(
-                          semester.optional.from,
-                          semester.optional.to,
-                          lang,
-                        )}
-                        <br />
-                        {semester.optional.label[lang]}
-                      </p>
+                      <>
+                        <h4 className="mt-6 mb-2 font-bold text-[#0F2B57]">
+                          {t.roadmap.excursionsTitle}
+                        </h4>
+                        <p className="mb-2 max-w-sm text-sm text-slate-500">
+                          {t.roadmap.excursionsText}
+                        </p>
+                        <p className="font-medium text-slate-600 tabular-nums">
+                          {formatYblaRange(
+                            semester.optional.from,
+                            semester.optional.to,
+                            lang,
+                          )}
+                          {", "}
+                          {semester.optional.label[lang]}
+                        </p>
+                      </>
                     )}
                   </div>
                 </div>
@@ -1288,7 +1302,7 @@ type YblaSemester = {
   name: Record<PageLang, string>;
   kickoff: string;
   days: string[];
-  // Freiwilliger Zusatztermin, z. B. eine Exkursion über zwei Tage.
+  // Freiwillige Exkursion über mehrere Tage; label ist der Ort.
   optional?: { from: string; to: string; label: Record<PageLang, string> };
 };
 
@@ -1298,11 +1312,8 @@ const ss27: YblaSemester = {
   days: ["2027-05-08", "2027-05-29", "2027-06-19", "2027-07-10"],
   optional: {
     from: "2027-06-25",
-    to: "2027-06-26",
-    label: {
-      de: "Exkursion nach Köln (freiwillig)",
-      en: "Excursion to Cologne (optional)",
-    },
+    to: "2027-06-27",
+    label: { de: "Köln", en: "Cologne" },
   },
 };
 const ws27: YblaSemester = {
@@ -1386,7 +1397,7 @@ const formatYblaDay = (iso: string, lang: PageLang) => {
       )}`;
 };
 
-// Zeitraum über zwei Tage, z. B. "Fr, 25.06. – Sa, 26.06.2027".
+// Zeitraum über mehrere Tage, z. B. "Fr, 25.06. – So, 27.06.2027".
 const formatYblaRange = (from: string, to: string, lang: PageLang) => {
   const start = yblaDate(from);
   const first =
