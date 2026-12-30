@@ -16,14 +16,6 @@ const faqsDe: FaqEntry[] = [
   },
   {
     question:
-      "Worin unterscheidet sich TEG von einer studentischen Initiative?",
-    answer: [
-      "TEG wird nicht von Studierenden getragen, sondern von Berufstätigen. An den Universitäten ist TEG als studentische Initiative gelistet, weil sich die Jahrgänge der Young Business Leadership Academy (YBLA) ähnlich organisieren: Die Teilnehmer sind in Teams aufgeteilt, übernehmen das Marketing der YBLA und organisieren aus eigenem Antrieb Veranstaltungen. Zwei Dinge sind anders als in einer typischen Initiative. Jeder übernimmt eine Aufgabe, während sonst oft einzelne Vorstände die Arbeit für alle machen. Und es gibt Betreuung und Mentoring.",
-      "TEG selbst ist ein privatwirtschaftlich finanzierter Club zum Thema disziplinarische Führung, gegründet 1986. Die YBLA wird von Berufstätigen betreut, ehrenamtlich und neben ihrem Beruf. Sie ist strukturiert und formalisiert, mit festen Terminen und einer Arbeit zu einem Management-Thema, die von Promovierten bewertet wird. Andere Angebote von TEG, etwa die PhD Business Leadership Academy, werden weder von Studierenden getragen noch richten sie sich an Studierende.",
-    ],
-  },
-  {
-    question:
       "Lässt sich die YBLA mit ganztägigen Laborpraktika vereinbaren, etwa in Biologie, Chemie, Biochemie oder Molekularer Biotechnologie?",
     answer: [
       "Ja. Die Pflichttermine der YBLA sind vier Workshop-Samstage pro Semester und ein Kick-off am Freitagabend. Ganztägige Laborpraktika unter der Woche überschneiden sich damit in der Regel nicht. Rund ein Drittel jedes Jahrgangs studiert eine Naturwissenschaft, TEG ist mit Praktikumsplänen deshalb vertraut.",
@@ -83,6 +75,14 @@ const faqsDe: FaqEntry[] = [
     ],
   },
   {
+    question:
+      "Worin unterscheidet sich TEG von einer studentischen Initiative?",
+    answer: [
+      "TEG wird nicht von Studierenden getragen, sondern von Berufstätigen. An den Universitäten ist TEG als studentische Initiative gelistet, weil sich die Jahrgänge der Young Business Leadership Academy (YBLA) ähnlich organisieren: Die Teilnehmer sind in Teams aufgeteilt, übernehmen das Marketing der YBLA und organisieren aus eigenem Antrieb Veranstaltungen. Zwei Dinge sind anders als in einer typischen Initiative. Jeder übernimmt eine Aufgabe, während sonst oft einzelne Vorstände die Arbeit für alle machen. Und es gibt Betreuung und Mentoring.",
+      "TEG selbst ist ein privatwirtschaftlich finanzierter Club zum Thema disziplinarische Führung, gegründet 1986. Die YBLA wird von Berufstätigen betreut, ehrenamtlich und neben ihrem Beruf. Sie ist strukturiert und formalisiert, mit festen Terminen und einer Arbeit zu einem Management-Thema, die von Promovierten bewertet wird. Andere Angebote von TEG, etwa die PhD Business Leadership Academy, werden weder von Studierenden getragen noch richten sie sich an Studierende.",
+    ],
+  },
+  {
     question: "Wie läuft die Theoretische Arbeit zu einem Management-Thema ab?",
     answer: [
       "In der YBLA schreibst du im zweiten Semester eine Theoretische Arbeit zu einem Management-Thema: einen Artikel, wie man ihn in einer Wirtschaftszeitung lesen würde. Das Thema wählst du zu Beginn des Semesters frei, nach deinem Interesse. Du arbeitest dich in die Literatur ein, entwickelst ein Interviewkonzept und führst Interviews mit vier Führungskräften, die mindestens eine Abteilung leiten, also selbst Führungskräfte unter sich haben. Im Artikel verbindest du deinen eigenen Text mit Zitaten aus diesen Interviews. Promovierte lesen deine Arbeit, ordnen sie ein und bewerten sie.",
@@ -107,13 +107,6 @@ const faqsEn: FaqEntry[] = [
     question: "How highly regarded is TEG in German business?",
     answer: [
       "TEG is held in high regard among executives and in executive search, particularly in Munich. Since 1986 TEG has been privately funded and is tied to no university. Its name is therefore less present at the universities, and all the more so where leadership positions are filled. Numerous executives give their time to TEG as speakers and mentors, and on its advisory board and Kuratorium. Independence has a further advantage: TEG selects solely on merit and aptitude.",
-    ],
-  },
-  {
-    question: "How does TEG differ from a student initiative?",
-    answer: [
-      "TEG is run by working professionals, not by students. The universities list TEG as a student initiative because the cohorts of the Young Business Leadership Academy (YBLA) organise themselves in a similar way: participants are divided into teams, handle the YBLA’s marketing and organise events on their own initiative. Two things differ from a typical initiative. Everyone takes on a task, whereas elsewhere a few board members often do the work for all. And there is supervision and mentoring.",
-      "TEG itself is a privately funded club devoted to line management, founded in 1986. The YBLA is supervised by working professionals, on a voluntary basis and alongside their jobs. It is structured and formalised, with fixed dates and a paper on a management topic, assessed by PhD holders. Other TEG programmes, such as the PhD Business Leadership Academy, are neither run by students nor aimed at them.",
     ],
   },
   {
@@ -173,6 +166,13 @@ const faqsEn: FaqEntry[] = [
     answer: [
       "Participation in the YBLA is free of charge for those selected. It is supported by alumni who are now in top management. The only cost is the association’s membership fee of €30. It is a fine tradition that TEGlers later support the next generation themselves.",
       "The commitment is real: for three semesters, 10 to 18 hours a week, in the evenings and on Saturdays, with fixed dates and a paper for which you work through the literature and interview four executives. Weekdays stay free during the day for your studies, lab courses or a working-student job. In return you receive a certificate attesting to your readiness to lead, and complete part of the leadership training you would otherwise take later alongside your job. On graduating you are a TEGler for life.",
+    ],
+  },
+  {
+    question: "How does TEG differ from a student initiative?",
+    answer: [
+      "TEG is run by working professionals, not by students. The universities list TEG as a student initiative because the cohorts of the Young Business Leadership Academy (YBLA) organise themselves in a similar way: participants are divided into teams, handle the YBLA’s marketing and organise events on their own initiative. Two things differ from a typical initiative. Everyone takes on a task, whereas elsewhere a few board members often do the work for all. And there is supervision and mentoring.",
+      "TEG itself is a privately funded club devoted to line management, founded in 1986. The YBLA is supervised by working professionals, on a voluntary basis and alongside their jobs. It is structured and formalised, with fixed dates and a paper on a management topic, assessed by PhD holders. Other TEG programmes, such as the PhD Business Leadership Academy, are neither run by students nor aimed at them.",
     ],
   },
   {
