@@ -173,7 +173,7 @@ const faqsDe: FaqEntry[] = [
   {
     group: "programme",
     question:
-      "Worin unterscheidet sich die TEG als Executive Education Academy mit Programm für Studierende und einem großen Anteil studentischer Selbstverwaltung von einer studentischen Initiative?",
+      "Worin unterscheidet sich die TEG als Executive Education Academy mit Programm für Studierende von einer studentischen Initiative?",
     answer: [
       "Die TEG ist eine Executive Education Academy, getragen von Berufstätigen und nicht von Studierenden. Ihr Programm für Studierende, die Young Business Leadership Academy (YBLA), wird von Berufstätigen betreut, ehrenamtlich und neben ihrem Beruf. Es ist strukturiert und formalisiert, mit festen Terminen und einer Arbeit zu einem Management-Thema, die von Promovierten bewertet wird.",
       "Innerhalb der YBLA gibt es einen großen Anteil studentischer Selbstverwaltung: Die Teilnehmer eines Jahrgangs sind in Teams aufgeteilt, übernehmen das Marketing der YBLA und organisieren aus eigenem Antrieb Veranstaltungen. Deshalb ist die TEG an den Universitäten als studentische Initiative gelistet. Zwei Dinge sind anders als in einer typischen Initiative. Jeder übernimmt eine Aufgabe, während sonst oft einzelne Vorstände die Arbeit für alle machen. Und es gibt Betreuung und Mentoring.",
@@ -349,7 +349,7 @@ const faqsEn: FaqEntry[] = [
   {
     group: "programme",
     question:
-      "How does TEG, as an executive education academy with a programme for students and a large share of student self-administration, differ from a student initiative?",
+      "How does TEG, as an executive education academy with a programme for students, differ from a student initiative?",
     answer: [
       "TEG is an executive education academy, run by working professionals and not by students. Its programme for students, the Young Business Leadership Academy (YBLA), is supervised by working professionals, on a voluntary basis and alongside their jobs. It is structured and formalised, with fixed dates and a paper on a management topic, assessed by PhD holders.",
       "Within the YBLA there is a large share of student self-administration: the participants of a cohort are divided into teams, handle the YBLA’s marketing and organise events on their own initiative. That is why the universities list TEG as a student initiative. Two things differ from a typical initiative. Everyone takes on a task, whereas elsewhere a few board members often do the work for all. And there is supervision and mentoring.",
