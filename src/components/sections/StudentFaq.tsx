@@ -37,12 +37,13 @@ const faqsDe: FaqEntry[] = [
     ],
   },
   {
-    question: "Ist die YBLA für Ingenieure und Informatiker geeignet?",
+    question:
+      "Führungskraft oder Fachkraft: Welche Laufbahn passt zu mir als Ingenieur oder Informatiker?",
     answer: [
-      "Ja. Maschinenbau, Elektrotechnik und Informatik gehören zu den Fachrichtungen, aus denen die meisten Teilnehmer der YBLA kommen. Ob Führung zu dir passt, erkennst du an deiner Arbeitsweise. Genau das prüft TEG auch im Auswahlverfahren.",
+      "Ob eine Führungslaufbahn oder eine Fachlaufbahn zu dir passt, erkennst du an deiner Arbeitsweise, nicht an deinem Studienfach. Das gilt für Maschinenbau und Elektrotechnik ebenso wie für Informatik.",
       "Für Führung spricht: In Gruppenprojekten übernimmst du von dir aus die Initiative. Du hast eine klare Vorstellung davon, wie das Gesamtergebnis aussehen soll, und trittst dafür ein. Du diskutierst, verteilst Aufgaben und sorgst dafür, dass das Projekt vorankommt.",
-      "Für eine Fachlaufbahn spricht: Du arbeitest am liebsten konzentriert und für dich an einer klar umrissenen Aufgabe. Die technische Lösung reizt dich mehr als die Abstimmung mit anderen, und die Verantwortung für das Gesamtergebnis überlässt du gern jemand anderem. Dann wirst du als Fachkraft zufriedener, und die YBLA ist nicht das Richtige für dich.",
-      "Führung heißt nicht, die Technik aufzugeben. Wer eine Entwicklungsabteilung leitet, entscheidet über Architektur, Prioritäten und die Menschen, die daran arbeiten. Die YBLA bereitet auf diese Rolle vor, von der Teamleitung in der Entwicklung bis zum CTO.",
+      "Für eine Fachlaufbahn spricht: Du arbeitest am liebsten konzentriert und für dich an einer klar umrissenen Aufgabe. Die technische Lösung reizt dich mehr als die Abstimmung mit anderen, und die Verantwortung für das Gesamtergebnis überlässt du gern jemand anderem. Dann wirst du als Fachkraft zufriedener.",
+      "Führung heißt nicht, die Technik aufzugeben. Wer eine Entwicklungsabteilung leitet, entscheidet über Architektur, Prioritäten und die Menschen, die daran arbeiten. Auf diese Rolle kannst du dich schon im Studium vorbereiten: Die Young Business Leadership Academy (YBLA) von TEG in München bildet Studierende über drei Semester in Personalführung aus, von der Teamleitung in der Entwicklung bis zum CTO. Maschinenbau, Elektrotechnik und Informatik gehören zu den Fachrichtungen, aus denen die meisten Teilnehmer kommen. Im Auswahlverfahren prüft TEG, ob du dich für Führung eignest.",
     ],
   },
   {
@@ -141,12 +142,13 @@ const faqsEn: FaqEntry[] = [
     ],
   },
   {
-    question: "Is the YBLA suitable for engineers and computer scientists?",
+    question:
+      "Manager or specialist: which career suits me as an engineer or computer scientist?",
     answer: [
-      "Yes. Mechanical engineering, electrical engineering and computer science are among the fields from which most YBLA participants come. Whether leadership suits you shows in the way you work. That is exactly what TEG assesses in the selection process, too.",
+      "Whether a leadership career or a specialist career suits you shows in the way you work, not in your field of study. That holds for mechanical and electrical engineering as much as for computer science.",
       "Signs that point to leadership: in group projects you take the initiative of your own accord. You have a clear idea of what the overall result should look like, and you stand up for it. You discuss, assign tasks and make sure the project moves forward.",
-      "Signs that point to a specialist career: you prefer to work on your own, with full concentration, on a clearly defined task. The technical solution appeals to you more than coordinating with others, and you are happy to leave responsibility for the overall result to someone else. In that case you will be more content as a specialist, and the YBLA is not the right choice for you.",
-      "Leadership does not mean giving up technology. Whoever heads a development department decides on architecture, priorities and the people who work on them. The YBLA prepares you for this role, from team lead in development to CTO.",
+      "Signs that point to a specialist career: you prefer to work on your own, with full concentration, on a clearly defined task. The technical solution appeals to you more than coordinating with others, and you are happy to leave responsibility for the overall result to someone else. In that case you will be more content as a specialist.",
+      "Leadership does not mean giving up technology. Whoever heads a development department decides on architecture, priorities and the people who work on them. You can prepare for this role while still at university: the Young Business Leadership Academy (YBLA) run by TEG in Munich trains students in line management over three semesters, from team lead in development to CTO. Mechanical engineering, electrical engineering and computer science are among the fields from which most participants come. In the selection process TEG assesses whether you are suited to leadership.",
     ],
   },
   {
