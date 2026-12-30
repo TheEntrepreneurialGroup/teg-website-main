@@ -1158,6 +1158,17 @@ const ForStudents: React.FC = () => {
                         <li key={day}>{formatYblaDay(day, lang)}</li>
                       ))}
                     </ul>
+                    {semester.optional && (
+                      <p className="mt-3 text-sm text-slate-500 tabular-nums">
+                        {formatYblaRange(
+                          semester.optional.from,
+                          semester.optional.to,
+                          lang,
+                        )}
+                        <br />
+                        {semester.optional.label[lang]}
+                      </p>
+                    )}
                   </div>
                 </div>
               ))}
@@ -1277,12 +1288,22 @@ type YblaSemester = {
   name: Record<PageLang, string>;
   kickoff: string;
   days: string[];
+  // Freiwilliger Zusatztermin, z. B. eine Exkursion über zwei Tage.
+  optional?: { from: string; to: string; label: Record<PageLang, string> };
 };
 
 const ss27: YblaSemester = {
   name: { de: "Sommersemester 2027", en: "Summer semester 2027" },
   kickoff: "2027-05-07",
   days: ["2027-05-08", "2027-05-29", "2027-06-19", "2027-07-10"],
+  optional: {
+    from: "2027-06-25",
+    to: "2027-06-26",
+    label: {
+      de: "Exkursion nach Köln (freiwillig)",
+      en: "Excursion to Cologne (optional)",
+    },
+  },
 };
 const ws27: YblaSemester = {
   name: { de: "Wintersemester 2027/28", en: "Winter semester 2027/28" },
@@ -1363,6 +1384,23 @@ const formatYblaDay = (iso: string, lang: PageLang) => {
         "de-DE",
         { day: "2-digit", month: "2-digit", year: "numeric" },
       )}`;
+};
+
+// Zeitraum über zwei Tage, z. B. "Fr, 25.06. – Sa, 26.06.2027".
+const formatYblaRange = (from: string, to: string, lang: PageLang) => {
+  const start = yblaDate(from);
+  const first =
+    lang === "en"
+      ? start.toLocaleDateString("en-GB", {
+          weekday: "short",
+          day: "numeric",
+          month: "short",
+        })
+      : `${start.toLocaleDateString("de-DE", { weekday: "short" })}, ${start.toLocaleDateString(
+          "de-DE",
+          { day: "2-digit", month: "2-digit" },
+        )}`;
+  return `${first} – ${formatYblaDay(to, lang)}`;
 };
 
 // Kick-Off am Freitagabend, z. B. "07.05.2027".
