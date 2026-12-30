@@ -538,16 +538,13 @@
   text-underline-offset: 4px;
 }
 @media (max-width: 720px) {
-  /* The large photo and two below it; five would push the text off screen. */
+  /* The large photo on top, the four small ones in two rows below. */
   .ev .latest-photos {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .ev .latest-photos img:first-child {
     grid-row: auto;
     grid-column: span 2;
-  }
-  .ev .latest-photos img:nth-child(n + 4) {
-    display: none;
   }
   .ev .latest-text h3 {
     font-size: 22px;
