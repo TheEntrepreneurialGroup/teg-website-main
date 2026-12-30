@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from "react";
+import React, { useState, useEffect, useMemo, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import {
   Mail,
@@ -169,6 +169,7 @@ const copy = {
         "Du möchtest wissen, was die Unternehmensführungen deutscher Firmen heute bewegt? Bewirb dich für die Teilnahme bei einem unserer Events.",
       eventsLink: "Zum Event-Kalender",
       outlineLabel: "Inhalt dieser Seite",
+      outlineApply: ["#apply-section", "Bewerben", "Bewerben"],
       outline: [
         ["#ybla", "Young Business Leadership Academy – Überblick", "Überblick"],
         ["#referenten", "YBLA – Referenten", "Referenten"],
@@ -472,6 +473,7 @@ const copy = {
         "Would you like to know what occupies the leadership of German companies today? Apply to attend one of our events.",
       eventsLink: "View the event calendar",
       outlineLabel: "On this page",
+      outlineApply: ["#apply-section", "Apply", "Apply"],
       outline: [
         ["#ybla", "Young Business Leadership Academy – Overview", "Overview"],
         ["#referenten", "YBLA – Speakers", "Speakers"],
@@ -761,6 +763,12 @@ const ForStudents: React.FC = () => {
     );
   }, []);
   const outlineRef = useRef<HTMLElement>(null);
+  // Die Gliederung am Rand führt zusätzlich zur Bewerbung, in der Reihenfolge
+  // der Seite: nach den Terminen, vor den häufigen Fragen.
+  const sideOutline = useMemo(() => {
+    const { outline, outlineApply } = copy[lang].intro;
+    return [...outline.slice(0, -1), outlineApply, ...outline.slice(-1)];
+  }, [lang]);
   const lastRound = lastYblaRound(yblaSemesters[0].kickoff);
   const showNextRound = nextRound !== null && nextRound < lastRound;
 
@@ -769,7 +777,7 @@ const ForStudents: React.FC = () => {
       <SideOutline
         anchorRef={outlineRef}
         label={t.intro.outlineLabel}
-        items={t.intro.outline}
+        items={sideOutline}
       />
       {/* SEKTION 1: HERO */}
       <section className="relative min-h-[100vh] w-full overflow-hidden bg-slate-900 flex flex-col text-left">
@@ -1260,7 +1268,10 @@ const ForStudents: React.FC = () => {
       </section>
 
       {/* CTA */}
-      <section id="apply-section" className="py-16 bg-white text-left">
+      <section
+        id="apply-section"
+        className="scroll-mt-20 py-16 bg-white text-left"
+      >
         <div className="container-custom">
           <div className="bg-[#091C3A] p-10 md:p-14 text-center rounded-xl shadow-lg relative overflow-hidden">
             <h2 className="text-2xl md:text-4xl font-bold uppercase tracking-tighter mb-8 text-white text-center">
