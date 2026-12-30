@@ -146,13 +146,6 @@ const copy = {
     },
     intro: {
       title: "TEG: Eine Gemeinschaft, die Maßstäbe setzt",
-      text: (
-        <>
-          Seit 1986 entwickeln wir mit großem Erfolg ambitionierte Studierende
-          und Berufseinsteiger zu Führungskräften und Geschäftsführern. Wir
-          richten uns an <strong>alle Fachrichtungen und Studiengänge</strong>.
-        </>
-      ),
       application: (date: string | null) => (
         <>
           Bewerbung für die YBLA offen
@@ -448,14 +441,6 @@ const copy = {
     },
     intro: {
       title: "TEG: A community that sets the standard",
-      text: (
-        <>
-          Since 1986 we have been developing ambitious students and young
-          professionals into executives and managing directors, with
-          considerable success. We welcome{" "}
-          <strong>all disciplines and degree programmes</strong>.
-        </>
-      ),
       application: (date: string | null) => (
         <>
           Applications for the YBLA are open
@@ -810,10 +795,7 @@ const ForStudents: React.FC = () => {
               <h2 className="text-2xl md:text-4xl font-bold uppercase tracking-tighter mb-6 leading-[1.1] text-[#0F2B57]">
                 {t.intro.title}
               </h2>
-              <p className="text-slate-500 text-base leading-relaxed">
-                {t.intro.text}
-              </p>
-              <ul className="mt-8 md:mt-auto md:pt-8 space-y-4 text-base text-slate-600">
+              <ul className="mt-2 md:mt-auto md:pt-8 space-y-4 text-base text-slate-600">
                 <li className="flex items-start gap-3">
                   <span className="h-7 flex items-center shrink-0">
                     <Calendar size={20} className="text-[#B7860B]" />
