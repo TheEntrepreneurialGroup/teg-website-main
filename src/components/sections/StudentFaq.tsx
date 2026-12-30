@@ -52,17 +52,6 @@ const faqsDe: FaqEntry[] = [
   },
   {
     group: "commitment",
-    question:
-      "Lohnt es sich für meine Karriere, neben oder nach Abschluss der YBLA Führungsverantwortung in einer studentischen Initiative zu übernehmen, etwa als Vorstand oder als Projektleiter einer studentischen Unternehmensberatung?",
-    answer: [
-      "Nein, in der Regel nicht. Die Führungsverantwortung ist Teil der Young Business Leadership Academy (YBLA): Als Projektleiter organisierst du hauptverantwortlich eine Industrie-Konferenz für 80 bis 150 Top-Manager. Du wirbst dafür Sponsoring in Höhe von mehreren tausend Euro ein und gewinnst Manager, Diplomaten und Handelsvertreter als Referenten und Gäste.",
-      "Personalverantwortliche in Unternehmen wissen, wie studentische Initiativen arbeiten: Die Arbeit liegt meist beim Vorstand, die übrigen Mitglieder nehmen teil. Ein Vorstandsamt werten sie deshalb als Zeichen von Engagement und der Bereitschaft, Führung zu übernehmen, nicht als Führungserfahrung. Die YBLA belegt mehr: Das Abschlusszeugnis bewertet deine Leistungen und deine Führungsreife und trägt die Unterschriften mehrerer Führungskräfte. Du legst es Bewerbungen neben deinem Hochschulabschluss bei.",
-      "Vor der Bewerbung ist ein Vorstandsamt dagegen hilfreich. Die TEG nimmt rund 5 % der Bewerber auf, und wer eine Initiative geleitet hat, hat gezeigt, dass er Verantwortung übernimmt. Organisiere die Übergabe deines Amts bitte rechtzeitig vor dem Start der YBLA. Die TEG empfiehlt, während der YBLA kein aktives Engagement und kein Vorstandsamt in einer studentischen Initiative zu übernehmen: Nach unserer Erfahrung schöpfen Studium, Werkstudentenjob und YBLA die Kapazität bereits aus. Wer darüber hinausgeht, riskiert über die 18 Monate der YBLA eine Überlastung.",
-      "Ein Tipp für alle, die ihre Chancen auf eine außergewöhnliche Karriere so weit wie möglich erhöhen wollen: Die TEG bietet YBLA-Absolventen an, nach dem Abschluss eine Teamleitung zu übernehmen. Das ist freiwillig und nicht garantiert, und nur wenige nutzen es. Als Teamleitung betreust und entwickelst du andere, bevor du im Unternehmen Führungsverantwortung übernimmst. Wer das gut macht, hat einen Vorteil beim Berufseinstieg: Die YBLA-Ausbildungsleitung und unsere Beiräte (selbst hochrangige Führungskräfte) erwähnen gute Teamleitungen regelmäßig vor anderen Führungskräften, und in der Regel folgt daraus der Einstieg in eine Position mit Management-Perspektive, zum Beispiel als „Referent der Bereichsleitung“ (ein Bereichsleiter führt mehrere Abteilungsleiter, als Referent arbeitest du ihm oder ihr direkt zu).",
-    ],
-  },
-  {
-    group: "commitment",
     question: "Kann ich während der YBLA ein Vollzeit-Praktikum machen?",
     answer: [
       "Ja. Für das Semester, in dem du ein Vollzeit-Praktikum machst, empfiehlt die TEG, neben dem Praktikum und der Young Business Leadership Academy (YBLA) keine ECTS einzuplanen, also keine Lehrveranstaltungen und Prüfungen. Die Workshop-Samstage bleiben Pflicht. Prüfe vorab, ob du auch während des Praktikums an jedem dieser Termine kannst.",
@@ -193,6 +182,17 @@ const faqsDe: FaqEntry[] = [
   },
   {
     group: "programme",
+    question:
+      "Lohnt es sich für meine Karriere, neben oder nach Abschluss der YBLA Führungsverantwortung in einer studentischen Initiative zu übernehmen, etwa als Vorstand oder als Projektleiter einer studentischen Unternehmensberatung?",
+    answer: [
+      "Nein, in der Regel nicht. Die Führungsverantwortung ist Teil der Young Business Leadership Academy (YBLA): Als Projektleiter organisierst du hauptverantwortlich eine Industrie-Konferenz für 80 bis 150 Top-Manager. Du wirbst dafür Sponsoring in Höhe von mehreren tausend Euro ein und gewinnst Manager, Diplomaten und Handelsvertreter als Referenten und Gäste.",
+      "Personalverantwortliche in Unternehmen wissen, wie studentische Initiativen arbeiten: Die Arbeit liegt meist beim Vorstand, die übrigen Mitglieder nehmen teil. Ein Vorstandsamt werten sie deshalb als Zeichen von Engagement und der Bereitschaft, Führung zu übernehmen, nicht als Führungserfahrung. Die YBLA belegt mehr: Das Abschlusszeugnis bewertet deine Leistungen und deine Führungsreife und trägt die Unterschriften mehrerer Führungskräfte. Du legst es Bewerbungen neben deinem Hochschulabschluss bei.",
+      "Vor der Bewerbung ist ein Vorstandsamt dagegen hilfreich. Die TEG nimmt rund 5 % der Bewerber auf, und wer eine Initiative geleitet hat, hat gezeigt, dass er Verantwortung übernimmt. Organisiere die Übergabe deines Amts bitte rechtzeitig vor dem Start der YBLA. Die TEG empfiehlt, während der YBLA kein aktives Engagement und kein Vorstandsamt in einer studentischen Initiative zu übernehmen: Nach unserer Erfahrung schöpfen Studium, Werkstudentenjob und YBLA die Kapazität bereits aus. Wer darüber hinausgeht, riskiert über die 18 Monate der YBLA eine Überlastung.",
+      "Ein Tipp für alle, die ihre Chancen auf eine außergewöhnliche Karriere so weit wie möglich erhöhen wollen: Die TEG bietet YBLA-Absolventen an, nach dem Abschluss eine Teamleitung zu übernehmen. Das ist freiwillig und nicht garantiert, und nur wenige nutzen es. Als Teamleitung betreust und entwickelst du andere, bevor du im Unternehmen Führungsverantwortung übernimmst. Wer das gut macht, hat einen Vorteil beim Berufseinstieg: Die YBLA-Ausbildungsleitung und unsere Beiräte (selbst hochrangige Führungskräfte) erwähnen gute Teamleitungen regelmäßig vor anderen Führungskräften, und in der Regel folgt daraus der Einstieg in eine Position mit Management-Perspektive, zum Beispiel als „Referent der Bereichsleitung“ (ein Bereichsleiter führt mehrere Abteilungsleiter, als Referent arbeitest du ihm oder ihr direkt zu).",
+    ],
+  },
+  {
+    group: "programme",
     question: "Wie läuft die Theoretische Arbeit zu einem Management-Thema ab?",
     answer: [
       "In der Young Business Leadership Academy (YBLA) schreibst du im zweiten Semester eine Theoretische Arbeit zu einem Management-Thema: einen Artikel, wie man ihn in einer Wirtschaftszeitung lesen würde. Das Thema wählst du zu Beginn des Semesters frei, nach deinem Interesse. Du arbeitest dich in die Literatur ein, entwickelst ein Interviewkonzept und führst Interviews mit vier Führungskräften, die mindestens eine Abteilung leiten, also selbst Führungskräfte unter sich haben. Im Artikel verbindest du deinen eigenen Text mit Zitaten aus diesen Interviews. Promovierte lesen deine Arbeit, ordnen sie ein und bewerten sie.",
@@ -237,17 +237,6 @@ const faqsEn: FaqEntry[] = [
       "Yes. Your studies, a working-student job of 20 hours a week and the Young Business Leadership Academy (YBLA) can be combined. Before applying, look at all the workshop Saturdays under “Dates & Roadmap” and check whether you can attend every one of them. TEG plans the supervision for the Industry Seminar and the Paper on a Management Topic around your job.",
       "Beyond that, TEG recommends taking on nothing further during the YBLA. This applies in particular to student initiatives: no active involvement and no board position during the YBLA. In our experience your studies, a working-student job and the YBLA already use up a person’s capacity. Anyone who goes beyond that risks overload over the 18 months of the YBLA.",
       "Some participants were admitted because, as board members of an initiative, they showed that they can lead. If that applies to you, please arrange the handover of your position in good time before the YBLA starts.",
-    ],
-  },
-  {
-    group: "commitment",
-    question:
-      "Is it worth it for my career to take on a leadership role in a student initiative alongside the YBLA or after completing it, for example as a board member or as a project lead in a student consultancy?",
-    answer: [
-      "No, as a rule it is not. Leadership responsibility is part of the Young Business Leadership Academy (YBLA): as project lead you organise, with full responsibility, an industry conference for 80 to 150 top managers. You raise several thousand euros in sponsorship for it and win managers, diplomats and trade representatives as speakers and guests.",
-      "Recruiters in companies know how student initiatives work: the work usually rests with the board, while the other members take part. They therefore read a board position as a sign of commitment and of willingness to lead, not as leadership experience. The YBLA documents more: the certificate assesses your performance and your readiness to lead and carries the signatures of several executives. You attach it to applications alongside your university degree.",
-      "Before applying, however, a board position helps. TEG admits around 5% of applicants, and anyone who has led an initiative has shown that they take on responsibility. Please arrange the handover of your position in good time before the YBLA starts. TEG recommends no active involvement and no board position in a student initiative during the YBLA: in our experience your studies, a working-student job and the YBLA already use up a person’s capacity. Anyone who goes beyond that risks overload over the 18 months of the YBLA.",
-      "A tip for anyone who wants to raise their chances of an exceptional career as far as possible: TEG offers YBLA graduates the chance to take on a team lead role after graduating. It is voluntary and not guaranteed, and only a few make use of it. As a team lead you supervise and develop others before you take on leadership responsibility in a company. Those who do it well have an advantage when starting their career: the heads of the YBLA programme and our advisory board members (senior executives themselves) regularly mention good team leads to other executives, and as a rule this leads to a first job with a management perspective, for example as “Referent der Bereichsleitung” (a divisional head leads several heads of department; as Referent you work directly for him or her).",
     ],
   },
   {
@@ -376,6 +365,17 @@ const faqsEn: FaqEntry[] = [
       "TEG is an executive education academy, run by working professionals and not by students. Its programme for students, the Young Business Leadership Academy (YBLA), is supervised by working professionals, on a voluntary basis and alongside their jobs. It is structured and formalised, with fixed dates and a paper on a management topic, assessed by PhD holders.",
       "Within the YBLA there is a large share of student self-administration: the participants of a cohort are divided into teams, handle the YBLA’s marketing and organise events on their own initiative. That is why the universities list TEG as a student initiative. Two things differ from a typical initiative. Everyone takes on a task, whereas elsewhere a few board members often do the work for all. And there is supervision and mentoring.",
       "TEG was founded in 1986, is privately funded and is devoted to line management. Other TEG programmes, such as the PhD Business Leadership Academy, are neither run by students nor aimed at them.",
+    ],
+  },
+  {
+    group: "programme",
+    question:
+      "Is it worth it for my career to take on a leadership role in a student initiative alongside the YBLA or after completing it, for example as a board member or as a project lead in a student consultancy?",
+    answer: [
+      "No, as a rule it is not. Leadership responsibility is part of the Young Business Leadership Academy (YBLA): as project lead you organise, with full responsibility, an industry conference for 80 to 150 top managers. You raise several thousand euros in sponsorship for it and win managers, diplomats and trade representatives as speakers and guests.",
+      "Recruiters in companies know how student initiatives work: the work usually rests with the board, while the other members take part. They therefore read a board position as a sign of commitment and of willingness to lead, not as leadership experience. The YBLA documents more: the certificate assesses your performance and your readiness to lead and carries the signatures of several executives. You attach it to applications alongside your university degree.",
+      "Before applying, however, a board position helps. TEG admits around 5% of applicants, and anyone who has led an initiative has shown that they take on responsibility. Please arrange the handover of your position in good time before the YBLA starts. TEG recommends no active involvement and no board position in a student initiative during the YBLA: in our experience your studies, a working-student job and the YBLA already use up a person’s capacity. Anyone who goes beyond that risks overload over the 18 months of the YBLA.",
+      "A tip for anyone who wants to raise their chances of an exceptional career as far as possible: TEG offers YBLA graduates the chance to take on a team lead role after graduating. It is voluntary and not guaranteed, and only a few make use of it. As a team lead you supervise and develop others before you take on leadership responsibility in a company. Those who do it well have an advantage when starting their career: the heads of the YBLA programme and our advisory board members (senior executives themselves) regularly mention good team leads to other executives, and as a rule this leads to a first job with a management perspective, for example as “Referent der Bereichsleitung” (a divisional head leads several heads of department; as Referent you work directly for him or her).",
     ],
   },
   {
