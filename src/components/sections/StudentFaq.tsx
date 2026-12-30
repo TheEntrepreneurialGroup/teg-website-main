@@ -188,10 +188,10 @@ const faqsDe: FaqEntry[] = [
     ],
   },
   {
-    group: "programme",
+    group: "commitment",
     question: "Kann ich die YBLA vorzeitig beenden?",
     answer: [
-      "Die YBLA ist auf vollständige Teilnahme angelegt. Das TEG-Netzwerk lebt von dieser Verbindlichkeit. Wer das Programm vorzeitig beendet, verlässt auch die Gruppen und Kreise der TEG. Viele Kontakte öffnen sich ohnehin erst mit dem Abschluss. Wer nur ein Semester mitnehmen möchte, um Kontakte zu sammeln, sollte sich deshalb nicht bewerben.",
+      "Die Young Business Leadership Academy (YBLA) ist auf vollständige Teilnahme über alle drei Semester angelegt. Zugang zum TEG-Netzwerk erhältst du erst mit dem Abschluss der YBLA. Das Netzwerk lebt von dieser Verbindlichkeit. Wer das Programm vorzeitig beendet, verlässt auch die Gruppen und Kreise der TEG. Wer nur ein Semester mitnehmen möchte, um Kontakte zu sammeln, sollte sich deshalb nicht bewerben.",
     ],
   },
 ];
@@ -364,10 +364,10 @@ const faqsEn: FaqEntry[] = [
     ],
   },
   {
-    group: "programme",
+    group: "commitment",
     question: "Can I leave the YBLA early?",
     answer: [
-      "The YBLA is designed for participation in full. The TEG network lives on this commitment. Those who leave the programme early also leave TEG’s groups and circles. Many contacts open only with graduation in any case. Anyone who wants to take part for a single semester to collect contacts should therefore not apply.",
+      "The Young Business Leadership Academy (YBLA) is designed for participation in full, across all three semesters. You gain access to the TEG network only on completing the YBLA. The network lives on this commitment. Those who leave the programme early also leave the groups and circles of TEG. Anyone who wants to take just one semester in order to collect contacts should therefore not apply.",
     ],
   },
 ];
