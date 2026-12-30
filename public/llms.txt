@@ -5,9 +5,9 @@
 ## Konferenzen und Veranstaltungen
 
 - [Alle Konferenzen und Abendveranstaltungen](https://teg-ev.de/events/): kommende und vergangene Termine in München
-- [Supply Chain Management Conference, 8. Dezember 2026](https://teg-ev.de/conferences/supplychain-management-conference/): Konferenztag zu Automatisierung und Geopolitik in der Lieferkette, MaibornWolff Kraftwerk, München, 9 bis 18:30 Uhr
 - [Enterprise Sales Summit, 19. Januar 2027](https://teg-ev.de/conferences/enterprise-sales-summit/): Abendveranstaltung mit vier Fachvorträgen zu Enterprise Sales, München
 - [Aviation Management Conference, 3. Juni 2027](https://teg-ev.de/conferences/aviation-management-conference/): Frontier Civil Aviation, Konferenztag zu Flotte, Triebwerken, Lieferkette und Standort Deutschland, Oberpfaffenhofen bei München, 9:30 bis 18 Uhr
+- [Supply Chain Management Conference, 8. Dezember 2026](https://teg-ev.de/conferences/supplychain-management-conference/): zuletzt veranstaltete Konferenz, Konferenztag zu Automatisierung und Geopolitik in der Lieferkette, MaibornWolff Kraftwerk, München, 9 bis 18:30 Uhr
 
 ## Für Führungskräfte und Unternehmen
 
@@ -26,5 +26,5 @@
 
 - [Conferences and evening events](https://teg-ev.de/en/events/)
 - [PhD Business Leadership Academy](https://teg-ev.de/en/for-phds/): programme for PhD candidates and postdocs with experienced executives, first cohort in preparation, waiting list by e-mail
-- [Supply Chain Management Conference, 8 December 2026](https://teg-ev.de/en/conferences/supplychain-management-conference/)
 - [Enterprise Sales Summit, 19 January 2027](https://teg-ev.de/en/conferences/enterprise-sales-summit/)
+- [Supply Chain Management Conference, 8 December 2026](https://teg-ev.de/en/conferences/supplychain-management-conference/): most recent conference

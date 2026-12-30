@@ -481,6 +481,79 @@
   font-size: 15px;
 }
 
+/* The latest conference: one large photo, four small ones, then the text. */
+.ev .latest {
+  display: grid;
+  gap: 24px;
+}
+.ev .latest-photos {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 8px;
+}
+.ev .latest-photos img {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+.ev .latest-photos img:first-child {
+  grid-row: span 2;
+}
+.ev .latest-text {
+  display: grid;
+  gap: 8px;
+  justify-items: start;
+  max-width: 70ch;
+}
+.ev .latest-text .year {
+  font-size: 15px;
+  color: var(--ink-muted);
+  font-variant-numeric: tabular-nums;
+}
+.ev .latest-text h3 {
+  font: 600 28px/1.2 var(--font);
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+.ev .latest-text p {
+  margin: 0;
+  color: var(--ink-muted);
+  font-size: 15px;
+}
+.ev .latest-text .theme {
+  color: var(--ink);
+  font-size: 17px;
+}
+.ev .latest-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+@media (max-width: 720px) {
+  /* The large photo and two below it; five would push the text off screen. */
+  .ev .latest-photos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ev .latest-photos img:first-child {
+    grid-row: auto;
+    grid-column: span 2;
+  }
+  .ev .latest-photos img:nth-child(n + 4) {
+    display: none;
+  }
+  .ev .latest-text h3 {
+    font-size: 22px;
+  }
+}
+
 .ev .subhead {
   font: 600 15px/1.3 var(--font);
   color: var(--ink-muted);

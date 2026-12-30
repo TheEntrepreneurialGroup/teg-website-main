@@ -14,7 +14,12 @@ import "./editorial.css";
 import "./landing.css";
 import { PageLang, useLocalizePath, usePageLang } from "../i18n/pageLang";
 import { OrganisationSchema } from "../seo/EventSchema";
-import { localize as localizeText, upcomingConferences } from "./eventsData";
+import {
+  bannerEventId,
+  localize as localizeText,
+  upcomingConferences,
+  upcomingEveningEvents,
+} from "./eventsData";
 
 /* Edge between the cover panel and the photo, wide screens only: the
    panel's edge bows 2px towards the photo and casts a faint shadow onto
@@ -108,7 +113,7 @@ type Level = (typeof alumni)[number]["level"];
 
 const copy = {
   de: {
-    banner: { label: "Nächste Konferenz", cta: "Programm ansehen" },
+    banner: { label: "Nächstes Event", cta: "Programm ansehen" },
     hero: {
       when: ["Über die TEG", "München, seit 1986"],
       title: "Verantwortung für die deutsche Wirtschaft seit 1986.",
@@ -292,7 +297,7 @@ const copy = {
     },
   },
   en: {
-    banner: { label: "Next conference", cta: "View programme" },
+    banner: { label: "Next event", cta: "View programme" },
     hero: {
       when: ["About TEG", "Munich, since 1986"],
       title: "Responsibility for German business since 1986.",
@@ -540,22 +545,23 @@ const About: React.FC = () => {
   const t = copy[lang];
   const rootRef = useRef<HTMLDivElement>(null);
   useReveal(rootRef);
-  // The first upcoming conference in eventsData.ts; the banner goes away on
-  // its own once that list is empty.
-  const nextConference = upcomingConferences[0];
+  // The event eventsData.ts names for the banner; the banner goes away on
+  // its own once that event is no longer upcoming or has no page.
+  const nextEvent = [...upcomingConferences, ...upcomingEveningEvents].find(
+    (event) => event.id === bannerEventId,
+  );
+  const nextEventPage = nextEvent?.page;
 
   return (
     <div className="ev landing about" lang={lang} ref={rootRef}>
       <OrganisationSchema lang={lang} />
       <section className="dark">
-        {nextConference && (
-          <Link className="next-banner" to={localize(nextConference.page)}>
+        {nextEvent && nextEventPage && (
+          <Link className="next-banner" to={localize(nextEventPage)}>
             <span className="label">{t.banner.label}</span>
-            <span className="name">
-              {localizeText(nextConference.title, lang)}
-            </span>
+            <span className="name">{localizeText(nextEvent.title, lang)}</span>
             <span className="meta">
-              {[nextConference.date, nextConference.location]
+              {[nextEvent.date, nextEvent.location]
                 .filter((part) => part !== undefined)
                 .map((part) => localizeText(part, lang))
                 .join(" · ")}

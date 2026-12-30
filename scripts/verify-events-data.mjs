@@ -1,8 +1,8 @@
 /**
  * Parses src/pages/eventsData.ts and asserts the /events split:
  * conferences and evening events are separate lists, the Supply Chain
- * Conference is upcoming, every upcoming conference links to a routed and
- * prerendered sub-page (its only link on /events),
+ * Conference is the newest past conference and still links to its page, every
+ * conference with a page links to a routed and prerendered sub-page,
  * Biotech stays a past evening event, no prior event got lost, every
  * referenced image exists, every title and date has German and English copy,
  * and copy uses no em or en dash as a separator in either language.
@@ -21,7 +21,11 @@ const publicRoot = path.join(root, "public");
 const SUPPLY_CHAIN_ID = "supplychainconference2026";
 const SUPPLY_CHAIN_PAGE = "/conferences/supplychain-management-conference";
 const BIOTECH_ID = "biotech-medtech-panel-2026";
-const CONFERENCE_IDS = ["ai-2026", "frontier-tech-conference-2025"];
+const CONFERENCE_IDS = [
+  SUPPLY_CHAIN_ID,
+  "ai-2026",
+  "frontier-tech-conference-2025",
+];
 const EVENING_IDS = [
   "teg-talk-22-10-2026",
   BIOTECH_ID,
@@ -113,17 +117,18 @@ const ids = Object.fromEntries(
   ]),
 );
 
-const supply = lists.upcomingConferences.find(
-  (o) => field(o, "id") === SUPPLY_CHAIN_ID,
-);
-if (!supply) {
-  fail("Supply Chain Conference must be an upcoming conference");
+const supply = lists.pastConferences[0];
+if (!supply || field(supply, "id") !== SUPPLY_CHAIN_ID) {
+  fail("Supply Chain Conference must be the newest past conference");
 } else if (field(supply, "page") !== SUPPLY_CHAIN_PAGE) {
   fail(`Supply Chain Conference must link to ${SUPPLY_CHAIN_PAGE}`);
 }
 
 const appSource = await readFile(appFile, "utf8");
-for (const conf of lists.upcomingConferences) {
+for (const conf of [
+  ...lists.upcomingConferences,
+  ...lists.pastConferences.filter((o) => field(o, "page")),
+]) {
   const id = field(conf, "id");
   const page = field(conf, "page");
   if (!page.startsWith("/conferences/")) {

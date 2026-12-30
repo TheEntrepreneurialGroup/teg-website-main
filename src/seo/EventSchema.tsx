@@ -10,6 +10,7 @@ import React from "react";
 import { localizePath, PageLang } from "../i18n/pageLang";
 import {
   localize,
+  pastConferences,
   upcomingConferences,
   upcomingEveningEvents,
 } from "../pages/eventsData";
@@ -40,9 +41,7 @@ const facts: Record<string, EventFacts> = {
       streetAddress: "Drygalski-Allee 25",
     },
     inLanguage: "de",
-    image: "/events/supply-chain/past/ai-consulting-1.webp",
-    registrationUrl: "https://luma.com/scmconference",
-    price: "60",
+    image: "/events/supply-chain/past/scmc-2026-1.webp",
   },
   "aviation-management-conference-2027": {
     startDate: "2027-06-03T09:30:00+02:00",
@@ -71,15 +70,21 @@ const pageUrl = (page: string, lang: PageLang) =>
   siteConfig.buildAbsoluteUrl(`${localizePath(page, lang)}/`);
 
 function eventSchema(id: string, lang: PageLang) {
-  const listed = [...upcomingConferences, ...upcomingEveningEvents].find(
-    (event) => event.id === id,
-  );
+  // A past conference keeps its entry for as long as its page stays online.
+  const listed = [
+    ...upcomingConferences,
+    ...upcomingEveningEvents,
+    ...pastConferences,
+  ].find((event) => event.id === id);
   const fact = facts[id];
   if (!listed || !fact || !listed.page) return undefined;
   const city = fact.place?.[lang] ?? (lang === "de" ? "München" : "Munich");
   // Theme or topic first, then the sentences shown on /events.
   const headline = "theme" in listed ? listed.theme : listed.topic;
-  const description = [headline, listed.description]
+  const description = [
+    headline,
+    "description" in listed ? listed.description : undefined,
+  ]
     .filter((part) => part !== undefined)
     .map((part) => localize(part, lang).replace(/[.]$/, ""))
     .join(". ");

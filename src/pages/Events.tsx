@@ -40,6 +40,8 @@ const copy = {
     eveningEmptyLink: "Kalender der TEG auf Luma",
     eveningEmptyAfter: " angekündigt.",
     pastHeading: "Bisherige Events",
+    latest: "Zuletzt",
+    latestLink: "Zur Konferenzseite",
     pastConferences: "Konferenzen",
     pastEvenings: "Abendveranstaltungen",
     speakers: "Speaker",
@@ -62,6 +64,8 @@ const copy = {
     eveningEmptyLink: "TEG calendar on Luma",
     eveningEmptyAfter: ".",
     pastHeading: "Past events",
+    latest: "Most recent",
+    latestLink: "View the conference page",
     pastConferences: "Conferences",
     pastEvenings: "Evening events",
     speakers: "Speakers",
@@ -189,6 +193,13 @@ const AgendaRow: React.FC<{ item: AgendaItem; t: Copy }> = ({ item, t }) => {
 };
 
 const [leadConference, ...moreConferences] = upcomingConferences;
+// The newest past conference stands on its own while it still has a page.
+const latestConference = pastConferences[0]?.page
+  ? pastConferences[0]
+  : undefined;
+const earlierConferences = latestConference
+  ? pastConferences.slice(1)
+  : pastConferences;
 
 const Events: React.FC = () => {
   const lang = usePageLang();
@@ -306,9 +317,46 @@ const Events: React.FC = () => {
             <h2 className="h2 quiet">{t.pastHeading}</h2>
           </div>
 
-          <h3 className="subhead first">{t.pastConferences}</h3>
+          {latestConference?.page && (
+            <>
+              <h3 className="subhead first">{t.latest}</h3>
+              <article className="latest">
+                <div className="latest-photos">
+                  {latestConference.photos.map((photo) => (
+                    <img
+                      key={photo.src}
+                      src={photo.src}
+                      alt={text(photo.alt)}
+                      loading="lazy"
+                    />
+                  ))}
+                </div>
+                <div className="latest-text">
+                  <span className="year">
+                    {text(latestConference.date)},{" "}
+                    {text(latestConference.location)}
+                  </span>
+                  <h3>{text(latestConference.title)}</h3>
+                  {latestConference.theme && (
+                    <p className="theme">{text(latestConference.theme)}</p>
+                  )}
+                  <p>{text(latestConference.note)}</p>
+                  <Link
+                    className="latest-link"
+                    to={localizePath(latestConference.page)}
+                  >
+                    {t.latestLink} <ArrowRight size={15} />
+                  </Link>
+                </div>
+              </article>
+            </>
+          )}
+
+          <h3 className={latestConference ? "subhead" : "subhead first"}>
+            {t.pastConferences}
+          </h3>
           <div className="past">
-            {pastConferences.map((conf) => (
+            {earlierConferences.map((conf) => (
               <article className="conf" key={conf.id}>
                 <div className="photos">
                   {conf.photos.map((photo) => (

@@ -303,9 +303,8 @@ const mailto = (subject: string) =>
   `mailto:${enquiries.email}?subject=${encodeURIComponent(subject)}`;
 
 /**
- * The most recent conference leads the list. It is not in `pastConferences`
- * yet (on /events it still stands as the next one) and has no photos, so its
- * wordmark takes their place.
+ * The most recent conference leads the list, shown with its wordmark in
+ * place of photos.
  */
 const supplyChain = {
   page: "/conferences/supplychain-management-conference",

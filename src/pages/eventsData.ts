@@ -44,8 +44,15 @@ export interface PastConference {
   date: Text;
   location: Text;
   note: Text;
+  /** One line on what the day was about. */
+  theme?: Text;
+  /** Internal sub-page that stays online after the conference. */
+  page?: string;
   photos: { src: string; alt: Text }[];
 }
+
+/** The upcoming event the banner on the homepage announces. */
+export const bannerEventId = "enterprise-sales-summit-2027";
 
 export interface EveningEvent {
   id: string;
@@ -66,28 +73,6 @@ export interface EveningEvent {
 
 export const upcomingConferences: UpcomingConference[] = [
   {
-    id: "supplychainconference2026",
-    title: "Supply Chain Management Conference",
-    date: {
-      de: "8. Dezember 2026",
-      en: "8 December 2026",
-    },
-    theme: {
-      de: "Automatisierung und Geopolitik in der Lieferkette",
-      en: "Automation and geopolitics in the supply chain",
-    },
-    location: {
-      de: "München",
-      en: "Munich",
-    },
-    description: {
-      de: "Die Supply Chain Management Conference bringt am 8. Dezember 2026 im MaibornWolff Kraftwerk in München 80 Teilnehmer aus Logistik, Industrie, Tech, Beratung und Wissenschaft sowie Regierungs- und Handelsvertreter zusammen. Ein Tag mit Panels, Einzelvorträgen und Workshops in kleinen Gruppen.",
-      en: "On 8 December 2026, the Supply Chain Management Conference brings 80 participants from logistics, industry, tech, consulting and academia, along with government and trade representatives, to the MaibornWolff Kraftwerk in Munich. A day of panels, keynotes and workshops in small groups.",
-    },
-    details: [{ de: "9–18:30 Uhr", en: "9 am – 6:30 pm" }],
-    page: "/conferences/supplychain-management-conference",
-  },
-  {
     id: "aviation-management-conference-2027",
     title: "Aviation Management Conference",
     date: {
@@ -106,7 +91,69 @@ export const upcomingConferences: UpcomingConference[] = [
   },
 ];
 
+/**
+ * Newest first. While the newest one has a `page`, /events shows it on its
+ * own as the latest conference, above the others.
+ */
 export const pastConferences: PastConference[] = [
+  {
+    id: "supplychainconference2026",
+    title: "Supply Chain Management Conference",
+    date: {
+      de: "8. Dezember 2026",
+      en: "8 December 2026",
+    },
+    location: {
+      de: "MaibornWolff Kraftwerk, München",
+      en: "MaibornWolff Kraftwerk, Munich",
+    },
+    theme: {
+      de: "Automatisierung und Geopolitik in der Lieferkette",
+      en: "Automation and geopolitics in the supply chain",
+    },
+    note: {
+      de: "Über 20 Referentinnen und Referenten, unter anderem von Intel, Siltronic und ams Osram.",
+      en: "More than 20 speakers, including from Intel, Siltronic and ams Osram.",
+    },
+    page: "/conferences/supplychain-management-conference",
+    photos: [
+      {
+        src: "/events/supply-chain/past/scmc-2026-1.webp",
+        alt: {
+          de: "Panel und Publikum der Supply Chain Management Conference 2026 im MaibornWolff Kraftwerk",
+          en: "Panel and audience at the Supply Chain Management Conference 2026 at the MaibornWolff Kraftwerk",
+        },
+      },
+      {
+        src: "/events/supply-chain/past/scmc-2026-2.webp",
+        alt: {
+          de: "Panel zur Automatisierung auf der Supply Chain Management Conference 2026",
+          en: "Panel on automation at the Supply Chain Management Conference 2026",
+        },
+      },
+      {
+        src: "/events/supply-chain/past/scmc-2026-3.webp",
+        alt: {
+          de: "Vortrag auf der Supply Chain Management Conference 2026",
+          en: "Talk at the Supply Chain Management Conference 2026",
+        },
+      },
+      {
+        src: "/events/supply-chain/past/scmc-2026-4.webp",
+        alt: {
+          de: "Applaus im Publikum der Supply Chain Management Conference 2026",
+          en: "Applause in the audience at the Supply Chain Management Conference 2026",
+        },
+      },
+      {
+        src: "/events/supply-chain/past/scmc-2026-5.webp",
+        alt: {
+          de: "Gäste im Publikum der Supply Chain Management Conference 2026",
+          en: "Guests in the audience at the Supply Chain Management Conference 2026",
+        },
+      },
+    ],
+  },
   {
     id: "ai-2026",
     title: "AI Consulting Conference",
