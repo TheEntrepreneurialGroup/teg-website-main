@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useMemo, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import {
+  ArrowRight,
   Mail,
   Linkedin,
   MousePointer2,
@@ -170,6 +171,7 @@ const copy = {
       eventsLink: "Zum Event-Kalender",
       outlineLabel: "Inhalt dieser Seite",
       outlineApply: ["#apply-section", "Bewerben", "Bewerben"],
+      applyBar: "Zur Bewerbung",
       outline: [
         ["#ybla", "Young Business Leadership Academy – Überblick", "Überblick"],
         ["#referenten", "YBLA – Referenten", "Referenten"],
@@ -474,6 +476,7 @@ const copy = {
       eventsLink: "View the event calendar",
       outlineLabel: "On this page",
       outlineApply: ["#apply-section", "Apply", "Apply"],
+      applyBar: "Apply now",
       outline: [
         ["#ybla", "Young Business Leadership Academy – Overview", "Overview"],
         ["#referenten", "YBLA – Speakers", "Speakers"],
@@ -779,6 +782,7 @@ const ForStudents: React.FC = () => {
         label={t.intro.outlineLabel}
         items={sideOutline}
       />
+      <MobileApplyBar anchorRef={outlineRef} label={t.intro.applyBar} />
       {/* SEKTION 1: HERO */}
       <section className="relative min-h-[100vh] w-full overflow-hidden bg-slate-900 flex flex-col text-left">
         {/* Nur in der englischen Fassung: Hinweis unter der Navbar. Das Foto
@@ -1591,6 +1595,48 @@ const HeroAnnotations = () => {
         );
       })}
     </svg>
+  );
+};
+
+/*
+ * Feste Leiste am unteren Rand, nur auf dem Handy: Wer genug gelesen hat, kommt
+ * von jeder Stelle der Seite direkt zur Bewerbung. Sie erscheint, sobald die
+ * Gliederung im Kurzüberblick nach oben aus dem Bild gescrollt ist.
+ */
+const MobileApplyBar = ({
+  anchorRef,
+  label,
+}: {
+  anchorRef: React.RefObject<HTMLElement | null>;
+  label: string;
+}) => {
+  const [visible, setVisible] = useState(false);
+
+  useEffect(() => {
+    const update = () => {
+      const anchor = anchorRef.current;
+      setVisible(anchor !== null && anchor.getBoundingClientRect().bottom < 0);
+    };
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    return () => window.removeEventListener("scroll", update);
+  }, [anchorRef]);
+
+  return (
+    <a
+      href="https://application.myteg-ev.de/"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-hidden={!visible}
+      tabIndex={visible ? undefined : -1}
+      className={`fixed inset-x-0 bottom-0 z-40 flex items-center justify-center gap-3 bg-[#0F2B57] px-4 pb-[calc(14px+env(safe-area-inset-bottom))] pt-[14px] text-xs font-bold uppercase tracking-[0.2em] text-white shadow-[0_-4px_16px_rgba(15,43,87,0.18)] transition-[opacity,transform] duration-300 motion-reduce:transition-none md:hidden ${
+        visible
+          ? "translate-y-0 opacity-100"
+          : "pointer-events-none translate-y-full opacity-0"
+      }`}
+    >
+      {label} <ArrowRight size={16} className="text-[#B7860B]" />
+    </a>
   );
 };
 
