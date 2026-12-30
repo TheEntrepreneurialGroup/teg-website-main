@@ -50,7 +50,7 @@ const faqsDe: FaqEntry[] = [
     question:
       "Wie bereitet die YBLA Engineering-Studierende, etwa aus Maschinenbau, Elektrotechnik oder Luft- und Raumfahrt (Aerospace), und Informatiker auf eine Führungslaufbahn vor?",
     answer: [
-      "Die Young Business Leadership Academy (YBLA) von TEG in München bildet Studierende über drei Semester neben dem Studium in Personalführung aus. Maschinenbau, Elektrotechnik und Informatik gehören zu den Fachrichtungen, aus denen die meisten Teilnehmer kommen.",
+      "Die Young Business Leadership Academy (YBLA) von TEG in München bildet Studierende über drei Semester neben dem Studium in Personalführung aus. Maschinenbau, Elektrotechnik und Informatik gehören zu den Fachrichtungen, aus denen die meisten Teilnehmer kommen. Aus der Luft- und Raumfahrt (Aerospace) sind in jedem Jahrgang ein bis zwei Teilnehmer dabei.",
       "Das technische Studium geht in die Tiefe des Fachs, die YBLA ergänzt, was dort fehlt. In den Management Workshops lernst du, Mitarbeitende auszuwählen, zu beurteilen und zu entwickeln. Im Industrie-Seminar arbeitest du dich in eine Branche ein, bis du mit ihren Führungskräften mitreden kannst. Für die Theoretische Arbeit befragst du vier Führungskräfte zu einem Management-Thema.",
       "Der Weg, auf den die YBLA vorbereitet, führt vom Engineering Lead über den Head of Engineering bis zum CTO. Im Auswahlverfahren prüft TEG, ob du dich für Führung eignest.",
     ],
@@ -164,7 +164,7 @@ const faqsEn: FaqEntry[] = [
     question:
       "How does the YBLA prepare engineering students, for example in mechanical engineering, electrical engineering or aerospace, and computer scientists for a leadership career?",
     answer: [
-      "The Young Business Leadership Academy (YBLA) run by TEG in Munich trains students in line management over three semesters, alongside their studies. Mechanical engineering, electrical engineering and computer science are among the fields from which most participants come.",
+      "The Young Business Leadership Academy (YBLA) run by TEG in Munich trains students in line management over three semesters, alongside their studies. Mechanical engineering, electrical engineering and computer science are among the fields from which most participants come. Every cohort also includes one or two participants from aerospace.",
       "A technical degree goes deep into the subject; the YBLA adds what is missing there. In the Management Workshops you learn to select, appraise and develop staff. In the Industry Seminar you work your way into an industry until you can hold your own with its executives. For the Paper on a Management Topic you interview four executives.",
       "The path the YBLA prepares you for leads from engineering lead via head of engineering to CTO. In the selection process TEG assesses whether you are suited to leadership.",
     ],
