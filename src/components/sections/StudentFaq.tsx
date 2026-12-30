@@ -42,6 +42,23 @@ const faqsDe: FaqEntry[] = [
   {
     group: "audience",
     question:
+      "Kann ich die YBLA absolvieren, wenn ich studiere und 20 Stunden pro Woche als Werkstudent arbeite?",
+    answer: [
+      "Ja. Studium, ein Werkstudentenjob mit 20 Stunden pro Woche und die YBLA lassen sich verbinden. Sieh dir vor der Bewerbung alle Workshop-Samstage unter „Termine & Roadmap“ an und prüfe, ob du an jedem dieser Termine kannst. Die Betreuung im Industrie-Seminar und bei der Theoretischen Arbeit plant die TEG um deinen Job herum.",
+      "Darüber hinaus empfiehlt die TEG, während der YBLA nichts Weiteres aufzunehmen. Das gilt besonders für studentische Initiativen: kein aktives Engagement und kein Vorstandsamt während der YBLA. Nach unserer Erfahrung schöpfen Studium, Werkstudentenjob und YBLA die Kapazität bereits aus. Wer darüber hinausgeht, riskiert über die 18 Monate der YBLA eine Überlastung.",
+      "Einige Teilnehmer wurden aufgenommen, weil sie als Vorstand einer Initiative gezeigt haben, dass sie führen können. Wenn das auf dich zutrifft, organisiere die Übergabe deines Amts bitte rechtzeitig vor dem Start der YBLA.",
+    ],
+  },
+  {
+    group: "audience",
+    question: "Kann ich während der YBLA ein Vollzeit-Praktikum machen?",
+    answer: [
+      "Ja. Für das Semester, in dem du ein Vollzeit-Praktikum machst, empfiehlt die TEG, neben Praktikum und YBLA keine ECTS einzuplanen, also keine Lehrveranstaltungen und Prüfungen. Die Workshop-Samstage bleiben Pflicht. Prüfe vorab, ob du auch während des Praktikums an jedem dieser Termine kannst.",
+    ],
+  },
+  {
+    group: "audience",
+    question:
       "Kann ich als Promovierender (PhD-Kandidat) oder Postdoc an der YBLA teilnehmen?",
     answer: [
       "Bis 2026 haben Promovierende und Postdocs regulär an der YBLA teilgenommen. Derzeit entsteht für sie ein eigenes Programm, die PhD Business Leadership Academy.",
@@ -198,6 +215,23 @@ const faqsEn: FaqEntry[] = [
       "Yes, in your first two years of work. Before applying, look at all the workshop Saturdays under “Dates & Roadmap” and check whether you can attend every one of them. They are mandatory, and there are no alternative dates for them.",
       "Alongside a full-time position, TEG recommends taking on nothing further during the YBLA: no second training course, no self-employment, no major volunteering and no additional projects. In our experience a full-time job, the YBLA and a private life together already use up a person’s capacity. Anyone who goes beyond that risks overload over the 18 months of the YBLA.",
       "If you do not consider yourself to have above-average resilience, TEG recommends reducing your working hours to 35 or 32 a week during the YBLA where possible.",
+    ],
+  },
+  {
+    group: "audience",
+    question:
+      "Can I complete the YBLA if I am studying and working 20 hours a week as a working student?",
+    answer: [
+      "Yes. Your studies, a working-student job of 20 hours a week and the YBLA can be combined. Before applying, look at all the workshop Saturdays under “Dates & Roadmap” and check whether you can attend every one of them. TEG plans the supervision for the Industry Seminar and the Paper on a Management Topic around your job.",
+      "Beyond that, TEG recommends taking on nothing further during the YBLA. This applies in particular to student initiatives: no active involvement and no board position during the YBLA. In our experience your studies, a working-student job and the YBLA already use up a person’s capacity. Anyone who goes beyond that risks overload over the 18 months of the YBLA.",
+      "Some participants were admitted because, as board members of an initiative, they showed that they can lead. If that applies to you, please arrange the handover of your position in good time before the YBLA starts.",
+    ],
+  },
+  {
+    group: "audience",
+    question: "Can I do a full-time internship during the YBLA?",
+    answer: [
+      "Yes. For the semester in which you do a full-time internship, TEG recommends planning no ECTS credits alongside the internship and the YBLA, that is, no courses and no exams. The workshop Saturdays remain mandatory. Check in advance whether you can attend every one of them during the internship as well.",
     ],
   },
   {
