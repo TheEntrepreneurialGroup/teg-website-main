@@ -475,8 +475,11 @@ export default function StudentFaq() {
           </div>
           <div className="space-y-12">
             {faqs[lang].map(({ group, entries }) => (
-              <div key={group}>
-                <h3 className="mb-4 text-2xl font-bold tracking-tight text-[#0F2B57]">
+              <div key={group} id={`faq-${group}`} className="scroll-mt-24">
+                <h3
+                  data-faq-group
+                  className="mb-4 text-2xl font-bold tracking-tight text-[#0F2B57]"
+                >
                   {groupTitles[lang][group]}
                 </h3>
                 <div className="divide-y divide-slate-200 border-y border-slate-200 bg-white">

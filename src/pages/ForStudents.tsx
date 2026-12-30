@@ -1595,7 +1595,7 @@ const HeroAnnotations = () => {
 };
 
 /*
- * Gliederung am linken Rand, nur wo neben dem Inhalt Platz ist (ab 1680 px).
+ * Gliederung am linken Rand, nur wo neben dem Inhalt Platz ist (ab 1700 px).
  * Sie erscheint, sobald die Gliederung im Kurzüberblick nach oben aus dem Bild
  * gescrollt ist, und markiert den Abschnitt, in dem man gerade liest.
  */
@@ -1610,22 +1610,30 @@ const SideOutline = ({
 }) => {
   const [visible, setVisible] = useState(false);
   const [active, setActive] = useState<string | null>(null);
-
-  useEffect(() => {
-    const anchor = anchorRef.current;
-    if (!anchor) return;
-    const observer = new IntersectionObserver(([entry]) =>
-      setVisible(!entry.isIntersecting && entry.boundingClientRect.bottom < 0),
-    );
-    observer.observe(anchor);
-    return () => observer.disconnect();
-  }, [anchorRef]);
+  // Zwischenüberschriften der häufigen Fragen; sie stehen nur in der
+  // Gliederung, solange man in diesem Abschnitt liest.
+  const [faqGroups, setFaqGroups] = useState<{ href: string; label: string }[]>(
+    [],
+  );
+  const [activeGroup, setActiveGroup] = useState<string | null>(null);
+  const [inFaq, setInFaq] = useState(false);
 
   useEffect(() => {
     const sections = items
       .map(([href]) => document.querySelector<HTMLElement>(href))
       .filter((section) => section !== null);
+    const groups = Array.from(
+      document.querySelectorAll<HTMLElement>("#faq [data-faq-group]"),
+    ).flatMap((heading) => {
+      const block = heading.parentElement;
+      return block?.id
+        ? [{ block, href: `#${block.id}`, label: heading.textContent ?? "" }]
+        : [];
+    });
+    setFaqGroups(groups.map(({ href, label }) => ({ href, label })));
     const update = () => {
+      const anchor = anchorRef.current;
+      setVisible(anchor !== null && anchor.getBoundingClientRect().bottom < 0);
       const line = window.innerHeight * 0.35;
       let current: string | null = null;
       for (const section of sections) {
@@ -1634,6 +1642,13 @@ const SideOutline = ({
         }
       }
       setActive(current);
+      let currentGroup: string | null = null;
+      for (const { block, href } of groups) {
+        if (block.getBoundingClientRect().top <= line) currentGroup = href;
+      }
+      setActiveGroup(currentGroup);
+      const faq = document.getElementById("faq")?.getBoundingClientRect();
+      setInFaq(faq !== undefined && faq.top <= line && faq.bottom > line);
     };
     update();
     window.addEventListener("scroll", update, { passive: true });
@@ -1644,13 +1659,13 @@ const SideOutline = ({
       window.removeEventListener("scroll", update);
       resize.disconnect();
     };
-  }, [items]);
+  }, [anchorRef, items]);
 
   return (
     <nav
       aria-label={label}
       aria-hidden={!visible}
-      className={`fixed left-[24px] top-1/2 z-30 hidden w-[190px] -translate-y-1/2 border border-slate-200 bg-white/90 px-[14px] py-[16px] shadow-sm backdrop-blur-sm transition-opacity duration-300 min-[1680px]:block ${
+      className={`fixed left-[16px] top-1/2 z-30 hidden w-[208px] -translate-y-1/2 border border-slate-200 bg-white/90 px-[14px] py-[16px] shadow-sm backdrop-blur-sm transition-opacity duration-300 min-[1700px]:block ${
         visible ? "opacity-100" : "pointer-events-none opacity-0"
       }`}
     >
@@ -1669,6 +1684,28 @@ const SideOutline = ({
             >
               {short}
             </a>
+            {href === "#faq" && inFaq && faqGroups.length > 0 && (
+              <ul className="ml-[4px] mt-[8px] flex flex-col gap-[6px] border-l border-slate-300 pl-[9px]">
+                {faqGroups.map((group) => (
+                  <li key={group.href}>
+                    <a
+                      href={group.href}
+                      tabIndex={visible ? undefined : -1}
+                      aria-current={
+                        activeGroup === group.href ? "location" : undefined
+                      }
+                      className={`block hyphens-auto break-words text-xs leading-snug transition-colors ${
+                        activeGroup === group.href
+                          ? "text-[#B7860B]"
+                          : "text-slate-500 hover:text-[#0F2B57]"
+                      }`}
+                    >
+                      {group.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            )}
           </li>
         ))}
       </ul>
