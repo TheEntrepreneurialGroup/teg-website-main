@@ -134,8 +134,8 @@ export const pastConferences: PastConference[] = [
       {
         src: "/events/supply-chain/past/scmc-2026-3.webp",
         alt: {
-          de: "Vortrag auf der Supply Chain Management Conference 2026",
-          en: "Talk at the Supply Chain Management Conference 2026",
+          de: "Teilnehmer im Gespräch auf der Supply Chain Management Conference 2026",
+          en: "Participants in conversation at the Supply Chain Management Conference 2026",
         },
       },
       {
@@ -148,8 +148,8 @@ export const pastConferences: PastConference[] = [
       {
         src: "/events/supply-chain/past/scmc-2026-5.webp",
         alt: {
-          de: "Gespräch in der Pause der Supply Chain Management Conference 2026",
-          en: "Conversation during a break at the Supply Chain Management Conference 2026",
+          de: "Austausch von Visitenkarten auf der Supply Chain Management Conference 2026",
+          en: "Exchange of business cards at the Supply Chain Management Conference 2026",
         },
       },
     ],
