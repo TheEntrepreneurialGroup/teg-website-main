@@ -40,7 +40,7 @@ const faqsDe: FaqEntry[] = [
     question:
       "Führungskraft oder Fachkraft: Welche Laufbahn passt zu mir als Ingenieur oder Informatiker?",
     answer: [
-      "Ob eine Führungslaufbahn oder eine Fachlaufbahn zu dir passt, erkennst du an deiner Arbeitsweise, nicht an deinem Studienfach. Das gilt für Maschinenbau und Elektrotechnik ebenso wie für Informatik.",
+      "Ob eine Führungslaufbahn oder eine Fachlaufbahn zu dir passt, erkennst du daran, wie du in Projekten arbeitest.",
       "Für Führung spricht: In Gruppenprojekten übernimmst du von dir aus die Initiative. Du hast eine klare Vorstellung davon, wie das Gesamtergebnis aussehen soll, und trittst dafür ein. Du diskutierst, verteilst Aufgaben und sorgst dafür, dass das Projekt vorankommt.",
       "Für eine Fachlaufbahn spricht: Du arbeitest am liebsten konzentriert und für dich an einer klar umrissenen Aufgabe. Die technische Lösung reizt dich mehr als die Abstimmung mit anderen, und die Verantwortung für das Gesamtergebnis überlässt du gern jemand anderem. Dann wirst du als Fachkraft zufriedener.",
       "Führung heißt nicht, die Technik aufzugeben. Wer eine Entwicklungsabteilung leitet, entscheidet über Architektur, Prioritäten und die Menschen, die daran arbeiten.",
@@ -154,7 +154,7 @@ const faqsEn: FaqEntry[] = [
     question:
       "Manager or specialist: which career suits me as an engineer or computer scientist?",
     answer: [
-      "Whether a leadership career or a specialist career suits you shows in the way you work, not in your field of study. That holds for mechanical and electrical engineering as much as for computer science.",
+      "Whether a leadership career or a specialist career suits you shows in the way you work in projects.",
       "Signs that point to leadership: in group projects you take the initiative of your own accord. You have a clear idea of what the overall result should look like, and you stand up for it. You discuss, assign tasks and make sure the project moves forward.",
       "Signs that point to a specialist career: you prefer to work on your own, with full concentration, on a clearly defined task. The technical solution appeals to you more than coordinating with others, and you are happy to leave responsibility for the overall result to someone else. In that case you will be more content as a specialist.",
       "Leadership does not mean giving up technology. Whoever heads a development department decides on architecture, priorities and the people who work on them.",
