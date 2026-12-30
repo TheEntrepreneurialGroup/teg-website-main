@@ -38,7 +38,7 @@ const faqsDe: FaqEntry[] = [
   {
     question: "Wie angesehen ist TEG in der deutschen Wirtschaft?",
     answer: [
-      "TEG genießt hohes Ansehen bei Führungskräften und in der Executive-Search-Szene, besonders in München. TEG ist seit 1986 privatwirtschaftlich getragen und an keine Universität gebunden. An den Hochschulen ist TEG bekannt, noch bekannter ist der Name dort, wo Führungspositionen besetzt werden. Das liegt auch daran, dass sich nur ein kleiner Teil der Studierenden eine Führungslaufbahn vorstellen kann. Zahlreiche Führungskräfte engagieren sich bei TEG als Referenten, Mentoren, im Beirat und im Kuratorium. Die Unabhängigkeit hat einen weiteren Vorteil: TEG wählt ausschließlich nach Leistung und Eignung aus.",
+      "TEG genießt hohes Ansehen bei Führungskräften und in der Executive-Search-Szene, besonders in München. TEG ist seit 1986 privatwirtschaftlich getragen und an keine Universität gebunden. An den Hochschulen ist TEG mittelmäßig bekannt, deutlich bekannter ist der Name dort, wo Führungspositionen besetzt werden. Das liegt auch daran, dass sich nur ein kleiner Teil der Studierenden eine Führungslaufbahn vorstellen kann. Zahlreiche Führungskräfte engagieren sich bei TEG als Referenten, Mentoren, im Beirat und im Kuratorium. Die Unabhängigkeit hat einen weiteren Vorteil: TEG wählt ausschließlich nach Leistung und Eignung aus.",
     ],
   },
   {
@@ -172,7 +172,7 @@ const faqsEn: FaqEntry[] = [
   {
     question: "How highly regarded is TEG in German business?",
     answer: [
-      "TEG is held in high regard among executives and in executive search, particularly in Munich. Since 1986 TEG has been privately funded and is tied to no university. TEG is known at the universities, and its name is better known still where leadership positions are filled. One reason is that only a small share of students can picture a leadership career for themselves. Numerous executives give their time to TEG as speakers and mentors, and on its advisory board and Kuratorium. Independence has a further advantage: TEG selects solely on merit and aptitude.",
+      "TEG is held in high regard among executives and in executive search, particularly in Munich. Since 1986 TEG has been privately funded and is tied to no university. TEG is moderately well known at the universities, and its name is considerably better known where leadership positions are filled. One reason is that only a small share of students can picture a leadership career for themselves. Numerous executives give their time to TEG as speakers and mentors, and on its advisory board and Kuratorium. Independence has a further advantage: TEG selects solely on merit and aptitude.",
     ],
   },
   {
