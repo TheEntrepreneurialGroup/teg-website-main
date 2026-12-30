@@ -1690,27 +1690,51 @@ const SideOutline = ({
             >
               {short}
             </a>
-            {href === "#faq" && inFaq && faqGroups.length > 0 && (
-              <ul className="ml-[4px] mt-[8px] flex flex-col gap-[6px] border-l border-slate-300 pl-[9px]">
-                {faqGroups.map((group) => (
-                  <li key={group.href}>
-                    <a
-                      href={group.href}
-                      tabIndex={visible ? undefined : -1}
-                      aria-current={
-                        activeGroup === group.href ? "location" : undefined
-                      }
-                      className={`block hyphens-auto break-words text-xs leading-snug transition-colors ${
-                        activeGroup === group.href
-                          ? "text-[#B7860B]"
-                          : "text-slate-500 hover:text-[#0F2B57]"
-                      }`}
-                    >
-                      {group.label}
-                    </a>
-                  </li>
-                ))}
-              </ul>
+            {href === "#faq" && faqGroups.length > 0 && (
+              // Der Kasten geht weich auf (Höhe über grid-rows), die Unterpunkte
+              // blenden gestaffelt nacheinander ein; beim Verlassen schließt
+              // alles gemeinsam.
+              <div
+                aria-hidden={!inFaq}
+                className={`grid transition-[grid-template-rows] duration-500 ease-out motion-reduce:transition-none ${
+                  inFaq ? "grid-rows-[1fr]" : "grid-rows-[0fr]"
+                }`}
+              >
+                <div className="overflow-hidden">
+                  <ul className="ml-[4px] mt-[8px] flex flex-col gap-[6px] border-l border-slate-300 pl-[9px]">
+                    {faqGroups.map((group, index) => (
+                      <li
+                        key={group.href}
+                        style={{
+                          transitionDelay: inFaq
+                            ? `${120 + index * 70}ms`
+                            : "0ms",
+                        }}
+                        className={`transition-[opacity,transform] duration-300 ease-out motion-reduce:transition-none ${
+                          inFaq
+                            ? "translate-y-0 opacity-100"
+                            : "-translate-y-1 opacity-0"
+                        }`}
+                      >
+                        <a
+                          href={group.href}
+                          tabIndex={visible && inFaq ? undefined : -1}
+                          aria-current={
+                            activeGroup === group.href ? "location" : undefined
+                          }
+                          className={`block hyphens-auto break-words text-xs leading-snug transition-colors ${
+                            activeGroup === group.href
+                              ? "text-[#B7860B]"
+                              : "text-slate-500 hover:text-[#0F2B57]"
+                          }`}
+                        >
+                          {group.label}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
             )}
           </li>
         ))}
