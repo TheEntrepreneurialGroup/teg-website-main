@@ -170,11 +170,11 @@ const copy = {
       eventsLink: "Zum Event-Kalender",
       outlineLabel: "Inhalt dieser Seite",
       outline: [
-        ["#ybla", "Young Business Leadership Academy – Überblick"],
-        ["#referenten", "YBLA – Referenten"],
-        ["#programm", "YBLA – Programmaufbau"],
-        ["#termine", "YBLA – Termine & Roadmap"],
-        ["#faq", "YBLA – Häufige Fragen (FAQ)"],
+        ["#ybla", "Young Business Leadership Academy – Überblick", "Überblick"],
+        ["#referenten", "YBLA – Referenten", "Referenten"],
+        ["#programm", "YBLA – Programmaufbau", "Programmaufbau"],
+        ["#termine", "YBLA – Termine & Roadmap", "Termine & Roadmap"],
+        ["#faq", "YBLA – Häufige Fragen (FAQ)", "Häufige Fragen"],
       ],
     },
     ybla: {
@@ -473,11 +473,11 @@ const copy = {
       eventsLink: "View the event calendar",
       outlineLabel: "On this page",
       outline: [
-        ["#ybla", "Young Business Leadership Academy – Overview"],
-        ["#referenten", "YBLA – Speakers"],
-        ["#programm", "YBLA – Programme structure"],
-        ["#termine", "YBLA – Dates & Roadmap"],
-        ["#faq", "YBLA – Frequently asked questions (FAQ)"],
+        ["#ybla", "Young Business Leadership Academy – Overview", "Overview"],
+        ["#referenten", "YBLA – Speakers", "Speakers"],
+        ["#programm", "YBLA – Programme structure", "Programme structure"],
+        ["#termine", "YBLA – Dates & Roadmap", "Dates & Roadmap"],
+        ["#faq", "YBLA – Frequently asked questions (FAQ)", "FAQ"],
       ],
     },
     ybla: {
@@ -760,11 +760,17 @@ const ForStudents: React.FC = () => {
       ),
     );
   }, []);
+  const outlineRef = useRef<HTMLElement>(null);
   const lastRound = lastYblaRound(yblaSemesters[0].kickoff);
   const showNextRound = nextRound !== null && nextRound < lastRound;
 
   return (
     <div className="bg-white min-h-screen text-slate-900 font-sans [overflow-x:clip] text-left">
+      <SideOutline
+        anchorRef={outlineRef}
+        label={t.intro.outlineLabel}
+        items={t.intro.outline}
+      />
       {/* SEKTION 1: HERO */}
       <section className="relative min-h-[100vh] w-full overflow-hidden bg-slate-900 flex flex-col text-left">
         {/* Nur in der englischen Fassung: Hinweis unter der Navbar. Das Foto
@@ -906,6 +912,7 @@ const ForStudents: React.FC = () => {
             </div>
           </div>
           <nav
+            ref={outlineRef}
             aria-label={t.intro.outlineLabel}
             className="mt-14 border-t border-slate-200 pt-8"
           >
@@ -1573,6 +1580,88 @@ const HeroAnnotations = () => {
         );
       })}
     </svg>
+  );
+};
+
+/*
+ * Gliederung am linken Rand, nur wo neben dem Inhalt Platz ist (ab 1680 px).
+ * Sie erscheint, sobald die Gliederung im Kurzüberblick nach oben aus dem Bild
+ * gescrollt ist, und markiert den Abschnitt, in dem man gerade liest.
+ */
+const SideOutline = ({
+  anchorRef,
+  label,
+  items,
+}: {
+  anchorRef: React.RefObject<HTMLElement | null>;
+  label: string;
+  items: readonly (readonly string[])[];
+}) => {
+  const [visible, setVisible] = useState(false);
+  const [active, setActive] = useState<string | null>(null);
+
+  useEffect(() => {
+    const anchor = anchorRef.current;
+    if (!anchor) return;
+    const observer = new IntersectionObserver(([entry]) =>
+      setVisible(!entry.isIntersecting && entry.boundingClientRect.bottom < 0),
+    );
+    observer.observe(anchor);
+    return () => observer.disconnect();
+  }, [anchorRef]);
+
+  useEffect(() => {
+    const sections = items
+      .map(([href]) => document.querySelector<HTMLElement>(href))
+      .filter((section) => section !== null);
+    const update = () => {
+      const line = window.innerHeight * 0.35;
+      let current: string | null = null;
+      for (const section of sections) {
+        if (section.getBoundingClientRect().top <= line) {
+          current = `#${section.id}`;
+        }
+      }
+      setActive(current);
+    };
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    // Nachladende Bilder verschieben die Abschnitte, ohne dass gescrollt wird.
+    const resize = new ResizeObserver(update);
+    resize.observe(document.body);
+    return () => {
+      window.removeEventListener("scroll", update);
+      resize.disconnect();
+    };
+  }, [items]);
+
+  return (
+    <nav
+      aria-label={label}
+      aria-hidden={!visible}
+      className={`fixed left-[24px] top-1/2 z-30 hidden w-[190px] -translate-y-1/2 border border-slate-200 bg-white/90 px-[14px] py-[16px] shadow-sm backdrop-blur-sm transition-opacity duration-300 min-[1680px]:block ${
+        visible ? "opacity-100" : "pointer-events-none opacity-0"
+      }`}
+    >
+      <ul className="flex flex-col gap-[10px]">
+        {items.map(([href, , short]) => (
+          <li key={href}>
+            <a
+              href={href}
+              tabIndex={visible ? undefined : -1}
+              aria-current={active === href ? "location" : undefined}
+              className={`block border-l-2 pl-[10px] text-sm font-medium leading-snug transition-colors ${
+                active === href
+                  ? "border-[#B7860B] text-[#0F2B57]"
+                  : "border-transparent text-slate-500 hover:text-[#0F2B57]"
+              }`}
+            >
+              {short}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
   );
 };
 
