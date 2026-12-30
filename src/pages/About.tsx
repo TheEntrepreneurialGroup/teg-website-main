@@ -233,7 +233,7 @@ const copy = {
         [
           "Kohorten",
           "Start alle sechs Monate",
-          "8 bis 15 Teilnehmer aus einer dreistelligen Zahl Bewerbungen",
+          "6 bis 12 Teilnehmer aus einer dreistelligen Zahl Bewerbungen",
         ],
       ],
     },
@@ -258,7 +258,7 @@ const copy = {
     },
     selection: {
       title: "Wer bei TEG mitmacht, wird ausgewählt.",
-      text: "Alle sechs Monate wählen wir aus einer dreistelligen Zahl Bewerbungen 8 bis 15 Teilnehmer für die Academy aus. Jeder Bewerber durchläuft dasselbe Verfahren, unabhängig von Herkunft oder Netzwerk. Bewertet werden analytisches Denken, Leistungsbereitschaft und Führungscharakter: die Fähigkeit, Initiative zu ergreifen, zu führen und geführt zu werden.",
+      text: "Alle sechs Monate wählen wir aus einer dreistelligen Zahl Bewerbungen 6 bis 12 Teilnehmer für die Academy aus. Jeder Bewerber durchläuft dasselbe Verfahren, unabhängig von Herkunft oder Netzwerk. Bewertet werden analytisches Denken, Leistungsbereitschaft und Führungscharakter: die Fähigkeit, Initiative zu ergreifen, zu führen und geführt zu werden.",
       photoAlt: "Teilnehmer der TEG bei einer Veranstaltung",
       link: "Zur Bewerbung",
     },
@@ -413,7 +413,7 @@ const copy = {
         [
           "Cohorts",
           "A new intake every six months",
-          "8 to 15 participants from a three-digit number of applications",
+          "6 to 12 participants from a three-digit number of applications",
         ],
       ],
     },
@@ -438,7 +438,7 @@ const copy = {
     },
     selection: {
       title: "Participation at TEG is by selection.",
-      text: "Every six months we select 8 to 15 participants for the Academy from a three-digit number of applications. Every applicant goes through the same process, regardless of background or connections. We assess analytical thinking, drive and leadership character: the ability to take the initiative, to lead and to be led.",
+      text: "Every six months we select 6 to 12 participants for the Academy from a three-digit number of applications. Every applicant goes through the same process, regardless of background or connections. We assess analytical thinking, drive and leadership character: the ability to take the initiative, to lead and to be led.",
       photoAlt: "TEG participants at an event",
       link: "How to apply",
     },

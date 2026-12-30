@@ -267,7 +267,7 @@ const copy = {
         { val: "3", label: "Semester parallel zum Studium" },
         { val: "9", label: "Module bis zum Abschluss" },
         { val: "10–18 h", label: "pro Woche, abends & samstags" },
-        { val: "8–15", label: "Plätze pro Semester" },
+        { val: "6–12", label: "Plätze pro Semester" },
       ],
       steps: [
         {
@@ -562,7 +562,7 @@ const copy = {
         { val: "3", label: "Semesters alongside your studies" },
         { val: "9", label: "Modules to graduation" },
         { val: "10–18 h", label: "per week, evenings & Saturdays" },
-        { val: "8–15", label: "Places per semester" },
+        { val: "6–12", label: "Places per semester" },
       ],
       steps: [
         {

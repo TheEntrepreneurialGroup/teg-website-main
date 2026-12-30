@@ -47,7 +47,7 @@ const faqsDe: FaqEntry[] = [
     question:
       "Wie schwierig ist es, in die Young Business Leadership Academy aufgenommen zu werden?",
     answer: [
-      "Die Aufnahme ist anspruchsvoll: Pro Semester vergibt TEG 8 bis 15 Plätze in der YBLA. TEG wählt ausschließlich nach Leistung und Eignungsdiagnostik aus, ohne Quoten. Entscheidend ist nicht allein der Notenschnitt, sondern ob TEG dir eine Führungsrolle nach dem Studium zutraut. Neben deiner Bewerbung gehören deshalb ein analytisch-logischer Test und ein Case zu einem Mitarbeitergespräch zum Auswahlverfahren. Ein Empfehlungsschreiben einer Führungskraft hilft ebenfalls.",
+      "Die Aufnahme ist anspruchsvoll: Pro Semester vergibt TEG 6 bis 12 Plätze in der YBLA. TEG wählt ausschließlich nach Leistung und Eignungsdiagnostik aus, ohne Quoten. Entscheidend ist nicht allein der Notenschnitt, sondern ob TEG dir eine Führungsrolle nach dem Studium zutraut. Neben deiner Bewerbung gehören deshalb ein analytisch-logischer Test und ein Case zu einem Mitarbeitergespräch zum Auswahlverfahren. Ein Empfehlungsschreiben einer Führungskraft hilft ebenfalls.",
     ],
   },
   {
@@ -118,7 +118,7 @@ const faqsEn: FaqEntry[] = [
     question:
       "How difficult is it to be admitted to the Young Business Leadership Academy?",
     answer: [
-      "Admission is demanding: each semester TEG awards 8 to 15 places in the YBLA. TEG selects solely on merit and aptitude assessment, without quotas. What matters is not your grade average alone, but whether TEG trusts you with a leadership role after your studies. Alongside your application, the selection process therefore includes an analytical and logical reasoning test and a case on a staff appraisal conversation. A letter of recommendation from an executive also helps.",
+      "Admission is demanding: each semester TEG awards 6 to 12 places in the YBLA. TEG selects solely on merit and aptitude assessment, without quotas. What matters is not your grade average alone, but whether TEG trusts you with a leadership role after your studies. Alongside your application, the selection process therefore includes an analytical and logical reasoning test and a case on a staff appraisal conversation. A letter of recommendation from an executive also helps.",
     ],
   },
   {

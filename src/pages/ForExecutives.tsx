@@ -79,7 +79,7 @@ const copy = {
       title: "Was aus seinen Studenten wurde",
       text: [
         "Zwei der jungen Männer auf dem Foto: Ulrich Beck, später Global Vice President Finance der Airbus Group und CFO der Airbus Joint Ventures. Und Volker Maiborn, heute Aufsichtsrat von MaibornWolff.",
-        "Sie sind keine Ausnahme. Von gut 300 Absolventen stehen heute 41 im Top-Management großer Konzerne, 40 führen ein mittelständisches Unternehmen. Aufgenommen werden je Halbjahr 8 bis 15 von einer dreistelligen Zahl Bewerber.",
+        "Sie sind keine Ausnahme. Von gut 300 Absolventen stehen heute 41 im Top-Management großer Konzerne, 40 führen ein mittelständisches Unternehmen. Aufgenommen werden je Halbjahr 6 bis 12 von einer dreistelligen Zahl Bewerber.",
       ],
     },
     engage: {
@@ -190,7 +190,7 @@ const copy = {
       title: "What became of his students",
       text: [
         "Two of the young men in the photograph: Ulrich Beck, later Global Vice President Finance of the Airbus Group and CFO of the Airbus Joint Ventures. And Volker Maiborn, today on the supervisory board of MaibornWolff.",
-        "They are no exception. Of some 300 graduates, 41 are now in the top management of major corporations and 40 lead a mid-sized company. Each half-year we admit 8 to 15 from a three-digit number of applicants.",
+        "They are no exception. Of some 300 graduates, 41 are now in the top management of major corporations and 40 lead a mid-sized company. Each half-year we admit 6 to 12 from a three-digit number of applicants.",
       ],
     },
     engage: {
