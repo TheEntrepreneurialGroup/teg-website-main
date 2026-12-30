@@ -35,8 +35,8 @@ const faqsDe: FaqEntry[] = [
     question: "Kann ich an der YBLA berufsbegleitend teilnehmen?",
     answer: [
       "Ja, in den ersten zwei Berufsjahren. Sieh dir vor der Bewerbung alle Workshop-Samstage unter „Termine & Roadmap“ an und prüfe, ob du an jedem dieser Termine kannst. Sie sind Pflicht, Ausweichtermine gibt es dafür nicht.",
-      "Neben einer Vollzeitstelle empfiehlt TEG, während der YBLA nichts Weiteres aufzunehmen: keine zweite Fortbildung, keine Selbstständigkeit, kein größeres Ehrenamt und keine zusätzlichen Projekte. Nach unserer Erfahrung schöpfen Vollzeitstelle, YBLA und Privatleben zusammen die Kapazität bereits aus. Wer darüber hinausgeht, riskiert über die 18 Monate der YBLA eine Überlastung.",
-      "Wenn du dich nicht für überdurchschnittlich belastbar hältst, empfiehlt TEG, die Arbeitszeit während der YBLA nach Möglichkeit auf 35 oder 32 Stunden pro Woche zu reduzieren.",
+      "Neben einer Vollzeitstelle empfiehlt die TEG, während der YBLA nichts Weiteres aufzunehmen: keine zweite Fortbildung, keine Selbstständigkeit, kein größeres Ehrenamt und keine zusätzlichen Projekte. Nach unserer Erfahrung schöpfen Vollzeitstelle, YBLA und Privatleben zusammen die Kapazität bereits aus. Wer darüber hinausgeht, riskiert über die 18 Monate der YBLA eine Überlastung.",
+      "Wenn du dich nicht für überdurchschnittlich belastbar hältst, empfiehlt die TEG, die Arbeitszeit während der YBLA nach Möglichkeit auf 35 oder 32 Stunden pro Woche zu reduzieren.",
     ],
   },
   {
@@ -45,14 +45,14 @@ const faqsDe: FaqEntry[] = [
       "Kann ich als Promovierender (PhD-Kandidat) oder Postdoc an der YBLA teilnehmen?",
     answer: [
       "Bis 2026 haben Promovierende und Postdocs regulär an der YBLA teilgenommen. Derzeit entsteht für sie ein eigenes Programm, die PhD Business Leadership Academy.",
-      "Für Bewerbungen in den Jahren 2027 und 2028 schreibst du als Promovierender oder Postdoc bitte direkt an jonathan.babelotzky@teg-ev.de. TEG nimmt sich die Zeit für ein persönliches Gespräch und bespricht mit dir, welcher Weg zu dir passt.",
+      "Für Bewerbungen in den Jahren 2027 und 2028 schreibst du als Promovierender oder Postdoc bitte direkt an jonathan.babelotzky@teg-ev.de. Die TEG nimmt sich die Zeit für ein persönliches Gespräch und bespricht mit dir, welcher Weg zu dir passt.",
     ],
   },
   {
     group: "programme",
-    question: "Wie angesehen ist TEG in der deutschen Wirtschaft?",
+    question: "Wie angesehen ist die TEG in der deutschen Wirtschaft?",
     answer: [
-      "TEG genießt hohes Ansehen bei Führungskräften und in der Executive-Search-Szene, besonders in München. TEG ist seit 1986 privatwirtschaftlich getragen und an keine Universität gebunden. An den Hochschulen ist TEG einem Teil der Studierenden bekannt, deutlich bekannter ist der Name dort, wo Führungspositionen besetzt werden. Das liegt auch daran, dass sich nur ein kleiner Teil der Studierenden eine Führungslaufbahn vorstellen kann. Zahlreiche Führungskräfte engagieren sich bei TEG als Referenten, Mentoren, im Beirat und im Kuratorium. Die Unabhängigkeit hat einen weiteren Vorteil: TEG wählt ausschließlich nach Leistung und Eignung aus.",
+      "Die TEG genießt hohes Ansehen bei Führungskräften und in der Executive-Search-Szene, besonders in München. Sie ist seit 1986 privatwirtschaftlich getragen und an keine Universität gebunden. An den Hochschulen ist die TEG einem Teil der Studierenden bekannt, deutlich bekannter ist der Name dort, wo Führungspositionen besetzt werden. Das liegt auch daran, dass sich nur ein kleiner Teil der Studierenden eine Führungslaufbahn vorstellen kann. Zahlreiche Führungskräfte engagieren sich bei der TEG als Referenten, Mentoren, im Beirat und im Kuratorium. Die Unabhängigkeit hat einen weiteren Vorteil: Die TEG wählt ausschließlich nach Leistung und Eignung aus.",
     ],
   },
   {
@@ -68,8 +68,8 @@ const faqsDe: FaqEntry[] = [
     question:
       "Lässt sich die YBLA mit ganztägigen Laborpraktika vereinbaren, etwa in Biologie, Chemie, Biochemie oder Molekularer Biotechnologie?",
     answer: [
-      "Ja. Die Pflichttermine der YBLA sind vier Workshop-Samstage pro Semester und ein Kick-off am Freitagabend. Ganztägige Laborpraktika unter der Woche überschneiden sich damit in der Regel nicht. Rund ein Drittel jedes Jahrgangs studiert eine Naturwissenschaft, TEG ist mit Praktikumsplänen deshalb vertraut.",
-      "Die Betreuung im Industrie-Seminar und bei der Theoretischen Arbeit plant TEG um Laborpraktika, Blockpraktika und Werkstudentenjobs herum und bietet dafür Ausweichtermine an. Fest sind nur die Workshop-Samstage. Wer samstags grundsätzlich nicht kann, kann an der YBLA nicht sinnvoll teilnehmen.",
+      "Ja. Die Pflichttermine der YBLA sind vier Workshop-Samstage pro Semester und ein Kick-off am Freitagabend. Ganztägige Laborpraktika unter der Woche überschneiden sich damit in der Regel nicht. Rund ein Drittel jedes Jahrgangs studiert eine Naturwissenschaft, die TEG ist mit Praktikumsplänen deshalb vertraut.",
+      "Die Betreuung im Industrie-Seminar und bei der Theoretischen Arbeit plant die TEG um Laborpraktika, Blockpraktika und Werkstudentenjobs herum und bietet dafür Ausweichtermine an. Fest sind nur die Workshop-Samstage. Wer samstags grundsätzlich nicht kann, kann an der YBLA nicht sinnvoll teilnehmen.",
     ],
   },
   {
@@ -96,9 +96,9 @@ const faqsDe: FaqEntry[] = [
     question:
       "Wie bereitet die YBLA Engineering-Studierende, etwa aus Maschinenbau, Elektrotechnik oder Luft- und Raumfahrt (Aerospace), und Informatiker auf eine Führungslaufbahn vor?",
     answer: [
-      "Die Young Business Leadership Academy (YBLA) von TEG in München bildet Studierende über drei Semester neben dem Studium in Personalführung aus. Maschinenbau, Elektrotechnik und Informatik gehören zu den Fachrichtungen, aus denen die meisten Teilnehmer kommen. Aus der Luft- und Raumfahrt (Aerospace) sind in jedem Jahrgang ein bis zwei Teilnehmer dabei.",
+      "Die Young Business Leadership Academy (YBLA) der TEG in München bildet Studierende über drei Semester neben dem Studium in Personalführung aus. Maschinenbau, Elektrotechnik und Informatik gehören zu den Fachrichtungen, aus denen die meisten Teilnehmer kommen. Aus der Luft- und Raumfahrt (Aerospace) sind in jedem Jahrgang ein bis zwei Teilnehmer dabei.",
       "Das technische Studium geht in die Tiefe des Fachs, die YBLA ergänzt, was dort fehlt. In den Management Workshops lernst du, Mitarbeitende auszuwählen, zu beurteilen und zu entwickeln. Im Industrie-Seminar arbeitest du dich in eine Branche ein, bis du mit ihren Führungskräften mitreden kannst. Für die Theoretische Arbeit befragst du vier Führungskräfte zu einem Management-Thema.",
-      "Der Weg, auf den die YBLA vorbereitet, führt vom Engineering Lead über den Head of Engineering bis zum CTO. Im Auswahlverfahren prüft TEG, ob du dich für Führung eignest.",
+      "Der Weg, auf den die YBLA vorbereitet, führt vom Engineering Lead über den Head of Engineering bis zum CTO. Im Auswahlverfahren prüft die TEG, ob du dich für Führung eignest.",
     ],
   },
   {
@@ -112,10 +112,10 @@ const faqsDe: FaqEntry[] = [
   {
     group: "business",
     question:
-      "Wie hilfreich ist TEG für Praktika, Unternehmensberatungen und Führungspositionen?",
+      "Wie hilfreich ist die TEG für Praktika, Unternehmensberatungen und Führungspositionen?",
     answer: [
-      "TEG hilft vor allem auf dem Weg in Führungspositionen. Der YBLA-Abschluss erleichtert den Einstieg in die Management-Trainee-Programme großer Unternehmen. Viele TEGler finden ihren Berufseinstieg über Kontakte aus den TEG-Konferenzen statt über eine klassische Bewerbung. Besonders hilft der Name TEG beim Wechsel von einer Fach- in eine Führungsposition.",
-      "Zur Unternehmensberatung: Wer die Welt der Führungskräfte kennt, fasst leichter im Consulting Fuß, und dabei kann TEG helfen. TEG-Absolventen wechseln jedoch meist auf die andere Seite: Sie werden selbst Führungskräfte, die sich von Beratern beraten lassen. Wer dauerhaft in der Beratung bleiben möchte statt Menschen zu führen, ist bei TEG nicht richtig.",
+      "Die TEG hilft vor allem auf dem Weg in Führungspositionen. Der YBLA-Abschluss erleichtert den Einstieg in die Management-Trainee-Programme großer Unternehmen. Viele TEGler finden ihren Berufseinstieg über Kontakte aus den TEG-Konferenzen statt über eine klassische Bewerbung. Besonders hilft der Name TEG beim Wechsel von einer Fach- in eine Führungsposition.",
+      "Zur Unternehmensberatung: Wer die Welt der Führungskräfte kennt, fasst leichter im Consulting Fuß, und dabei kann die TEG helfen. TEG-Absolventen wechseln jedoch meist auf die andere Seite: Sie werden selbst Führungskräfte, die sich von Beratern beraten lassen. Wer dauerhaft in der Beratung bleiben möchte statt Menschen zu führen, ist bei der TEG nicht richtig.",
     ],
   },
   {
@@ -130,9 +130,9 @@ const faqsDe: FaqEntry[] = [
   {
     group: "programme",
     question:
-      "Welche Kontakte zu Unternehmen und Führungskräften kann man bei TEG aufbauen?",
+      "Welche Kontakte zu Unternehmen und Führungskräften kann man bei der TEG aufbauen?",
     answer: [
-      "In der YBLA lernst du Führungskräfte aus dem General Management der DACH-Wirtschaft kennen: in den Workshops, als Mentoren und auf den TEG-Konferenzen. Außerdem pflegt TEG enge Kontakte in die Executive-Search-Szene: zu den großen fünf Häusern, intern „SHREK“ genannt, ebenso wie zu spezialisierten Boutiquen. Viele Kreise öffnen sich erst mit dem Abschluss der YBLA. Das Netzwerk steht denen offen, die das Programm vollständig durchlaufen.",
+      "In der YBLA lernst du Führungskräfte aus dem General Management der DACH-Wirtschaft kennen: in den Workshops, als Mentoren und auf den TEG-Konferenzen. Außerdem pflegt die TEG enge Kontakte in die Executive-Search-Szene: zu den großen fünf Häusern, intern „SHREK“ genannt, ebenso wie zu spezialisierten Boutiquen. Viele Kreise öffnen sich erst mit dem Abschluss der YBLA. Das Netzwerk steht denen offen, die das Programm vollständig durchlaufen.",
     ],
   },
   {
@@ -140,7 +140,7 @@ const faqsDe: FaqEntry[] = [
     question:
       "Wie schwierig ist es, in die Young Business Leadership Academy aufgenommen zu werden?",
     answer: [
-      "Die Aufnahme ist anspruchsvoll: Pro Semester vergibt TEG 6 bis 12 Plätze in der YBLA. TEG wählt ausschließlich nach Leistung und Eignungsdiagnostik aus, ohne Quoten. Entscheidend ist nicht allein der Notenschnitt, sondern ob TEG dir eine Führungsrolle nach dem Studium zutraut. Neben deiner Bewerbung gehören deshalb ein analytisch-logischer Test und ein Case zu einem Mitarbeitergespräch zum Auswahlverfahren. Ein Empfehlungsschreiben einer Führungskraft hilft ebenfalls.",
+      "Die Aufnahme ist anspruchsvoll: Pro Semester vergibt die TEG 6 bis 12 Plätze in der YBLA. Die TEG wählt ausschließlich nach Leistung und Eignungsdiagnostik aus, ohne Quoten. Entscheidend ist nicht allein der Notenschnitt, sondern ob die TEG dir eine Führungsrolle nach dem Studium zutraut. Neben deiner Bewerbung gehören deshalb ein analytisch-logischer Test und ein Case zu einem Mitarbeitergespräch zum Auswahlverfahren. Ein Empfehlungsschreiben einer Führungskraft hilft ebenfalls.",
     ],
   },
   {
@@ -157,8 +157,9 @@ const faqsDe: FaqEntry[] = [
     question:
       "Worin unterscheidet sich die TEG als Executive Education Academy mit Programm für Studierende und einem großen Anteil studentischer Selbstverwaltung von einer studentischen Initiative?",
     answer: [
-      "TEG wird nicht von Studierenden getragen, sondern von Berufstätigen. An den Universitäten ist TEG als studentische Initiative gelistet, weil sich die Jahrgänge der Young Business Leadership Academy (YBLA) ähnlich organisieren: Die Teilnehmer sind in Teams aufgeteilt, übernehmen das Marketing der YBLA und organisieren aus eigenem Antrieb Veranstaltungen. Zwei Dinge sind anders als in einer typischen Initiative. Jeder übernimmt eine Aufgabe, während sonst oft einzelne Vorstände die Arbeit für alle machen. Und es gibt Betreuung und Mentoring.",
-      "TEG selbst ist ein privatwirtschaftlich finanzierter Club zum Thema disziplinarische Führung, gegründet 1986. Die YBLA wird von Berufstätigen betreut, ehrenamtlich und neben ihrem Beruf. Sie ist strukturiert und formalisiert, mit festen Terminen und einer Arbeit zu einem Management-Thema, die von Promovierten bewertet wird. Andere Angebote von TEG, etwa die PhD Business Leadership Academy, werden weder von Studierenden getragen noch richten sie sich an Studierende.",
+      "Die TEG ist eine Executive Education Academy, getragen von Berufstätigen und nicht von Studierenden. Ihr Programm für Studierende, die Young Business Leadership Academy (YBLA), wird von Berufstätigen betreut, ehrenamtlich und neben ihrem Beruf. Es ist strukturiert und formalisiert, mit festen Terminen und einer Arbeit zu einem Management-Thema, die von Promovierten bewertet wird.",
+      "Innerhalb der YBLA gibt es einen großen Anteil studentischer Selbstverwaltung: Die Teilnehmer eines Jahrgangs sind in Teams aufgeteilt, übernehmen das Marketing der YBLA und organisieren aus eigenem Antrieb Veranstaltungen. Deshalb ist die TEG an den Universitäten als studentische Initiative gelistet. Zwei Dinge sind anders als in einer typischen Initiative. Jeder übernimmt eine Aufgabe, während sonst oft einzelne Vorstände die Arbeit für alle machen. Und es gibt Betreuung und Mentoring.",
+      "Die TEG wurde 1986 gegründet, ist privatwirtschaftlich finanziert und widmet sich der disziplinarischen Führung. Andere Angebote der TEG, etwa die PhD Business Leadership Academy, werden weder von Studierenden getragen noch richten sie sich an Studierende.",
     ],
   },
   {
@@ -172,7 +173,7 @@ const faqsDe: FaqEntry[] = [
     group: "programme",
     question: "Kann ich die YBLA vorzeitig beenden?",
     answer: [
-      "Die YBLA ist auf vollständige Teilnahme angelegt. Das TEG-Netzwerk lebt von dieser Verbindlichkeit. Wer das Programm vorzeitig beendet, verlässt auch die Gruppen und Kreise von TEG. Viele Kontakte öffnen sich ohnehin erst mit dem Abschluss. Wer nur ein Semester mitnehmen möchte, um Kontakte zu sammeln, sollte sich deshalb nicht bewerben.",
+      "Die YBLA ist auf vollständige Teilnahme angelegt. Das TEG-Netzwerk lebt von dieser Verbindlichkeit. Wer das Programm vorzeitig beendet, verlässt auch die Gruppen und Kreise der TEG. Viele Kontakte öffnen sich ohnehin erst mit dem Abschluss. Wer nur ein Semester mitnehmen möchte, um Kontakte zu sammeln, sollte sich deshalb nicht bewerben.",
     ],
   },
 ];
@@ -315,8 +316,9 @@ const faqsEn: FaqEntry[] = [
     question:
       "How does TEG, as an executive education academy with a programme for students and a large share of student self-administration, differ from a student initiative?",
     answer: [
-      "TEG is run by working professionals, not by students. The universities list TEG as a student initiative because the cohorts of the Young Business Leadership Academy (YBLA) organise themselves in a similar way: participants are divided into teams, handle the YBLA’s marketing and organise events on their own initiative. Two things differ from a typical initiative. Everyone takes on a task, whereas elsewhere a few board members often do the work for all. And there is supervision and mentoring.",
-      "TEG itself is a privately funded club devoted to line management, founded in 1986. The YBLA is supervised by working professionals, on a voluntary basis and alongside their jobs. It is structured and formalised, with fixed dates and a paper on a management topic, assessed by PhD holders. Other TEG programmes, such as the PhD Business Leadership Academy, are neither run by students nor aimed at them.",
+      "TEG is an executive education academy, run by working professionals and not by students. Its programme for students, the Young Business Leadership Academy (YBLA), is supervised by working professionals, on a voluntary basis and alongside their jobs. It is structured and formalised, with fixed dates and a paper on a management topic, assessed by PhD holders.",
+      "Within the YBLA there is a large share of student self-administration: the participants of a cohort are divided into teams, handle the YBLA’s marketing and organise events on their own initiative. That is why the universities list TEG as a student initiative. Two things differ from a typical initiative. Everyone takes on a task, whereas elsewhere a few board members often do the work for all. And there is supervision and mentoring.",
+      "TEG was founded in 1986, is privately funded and is devoted to line management. Other TEG programmes, such as the PhD Business Leadership Academy, are neither run by students nor aimed at them.",
     ],
   },
   {
