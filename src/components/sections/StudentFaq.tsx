@@ -15,10 +15,11 @@ const faqsDe: FaqEntry[] = [
     ],
   },
   {
-    question: "Ist TEG eine studentische Initiative?",
+    question:
+      "Worin unterscheidet sich TEG von einer typischen studentischen Initiative?",
     answer: [
-      "Nein, TEG als Ganzes ist keine studentische Initiative. TEG ist ein privatwirtschaftlich finanzierter Club zum Thema disziplinarische Führung, gegründet 1986. Die Young Business Leadership Academy (YBLA) wird von Berufstätigen betreut, ehrenamtlich und neben ihrem Beruf. Sie ist strukturiert und formalisiert, mit festen Terminen und einer Arbeit zu einem Management-Thema, die von Promovierten bewertet wird. Andere Angebote von TEG, etwa die PhD Business Leadership Academy, werden weder von Studierenden getragen noch richten sie sich an Studierende.",
-      "Innerhalb eines Jahrgangs organisiert sich die YBLA allerdings ähnlich wie eine studentische Initiative: Die Teilnehmer sind in Teams aufgeteilt, übernehmen das Marketing der YBLA und organisieren aus eigenem Antrieb Veranstaltungen. Zwei Dinge sind anders als in einer typischen Initiative. Jeder übernimmt eine Aufgabe, während sonst oft einzelne Vorstände die Arbeit für alle machen. Und es gibt Betreuung und Mentoring.",
+      "TEG wird nicht von Studierenden getragen, sondern von Berufstätigen. An den Universitäten ist TEG als studentische Initiative gelistet, weil sich die Jahrgänge der Young Business Leadership Academy (YBLA) ähnlich organisieren: Die Teilnehmer sind in Teams aufgeteilt, übernehmen das Marketing der YBLA und organisieren aus eigenem Antrieb Veranstaltungen. Zwei Dinge sind anders als in einer typischen Initiative. Jeder übernimmt eine Aufgabe, während sonst oft einzelne Vorstände die Arbeit für alle machen. Und es gibt Betreuung und Mentoring.",
+      "TEG selbst ist ein privatwirtschaftlich finanzierter Club zum Thema disziplinarische Führung, gegründet 1986. Die YBLA wird von Berufstätigen betreut, ehrenamtlich und neben ihrem Beruf. Sie ist strukturiert und formalisiert, mit festen Terminen und einer Arbeit zu einem Management-Thema, die von Promovierten bewertet wird. Andere Angebote von TEG, etwa die PhD Business Leadership Academy, werden weder von Studierenden getragen noch richten sie sich an Studierende.",
     ],
   },
   {
@@ -109,10 +110,10 @@ const faqsEn: FaqEntry[] = [
     ],
   },
   {
-    question: "Is TEG a student initiative?",
+    question: "How does TEG differ from a typical student initiative?",
     answer: [
-      "No, TEG as a whole is not a student initiative. TEG is a privately funded club devoted to line management, founded in 1986. The Young Business Leadership Academy (YBLA) is supervised by working professionals, on a voluntary basis and alongside their jobs. It is structured and formalised, with fixed dates and a paper on a management topic, assessed by PhD holders. Other TEG programmes, such as the PhD Business Leadership Academy, are neither run by students nor aimed at them.",
-      "Within a cohort, however, the YBLA organises itself much like a student initiative: participants are divided into teams, handle the YBLA’s marketing and organise events on their own initiative. Two things differ from a typical initiative. Everyone takes on a task, whereas elsewhere a few board members often do the work for all. And there is supervision and mentoring.",
+      "TEG is run by working professionals, not by students. The universities list TEG as a student initiative because the cohorts of the Young Business Leadership Academy (YBLA) organise themselves in a similar way: participants are divided into teams, handle the YBLA’s marketing and organise events on their own initiative. Two things differ from a typical initiative. Everyone takes on a task, whereas elsewhere a few board members often do the work for all. And there is supervision and mentoring.",
+      "TEG itself is a privately funded club devoted to line management, founded in 1986. The YBLA is supervised by working professionals, on a voluntary basis and alongside their jobs. It is structured and formalised, with fixed dates and a paper on a management topic, assessed by PhD holders. Other TEG programmes, such as the PhD Business Leadership Academy, are neither run by students nor aimed at them.",
     ],
   },
   {
