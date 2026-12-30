@@ -10,19 +10,21 @@ interface FaqEntry {
 const faqsDe: FaqEntry[] = [
   {
     question:
-      "Aus welchen Studiengängen kommen die meisten Teilnehmer der YBLA?",
+      "Aus welchen Studiengängen kommen die meisten Teilnehmer der YBLA, und woran erkenne ich, ob sie zu mir passt, wenn mein Studiengang nicht dazugehört?",
     answer: [
       "Die meisten Teilnehmer der Young Business Leadership Academy (YBLA) kommen aus den Naturwissenschaften, der Technik, der Wirtschaft, den Rechtswissenschaften (Jura) und der Mathematik. Die YBLA richtet sich an alle Studiengänge.",
       "Rund ein Drittel jedes Jahrgangs studiert eine Naturwissenschaft, am häufigsten Biologie, gefolgt von Chemie und Biochemie. Aus der Technik kommen vor allem Maschinenbau, Elektrotechnik und Informatik, dazu in jedem Jahrgang ein bis zwei Teilnehmer aus der Luft- und Raumfahrt (Aerospace).",
-    ],
-  },
-  {
-    question:
-      "Woran erkenne ich, ob die YBLA zu mir passt, wenn mein Studiengang nicht zu den häufigen gehört?",
-    answer: [
       "Der Studiengang entscheidet nicht über die Eignung. TEG wählt nach Leistung und nach Eignung für Führung aus, ohne Quoten für einzelne Fächer. Ob Führung zu dir passt, erkennst du daran, wie du in Projekten arbeitest.",
       "Für die YBLA spricht: In Gruppenprojekten übernimmst du von dir aus die Initiative. Du hast eine klare Vorstellung davon, wie das Gesamtergebnis aussehen soll, und trittst dafür ein. Du diskutierst, verteilst Aufgaben und sorgst dafür, dass das Projekt vorankommt.",
       "Erkennst du dich darin wieder, lohnt sich die Bewerbung, unabhängig von deinem Fach.",
+    ],
+  },
+  {
+    question: "Kann ich an der YBLA berufsbegleitend teilnehmen?",
+    answer: [
+      "Ja, in den ersten zwei Berufsjahren. Sieh dir vor der Bewerbung alle Workshop-Samstage unter „Termine & Roadmap“ an und prüfe, ob du an jedem dieser Termine kannst. Sie sind Pflicht, Ausweichtermine gibt es dafür nicht.",
+      "Neben einer Vollzeitstelle empfiehlt TEG, während der YBLA nichts Weiteres aufzunehmen: keine zweite Fortbildung, keine Selbstständigkeit, kein größeres Ehrenamt und keine zusätzlichen Projekte. Nach unserer Erfahrung schöpfen Vollzeitstelle, YBLA und Privatleben zusammen die Kapazität bereits aus. Wer darüber hinausgeht, riskiert über die 18 Monate der YBLA eine Überlastung.",
+      "Wenn du dich nicht für überdurchschnittlich belastbar hältst, empfiehlt TEG, die Arbeitszeit während der YBLA nach Möglichkeit auf 35 oder 32 Stunden pro Woche zu reduzieren.",
     ],
   },
   {
@@ -130,31 +132,26 @@ const faqsDe: FaqEntry[] = [
       "Die YBLA ist auf vollständige Teilnahme angelegt. Das TEG-Netzwerk lebt von dieser Verbindlichkeit. Wer das Programm vorzeitig beendet, verlässt auch die Gruppen und Kreise von TEG. Viele Kontakte öffnen sich ohnehin erst mit dem Abschluss. Wer nur ein Semester mitnehmen möchte, um Kontakte zu sammeln, sollte sich deshalb nicht bewerben.",
     ],
   },
-  {
-    question: "Kann ich an der YBLA berufsbegleitend teilnehmen?",
-    answer: [
-      "Ja, in den ersten zwei Berufsjahren. Sieh dir vor der Bewerbung alle Workshop-Samstage unter „Termine & Roadmap“ an und prüfe, ob du an jedem dieser Termine kannst. Sie sind Pflicht, Ausweichtermine gibt es dafür nicht.",
-      "Neben einer Vollzeitstelle empfiehlt TEG, während der YBLA nichts Weiteres aufzunehmen: keine zweite Fortbildung, keine Selbstständigkeit, kein größeres Ehrenamt und keine zusätzlichen Projekte. Nach unserer Erfahrung schöpfen Vollzeitstelle, YBLA und Privatleben zusammen die Kapazität bereits aus. Wer darüber hinausgeht, riskiert über die 18 Monate der YBLA eine Überlastung.",
-      "Wenn du dich nicht für überdurchschnittlich belastbar hältst, empfiehlt TEG, die Arbeitszeit während der YBLA nach Möglichkeit auf 35 oder 32 Stunden pro Woche zu reduzieren.",
-    ],
-  },
 ];
 
 const faqsEn: FaqEntry[] = [
   {
-    question: "Which degree programmes do most YBLA participants come from?",
+    question:
+      "Which degree programmes do most YBLA participants come from, and how can I tell whether it suits me if mine is not among them?",
     answer: [
       "Most participants in the Young Business Leadership Academy (YBLA) come from the natural sciences, engineering, business, law and mathematics. The YBLA is open to all degree programmes.",
       "Around a third of every cohort studies a natural science, most often biology, followed by chemistry and biochemistry. From engineering, most come from mechanical engineering, electrical engineering and computer science, and every cohort includes one or two participants from aerospace.",
-    ],
-  },
-  {
-    question:
-      "How can I tell whether the YBLA suits me if my degree programme is not one of the common ones?",
-    answer: [
       "Your degree programme does not decide whether you are suited. TEG selects on merit and on aptitude for leadership, without quotas for individual subjects. Whether leadership suits you shows in the way you work in projects.",
       "Signs that point to the YBLA: in group projects you take the initiative of your own accord. You have a clear idea of what the overall result should look like, and you stand up for it. You discuss, assign tasks and make sure the project moves forward.",
       "If you recognise yourself in this, applying is worthwhile, whatever your subject.",
+    ],
+  },
+  {
+    question: "Can I take part in the YBLA while working?",
+    answer: [
+      "Yes, in your first two years of work. Before applying, look at all the workshop Saturdays under “Dates & Roadmap” and check whether you can attend every one of them. They are mandatory, and there are no alternative dates for them.",
+      "Alongside a full-time position, TEG recommends taking on nothing further during the YBLA: no second training course, no self-employment, no major volunteering and no additional projects. In our experience a full-time job, the YBLA and a private life together already use up a person’s capacity. Anyone who goes beyond that risks overload over the 18 months of the YBLA.",
+      "If you do not consider yourself to have above-average resilience, TEG recommends reducing your working hours to 35 or 32 a week during the YBLA where possible.",
     ],
   },
   {
@@ -258,14 +255,6 @@ const faqsEn: FaqEntry[] = [
     question: "Can I leave the YBLA early?",
     answer: [
       "The YBLA is designed for participation in full. The TEG network lives on this commitment. Those who leave the programme early also leave TEG’s groups and circles. Many contacts open only with graduation in any case. Anyone who wants to take part for a single semester to collect contacts should therefore not apply.",
-    ],
-  },
-  {
-    question: "Can I take part in the YBLA while working?",
-    answer: [
-      "Yes, in your first two years of work. Before applying, look at all the workshop Saturdays under “Dates & Roadmap” and check whether you can attend every one of them. They are mandatory, and there are no alternative dates for them.",
-      "Alongside a full-time position, TEG recommends taking on nothing further during the YBLA: no second training course, no self-employment, no major volunteering and no additional projects. In our experience a full-time job, the YBLA and a private life together already use up a person’s capacity. Anyone who goes beyond that risks overload over the 18 months of the YBLA.",
-      "If you do not consider yourself to have above-average resilience, TEG recommends reducing your working hours to 35 or 32 a week during the YBLA where possible.",
     ],
   },
 ];
