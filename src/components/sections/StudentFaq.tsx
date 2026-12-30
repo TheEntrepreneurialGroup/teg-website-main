@@ -1,7 +1,13 @@
 import { ChevronRight } from "lucide-react";
 import { PageLang, usePageLang } from "../../i18n/pageLang";
 
-type FaqGroup = "audience" | "degree" | "programme";
+type FaqGroup =
+  | "audience"
+  | "science"
+  | "engineering"
+  | "business"
+  | "law"
+  | "programme";
 
 interface FaqEntry {
   /** Gruppe mit eigener Zwischenüberschrift; die Reihenfolge steht in groupOrder. */
@@ -50,7 +56,7 @@ const faqsDe: FaqEntry[] = [
     ],
   },
   {
-    group: "degree",
+    group: "science",
     question:
       "Ist die YBLA auch für Naturwissenschaftler geeignet, oder richtet sie sich an BWL-Studierende?",
     answer: [
@@ -58,7 +64,7 @@ const faqsDe: FaqEntry[] = [
     ],
   },
   {
-    group: "degree",
+    group: "science",
     question:
       "Lässt sich die YBLA mit ganztägigen Laborpraktika vereinbaren, etwa in Biologie, Chemie, Biochemie oder Molekularer Biotechnologie?",
     answer: [
@@ -67,7 +73,7 @@ const faqsDe: FaqEntry[] = [
     ],
   },
   {
-    group: "degree",
+    group: "science",
     question:
       "Welche Führungslaufbahnen stehen Naturwissenschaftlern nach der YBLA offen?",
     answer: [
@@ -75,7 +81,7 @@ const faqsDe: FaqEntry[] = [
     ],
   },
   {
-    group: "degree",
+    group: "engineering",
     question:
       "Führungskraft oder Fachkraft: Welche Laufbahn passt zu mir als Ingenieur oder Informatiker?",
     answer: [
@@ -86,7 +92,7 @@ const faqsDe: FaqEntry[] = [
     ],
   },
   {
-    group: "degree",
+    group: "engineering",
     question:
       "Wie bereitet die YBLA Engineering-Studierende, etwa aus Maschinenbau, Elektrotechnik oder Luft- und Raumfahrt (Aerospace), und Informatiker auf eine Führungslaufbahn vor?",
     answer: [
@@ -96,7 +102,15 @@ const faqsDe: FaqEntry[] = [
     ],
   },
   {
-    group: "programme",
+    group: "law",
+    question: "Ist die YBLA für Jurastudierende und Juristen geeignet?",
+    answer: [
+      "Ja. Die Rechtswissenschaften gehören zu den Fachrichtungen, aus denen die meisten Teilnehmer der YBLA kommen. Juristen führt der Weg über die Leitung der Rechtsabteilung in die Konzernführung oder zum Managing Partner einer Großkanzlei. Personalführung und Management stehen nicht im Jurastudium, die YBLA ergänzt genau das.",
+      "Wer sich als Einzelanwalt selbstständig machen möchte, nimmt aus der YBLA wenig mit.",
+    ],
+  },
+  {
+    group: "business",
     question:
       "Wie hilfreich ist TEG für Praktika, Unternehmensberatungen und Führungspositionen?",
     answer: [
@@ -105,7 +119,7 @@ const faqsDe: FaqEntry[] = [
     ],
   },
   {
-    group: "programme",
+    group: "business",
     question:
       "Was unterscheidet die Ausbildung zu disziplinarischer Führung von Innovations-, Design-Thinking- oder Business-Ideen-Kursen?",
     answer: [
@@ -201,7 +215,7 @@ const faqsEn: FaqEntry[] = [
     ],
   },
   {
-    group: "degree",
+    group: "science",
     question:
       "Is the YBLA suitable for natural scientists, or is it aimed at business students?",
     answer: [
@@ -209,7 +223,7 @@ const faqsEn: FaqEntry[] = [
     ],
   },
   {
-    group: "degree",
+    group: "science",
     question:
       "Can the YBLA be combined with full-day laboratory courses, for example in biology, chemistry, biochemistry or molecular biotechnology?",
     answer: [
@@ -218,7 +232,7 @@ const faqsEn: FaqEntry[] = [
     ],
   },
   {
-    group: "degree",
+    group: "science",
     question:
       "Which leadership careers are open to natural scientists after the YBLA?",
     answer: [
@@ -226,7 +240,7 @@ const faqsEn: FaqEntry[] = [
     ],
   },
   {
-    group: "degree",
+    group: "engineering",
     question:
       "Manager or specialist: which career suits me as an engineer or computer scientist?",
     answer: [
@@ -237,7 +251,7 @@ const faqsEn: FaqEntry[] = [
     ],
   },
   {
-    group: "degree",
+    group: "engineering",
     question:
       "How does the YBLA prepare engineering students, for example in mechanical engineering, electrical engineering or aerospace, and computer scientists for a leadership career?",
     answer: [
@@ -247,7 +261,15 @@ const faqsEn: FaqEntry[] = [
     ],
   },
   {
-    group: "programme",
+    group: "law",
+    question: "Is the YBLA suitable for law students and lawyers?",
+    answer: [
+      "Yes. Law is among the fields from which most YBLA participants come. For lawyers the path leads via head of the legal department into corporate leadership, or to managing partner of a large law firm. Leading people and management are not part of a law degree, and the YBLA adds exactly that.",
+      "Anyone who wants to set up as a sole practitioner takes little away from the YBLA.",
+    ],
+  },
+  {
+    group: "business",
     question:
       "How helpful is TEG for internships, management consulting and leadership positions?",
     answer: [
@@ -256,7 +278,7 @@ const faqsEn: FaqEntry[] = [
     ],
   },
   {
-    group: "programme",
+    group: "business",
     question:
       "How does training in line management differ from courses on innovation, design thinking or business ideas?",
     answer: [
@@ -312,17 +334,30 @@ const faqsEn: FaqEntry[] = [
   },
 ];
 
-const groupOrder: FaqGroup[] = ["audience", "degree", "programme"];
+const groupOrder: FaqGroup[] = [
+  "audience",
+  "science",
+  "engineering",
+  "business",
+  "law",
+  "programme",
+];
 
 const groupTitles = {
   de: {
     audience: "Für wen ist die YBLA?",
-    degree: "Fragen nach Studiengang",
+    science: "Naturwissenschaften",
+    engineering: "Engineering und Informatik",
+    business: "Wirtschaftswissenschaften (BWL)",
+    law: "Rechtswissenschaften (Jura)",
     programme: "Programm und Ansehen",
   },
   en: {
     audience: "Who is the YBLA for?",
-    degree: "Questions by field of study",
+    science: "Natural sciences",
+    engineering: "Engineering and computer science",
+    business: "Business and economics",
+    law: "Law",
     programme: "Programme and reputation",
   },
 } satisfies Record<PageLang, Record<FaqGroup, string>>;
