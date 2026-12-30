@@ -811,7 +811,7 @@ const ForStudents: React.FC = () => {
               <h2 className="text-2xl md:text-4xl font-bold uppercase tracking-tighter mb-6 leading-[1.1] text-[#0F2B57]">
                 {t.intro.title}
               </h2>
-              <ul className="mt-2 md:mt-auto md:pt-8 space-y-4 text-base text-slate-600">
+              <ul className="mt-2 md:mt-4 space-y-4 text-base text-slate-600">
                 <li className="flex items-start gap-3">
                   <span className="h-7 flex items-center shrink-0">
                     <Calendar size={20} className="text-[#B7860B]" />
@@ -878,10 +878,10 @@ const ForStudents: React.FC = () => {
               </ul>
             </div>
 
-            <div className="md:col-span-6 flex md:self-center">
+            <div className="md:col-span-6 flex">
               <a
                 href={localize("/events")}
-                className="w-full min-h-[280px] md:min-h-0 md:aspect-[8/7] relative overflow-hidden bg-[#0A1628] border border-white/10 hover:border-[#B7860B] transition-colors duration-500 group flex flex-col justify-end text-left"
+                className="w-full min-h-[280px] relative overflow-hidden bg-[#0A1628] border border-white/10 hover:border-[#B7860B] transition-colors duration-500 group flex flex-col justify-end text-left"
               >
                 <img
                   src="/events/converted/charging-ahead-2026-alt.webp"
