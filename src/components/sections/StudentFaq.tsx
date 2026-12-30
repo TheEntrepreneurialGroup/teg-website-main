@@ -22,6 +22,28 @@ const faqsDe: FaqEntry[] = [
   },
   {
     question:
+      "Lässt sich die YBLA mit ganztägigen Laborpraktika vereinbaren, etwa in Biologie, Chemie, Biochemie oder Molekularer Biotechnologie?",
+    answer: [
+      "Ja. Die Pflichttermine der YBLA sind vier Workshop-Samstage pro Semester und ein Kick-off am Freitagabend. Ganztägige Laborpraktika unter der Woche überschneiden sich damit in der Regel nicht. Rund ein Drittel jedes Jahrgangs studiert eine Naturwissenschaft, TEG ist mit Praktikumsplänen deshalb vertraut.",
+      "Die Betreuung im Industrie-Seminar und bei der Theoretischen Arbeit plant TEG um Laborpraktika, Blockpraktika und Werkstudentenjobs herum und bietet dafür Ausweichtermine an. Fest sind nur die Workshop-Samstage. Wer samstags grundsätzlich nicht kann, kann an der YBLA nicht sinnvoll teilnehmen.",
+    ],
+  },
+  {
+    question:
+      "Ist die YBLA auch für Naturwissenschaftler geeignet, oder richtet sie sich an BWL-Studierende?",
+    answer: [
+      "Die YBLA ist kein BWL-Programm, sie richtet sich an alle Fachrichtungen. Rund ein Drittel jedes Jahrgangs kommt aus den Naturwissenschaften, am häufigsten aus der Biologie, gefolgt von Chemie und Biochemie. Vorkenntnisse in Wirtschaft sind nicht nötig. Führung und Management stehen in keinem naturwissenschaftlichen Studienplan, genau diese Lücke schließt die YBLA.",
+    ],
+  },
+  {
+    question:
+      "Welche Führungslaufbahnen stehen Naturwissenschaftlern nach der YBLA offen?",
+    answer: [
+      "Naturwissenschaftler aus der YBLA übernehmen Laborleitungen, führen im R&D-Management oder im Produktmanagement und gehen in die klassische Linienführung. Wer analytisch stark ist und zusätzlich führen kann, ist in forschungsnahen Unternehmen selten und entsprechend gefragt.",
+    ],
+  },
+  {
+    question:
       "Wie hilfreich ist TEG für Praktika, Unternehmensberatungen und Führungspositionen?",
     answer: [
       "TEG hilft vor allem auf dem Weg in Führungspositionen. Der YBLA-Abschluss erleichtert den Einstieg in die Management-Trainee-Programme großer Unternehmen. Viele TEGler finden ihren Berufseinstieg über Kontakte aus den TEG-Konferenzen statt über eine klassische Bewerbung. Besonders hilft der Name TEG beim Wechsel von einer Fach- in eine Führungsposition.",
@@ -55,7 +77,7 @@ const faqsDe: FaqEntry[] = [
       "Ist die Teilnahme an der YBLA kostenlos, und lohnt sich der zeitliche Aufwand?",
     answer: [
       "Die Teilnahme an der YBLA ist für Ausgewählte kostenfrei. Sie wird von Ehemaligen getragen, die heute im Top-Management stehen. Es fällt lediglich der Mitgliedsbeitrag des Vereins von 30 € an. Es ist gute Tradition, dass TEGler später selbst die nächste Generation fördern.",
-      "Der Aufwand ist real: drei Semester lang 10 bis 18 Stunden pro Woche, abends und samstags, mit festen Terminen und einer Arbeit, für die du Literatur auswertest und vier Führungskräfte befragst. Dafür erhältst du ein Abschlusszeugnis, das deine Führungsreife bestätigt, und hakst einen Teil der Führungsfortbildung ab, die du sonst später neben dem Beruf absolvieren würdest. Mit dem Abschluss bist du TEGler auf Lebenszeit.",
+      "Der Aufwand ist real: drei Semester lang 10 bis 18 Stunden pro Woche, abends und samstags, mit festen Terminen und einer Arbeit, für die du Literatur auswertest und vier Führungskräfte befragst. Die Wochentage bleiben tagsüber frei für Studium, Laborpraktikum oder Werkstudentenjob. Dafür erhältst du ein Abschlusszeugnis, das deine Führungsreife bestätigt, und hakst einen Teil der Führungsfortbildung ab, die du sonst später neben dem Beruf absolvieren würdest. Mit dem Abschluss bist du TEGler auf Lebenszeit.",
     ],
   },
   {
@@ -93,6 +115,28 @@ const faqsEn: FaqEntry[] = [
   },
   {
     question:
+      "Can the YBLA be combined with full-day laboratory courses, for example in biology, chemistry, biochemistry or molecular biotechnology?",
+    answer: [
+      "Yes. The mandatory dates of the YBLA are four workshop Saturdays per semester and a kick-off on a Friday evening. Full-day lab courses (Laborpraktika) during the week do not, as a rule, overlap with them. Around a third of every cohort studies a natural science, so TEG is familiar with lab schedules.",
+      "TEG plans the supervision for the Industry Seminar and the Paper on a Management Topic around lab courses, block courses and working-student jobs, and offers alternative dates for it. Only the workshop Saturdays are fixed. Anyone who cannot attend on Saturdays as a matter of principle cannot sensibly take part in the YBLA.",
+    ],
+  },
+  {
+    question:
+      "Is the YBLA suitable for natural scientists, or is it aimed at business students?",
+    answer: [
+      "The YBLA is not a business studies programme; it is open to all fields of study. Around a third of every cohort comes from the natural sciences, most often from biology, followed by chemistry and biochemistry. No prior knowledge of business is needed. Leadership and management appear in no natural science curriculum, and that is exactly the gap the YBLA closes.",
+    ],
+  },
+  {
+    question:
+      "Which leadership careers are open to natural scientists after the YBLA?",
+    answer: [
+      "Natural scientists from the YBLA go on to head laboratories, to lead in R&D management or product management, and to take on classic line management. Those who are analytically strong and can also lead are rare in research-driven companies, and in demand accordingly.",
+    ],
+  },
+  {
+    question:
       "How helpful is TEG for internships, management consulting and leadership positions?",
     answer: [
       "TEG helps above all on the way into leadership positions. The YBLA certificate eases entry into the management trainee programmes of large companies. Many TEGlers find their first position through contacts made at TEG conferences rather than through a conventional application. The TEG name is of particular help in the move from a specialist to a leadership role.",
@@ -125,7 +169,7 @@ const faqsEn: FaqEntry[] = [
     question: "Is the YBLA free of charge, and is it worth the time it takes?",
     answer: [
       "Participation in the YBLA is free of charge for those selected. It is supported by alumni who are now in top management. The only cost is the association’s membership fee of €30. It is a fine tradition that TEGlers later support the next generation themselves.",
-      "The commitment is real: for three semesters, 10 to 18 hours a week, in the evenings and on Saturdays, with fixed dates and a paper for which you work through the literature and interview four executives. In return you receive a certificate attesting to your readiness to lead, and complete part of the leadership training you would otherwise take later alongside your job. On graduating you are a TEGler for life.",
+      "The commitment is real: for three semesters, 10 to 18 hours a week, in the evenings and on Saturdays, with fixed dates and a paper for which you work through the literature and interview four executives. Weekdays stay free during the day for your studies, lab courses or a working-student job. In return you receive a certificate attesting to your readiness to lead, and complete part of the leadership training you would otherwise take later alongside your job. On graduating you are a TEGler for life.",
     ],
   },
   {
