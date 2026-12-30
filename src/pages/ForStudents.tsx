@@ -168,8 +168,9 @@ const copy = {
       whatsapp: "WhatsApp-Gruppe mit regelmäßigen Infos für Studierende",
       whatsappLink: "Zur WhatsApp-Gruppe",
       officeHours: "Nächste Online-Sprechstunde zur Bewerbung",
+      officeHoursNoneTitle: "Online-Sprechstunde zur Bewerbung",
       officeHoursNone:
-        "Online-Sprechstunde zur Bewerbung: derzeit keine geplant",
+        "Derzeit keine geplant. Sobald eine neue geplant ist, steht sie hier.",
       officeHourSlots: ["Mo., 21. Dezember, 20–21 Uhr"],
       eventsText:
         "Du möchtest wissen, was die Unternehmensführungen deutscher Firmen heute bewegt? Bewirb dich für die Teilnahme bei einem unserer Events.",
@@ -470,8 +471,9 @@ const copy = {
       whatsapp: "WhatsApp group with regular updates for students",
       whatsappLink: "Join the WhatsApp group",
       officeHours: "Next online office hours on the application",
+      officeHoursNoneTitle: "Online office hours on the application",
       officeHoursNone:
-        "Online office hours on the application: none planned at present",
+        "None planned at present. As soon as a new one is planned, it will appear here.",
       officeHourSlots: ["Mon, 21 December, 8–9 pm"],
       eventsText:
         "Would you like to know what occupies the leadership of German companies today? Apply to attend one of our events.",
@@ -853,8 +855,13 @@ const ForStudents: React.FC = () => {
                   <span>
                     {upcomingOfficeHours.length
                       ? t.intro.officeHours
-                      : t.intro.officeHoursNone}
+                      : t.intro.officeHoursNoneTitle}
                     <span className="mt-1 flex flex-col gap-1">
+                      {upcomingOfficeHours.length === 0 && (
+                        <span className="text-sm text-slate-400">
+                          {t.intro.officeHoursNone}
+                        </span>
+                      )}
                       {upcomingOfficeHours.map((i) => (
                         <a
                           key={officeHours[i].href}
