@@ -83,10 +83,15 @@ export const upcomingConferences: UpcomingConference[] = [
       de: "Oberpfaffenhofen bei München",
       en: "Oberpfaffenhofen near Munich",
     },
-    description: {
-      de: "Frontier Civil Aviation: ein Tag zu Flotte, Triebwerken, Lieferkette und Luftverkehrsstandort Deutschland. Das Programm ist online, die Besetzung folgt Ende Februar 2027.",
-      en: "Frontier Civil Aviation: one day on fleets, engines, supply chains and Germany as an aviation location. The programme is online; speakers will be announced at the end of February 2027.",
+    theme: {
+      de: "Was die zivile Luftfahrt bis 2030 liefern kann und was sie für 2050 entscheiden muss",
+      en: "What civil aviation can deliver by 2030 and what it must decide for 2050",
     },
+    description: {
+      de: "Die Auftragsbücher der zivilen Luftfahrt sind voll, und trotzdem fehlt es an Flugzeugen. Am 3. Juni 2027 bringt die Aviation Management Conference in Oberpfaffenhofen bei München 150 bis 200 Teilnehmende zusammen, vor allem Führungskräfte von Herstellern, Zulieferern, Betreibern, Forschung und Verbänden. Vier Keynotes, drei Panels und 13 Industry Talks auf einer Bühne.",
+      en: "The order books of civil aviation are full, and yet there are not enough aircraft. On 3 June 2027, the Aviation Management Conference brings 150 to 200 participants to Oberpfaffenhofen near Munich, most of them executives from manufacturers, suppliers, operators, research and associations. Four keynotes, three panels and 13 industry talks on one stage.",
+    },
+    details: [{ de: "9:30–18 Uhr", en: "9:30 am – 6 pm" }],
     page: "/conferences/aviation-management-conference",
   },
 ];
