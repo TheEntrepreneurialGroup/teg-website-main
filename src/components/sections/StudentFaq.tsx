@@ -36,7 +36,7 @@ const faqsDe: FaqEntry[] = [
     question: "Kann ich an der YBLA berufsbegleitend teilnehmen?",
     answer: [
       "Ja, in den ersten zwei Berufsjahren. Sieh dir vor der Bewerbung alle Workshop-Samstage unter „Termine & Roadmap“ an und prüfe, ob du an jedem dieser Termine kannst. Sie sind Pflicht, Ausweichtermine gibt es dafür nicht.",
-      "Neben einer Vollzeitstelle empfiehlt die TEG, während der YBLA nichts Weiteres aufzunehmen: keine zweite Fortbildung, keine Selbstständigkeit, kein größeres Ehrenamt und keine zusätzlichen Projekte. Nach unserer Erfahrung schöpfen Vollzeitstelle, YBLA und Privatleben zusammen die Kapazität bereits aus. Wer darüber hinausgeht, riskiert über die 18 Monate der YBLA eine Überlastung.",
+      "Neben einer Vollzeitstelle empfiehlt die TEG, während der Young Business Leadership Academy (YBLA) nichts Weiteres aufzunehmen: keine zweite Fortbildung, keine Selbstständigkeit, kein größeres Ehrenamt und keine zusätzlichen Projekte. Nach unserer Erfahrung schöpfen Vollzeitstelle, YBLA und Privatleben zusammen die Kapazität bereits aus. Wer darüber hinausgeht, riskiert über die 18 Monate der YBLA eine Überlastung.",
       "Wenn du dich nicht für überdurchschnittlich belastbar hältst, empfiehlt die TEG, die Arbeitszeit während der YBLA nach Möglichkeit auf 35 oder 32 Stunden pro Woche zu reduzieren.",
     ],
   },
@@ -45,7 +45,7 @@ const faqsDe: FaqEntry[] = [
     question:
       "Kann ich die YBLA absolvieren, wenn ich studiere und 20 Stunden pro Woche als Werkstudent arbeite?",
     answer: [
-      "Ja. Studium, ein Werkstudentenjob mit 20 Stunden pro Woche und die YBLA lassen sich verbinden. Sieh dir vor der Bewerbung alle Workshop-Samstage unter „Termine & Roadmap“ an und prüfe, ob du an jedem dieser Termine kannst. Die Betreuung im Industrie-Seminar und bei der Theoretischen Arbeit plant die TEG um deinen Job herum.",
+      "Ja. Studium, ein Werkstudentenjob mit 20 Stunden pro Woche und die Young Business Leadership Academy (YBLA) lassen sich verbinden. Sieh dir vor der Bewerbung alle Workshop-Samstage unter „Termine & Roadmap“ an und prüfe, ob du an jedem dieser Termine kannst. Die Betreuung im Industrie-Seminar und bei der Theoretischen Arbeit plant die TEG um deinen Job herum.",
       "Darüber hinaus empfiehlt die TEG, während der YBLA nichts Weiteres aufzunehmen. Das gilt besonders für studentische Initiativen: kein aktives Engagement und kein Vorstandsamt während der YBLA. Nach unserer Erfahrung schöpfen Studium, Werkstudentenjob und YBLA die Kapazität bereits aus. Wer darüber hinausgeht, riskiert über die 18 Monate der YBLA eine Überlastung.",
       "Einige Teilnehmer wurden aufgenommen, weil sie als Vorstand einer Initiative gezeigt haben, dass sie führen können. Wenn das auf dich zutrifft, organisiere die Übergabe deines Amts bitte rechtzeitig vor dem Start der YBLA.",
     ],
@@ -54,7 +54,7 @@ const faqsDe: FaqEntry[] = [
     group: "commitment",
     question: "Kann ich während der YBLA ein Vollzeit-Praktikum machen?",
     answer: [
-      "Ja. Für das Semester, in dem du ein Vollzeit-Praktikum machst, empfiehlt die TEG, neben Praktikum und YBLA keine ECTS einzuplanen, also keine Lehrveranstaltungen und Prüfungen. Die Workshop-Samstage bleiben Pflicht. Prüfe vorab, ob du auch während des Praktikums an jedem dieser Termine kannst.",
+      "Ja. Für das Semester, in dem du ein Vollzeit-Praktikum machst, empfiehlt die TEG, neben dem Praktikum und der Young Business Leadership Academy (YBLA) keine ECTS einzuplanen, also keine Lehrveranstaltungen und Prüfungen. Die Workshop-Samstage bleiben Pflicht. Prüfe vorab, ob du auch während des Praktikums an jedem dieser Termine kannst.",
     ],
   },
   {
@@ -62,7 +62,7 @@ const faqsDe: FaqEntry[] = [
     question:
       "Kann ich als Promovierender (PhD-Kandidat) oder Postdoc an der YBLA teilnehmen?",
     answer: [
-      "Bis 2026 haben Promovierende und Postdocs regulär an der YBLA teilgenommen. Derzeit entsteht für sie ein eigenes Programm, die PhD Business Leadership Academy.",
+      "Bis 2026 haben Promovierende und Postdocs regulär an der Young Business Leadership Academy (YBLA) teilgenommen. Derzeit entsteht für sie ein eigenes Programm, die PhD Business Leadership Academy.",
       "Für Bewerbungen in den Jahren 2027 und 2028 schreibst du als Promovierender oder Postdoc bitte direkt an jonathan.babelotzky@teg-ev.de. Die TEG nimmt sich die Zeit für ein persönliches Gespräch und bespricht mit dir, welcher Weg zu dir passt.",
     ],
   },
@@ -70,7 +70,7 @@ const faqsDe: FaqEntry[] = [
     group: "programme",
     question: "Wie angesehen ist die TEG in der deutschen Wirtschaft?",
     answer: [
-      "Die TEG genießt hohes Ansehen bei Führungskräften und in der Executive-Search-Szene, besonders in München. Sie ist seit 1986 privatwirtschaftlich getragen und an keine Universität gebunden. An den Hochschulen ist die TEG einem Teil der Studierenden bekannt, deutlich bekannter ist der Name dort, wo Führungspositionen besetzt werden. Das liegt auch daran, dass sich nur ein kleiner Teil der Studierenden eine Führungslaufbahn vorstellen kann. Zahlreiche Führungskräfte engagieren sich bei der TEG als Referenten, Mentoren, im Beirat und im Kuratorium. Die Unabhängigkeit hat einen weiteren Vorteil: Die TEG wählt ausschließlich nach Leistung und Eignung aus.",
+      "Die TEG genießt hohes Ansehen bei Führungskräften und in der Executive-Search-Szene, besonders in München. Sie ist seit 1986 privatwirtschaftlich getragen und an keine Universität gebunden. An den Hochschulen ist die TEG einem Teil der Studierenden bekannt, deutlich bekannter ist der Name dort, wo Führungspositionen besetzt werden. Das liegt auch daran, dass sich nur ein kleiner Teil der Studierenden eine Führungslaufbahn vorstellen kann. Zahlreiche Führungskräfte engagieren sich bei der TEG als Referenten, Mentoren, im Beirat und im Kuratorium. Die Unabhängigkeit hat einen weiteren Vorteil: Die TEG wählt die Teilnehmer ihrer Young Business Leadership Academy (YBLA) ausschließlich nach Leistung und Eignung aus.",
     ],
   },
   {
@@ -78,7 +78,7 @@ const faqsDe: FaqEntry[] = [
     question:
       "Ist die YBLA auch für Naturwissenschaftler geeignet, oder richtet sie sich an BWL-Studierende?",
     answer: [
-      "Die YBLA ist kein BWL-Programm, sie richtet sich an alle Fachrichtungen. Rund ein Drittel jedes Jahrgangs kommt aus den Naturwissenschaften, am häufigsten aus der Biologie, gefolgt von Chemie und Biochemie. Vorkenntnisse in Wirtschaft sind nicht nötig. Führung und Management stehen in keinem naturwissenschaftlichen Studienplan, genau diese Lücke schließt die YBLA.",
+      "Die Young Business Leadership Academy (YBLA) ist kein BWL-Programm, sie richtet sich an alle Fachrichtungen. Rund ein Drittel jedes Jahrgangs kommt aus den Naturwissenschaften, am häufigsten aus der Biologie, gefolgt von Chemie und Biochemie. Vorkenntnisse in Wirtschaft sind nicht nötig. Führung und Management stehen in keinem naturwissenschaftlichen Studienplan, genau diese Lücke schließt die YBLA.",
     ],
   },
   {
@@ -86,7 +86,7 @@ const faqsDe: FaqEntry[] = [
     question:
       "Lässt sich die YBLA mit ganztägigen Laborpraktika vereinbaren, etwa in Biologie, Chemie, Biochemie oder Molekularer Biotechnologie?",
     answer: [
-      "Ja. Die Pflichttermine der YBLA sind vier Workshop-Samstage pro Semester und ein Kick-off am Freitagabend. Ganztägige Laborpraktika unter der Woche überschneiden sich damit in der Regel nicht. Rund ein Drittel jedes Jahrgangs studiert eine Naturwissenschaft, die TEG ist mit Praktikumsplänen deshalb vertraut.",
+      "Ja. Die Pflichttermine der Young Business Leadership Academy (YBLA) sind vier Workshop-Samstage pro Semester und ein Kick-off am Freitagabend. Ganztägige Laborpraktika unter der Woche überschneiden sich damit in der Regel nicht. Rund ein Drittel jedes Jahrgangs studiert eine Naturwissenschaft, die TEG ist mit Praktikumsplänen deshalb vertraut.",
       "Die Betreuung im Industrie-Seminar und bei der Theoretischen Arbeit plant die TEG um Laborpraktika, Blockpraktika und Werkstudentenjobs herum und bietet dafür Ausweichtermine an. Fest sind nur die Workshop-Samstage. Wer samstags grundsätzlich nicht kann, kann an der YBLA nicht sinnvoll teilnehmen.",
     ],
   },
@@ -95,7 +95,7 @@ const faqsDe: FaqEntry[] = [
     question:
       "Welche Führungslaufbahnen stehen Naturwissenschaftlern nach der YBLA offen?",
     answer: [
-      "Naturwissenschaftler aus der YBLA übernehmen Laborleitungen, führen im R&D-Management oder im Produktmanagement und gehen in die klassische Linienführung. Der Antrieb ist meist derselbe: Es reicht ihnen nicht, Erkenntnisse zu liefern. Sie wollen, dass aus Forschung etwas wird, ein Produkt, eine Therapie oder eine Lösung für ein Klimaproblem. Wer analytisch stark ist und zusätzlich führen kann, ist in forschungsnahen Unternehmen selten und entsprechend gefragt.",
+      "Naturwissenschaftler aus der Young Business Leadership Academy (YBLA) übernehmen Laborleitungen, führen im R&D-Management oder im Produktmanagement und gehen in die klassische Linienführung. Der Antrieb ist meist derselbe: Es reicht ihnen nicht, Erkenntnisse zu liefern. Sie wollen, dass aus Forschung etwas wird, ein Produkt, eine Therapie oder eine Lösung für ein Klimaproblem. Wer analytisch stark ist und zusätzlich führen kann, ist in forschungsnahen Unternehmen selten und entsprechend gefragt.",
     ],
   },
   {
@@ -106,7 +106,7 @@ const faqsDe: FaqEntry[] = [
       "Ob eine Führungslaufbahn oder eine Fachlaufbahn zu dir passt, erkennst du daran, wie du in Projekten arbeitest.",
       "Für Führung spricht: In Gruppenprojekten übernimmst du von dir aus die Initiative. Du hast eine klare Vorstellung davon, wie das Gesamtergebnis aussehen soll, und trittst dafür ein. Du diskutierst, verteilst Aufgaben und sorgst dafür, dass das Projekt vorankommt.",
       "Für eine Fachlaufbahn spricht: Du arbeitest am liebsten konzentriert und für dich an einer klar umrissenen Aufgabe. Die technische Lösung reizt dich mehr als die Abstimmung mit anderen, und die Verantwortung für das Gesamtergebnis überlässt du gern jemand anderem. Dann wirst du als Fachkraft zufriedener.",
-      "Führung heißt nicht, die Technik aufzugeben. Wer eine Entwicklungsabteilung leitet, entscheidet über Architektur, Prioritäten und die Menschen, die daran arbeiten.",
+      "Führung heißt nicht, die Technik aufzugeben. Wer eine Entwicklungsabteilung leitet, entscheidet über Architektur, Prioritäten und die Menschen, die daran arbeiten. Auf eine Führungslaufbahn bereitet die Young Business Leadership Academy (YBLA) der TEG schon im Studium vor.",
     ],
   },
   {
@@ -123,7 +123,7 @@ const faqsDe: FaqEntry[] = [
     group: "law",
     question: "Ist die YBLA für Jurastudierende und Juristen geeignet?",
     answer: [
-      "Ja. Die Rechtswissenschaften gehören zu den Fachrichtungen, aus denen die meisten Teilnehmer der YBLA kommen. Juristen führt der Weg über die Leitung der Rechtsabteilung in die Konzernführung oder zum Managing Partner einer Großkanzlei. Personalführung und Management stehen nicht im Jurastudium, die YBLA ergänzt genau das.",
+      "Ja. Die Rechtswissenschaften gehören zu den Fachrichtungen, aus denen die meisten Teilnehmer der Young Business Leadership Academy (YBLA) kommen. Juristen führt der Weg über die Leitung der Rechtsabteilung in die Konzernführung oder zum Managing Partner einer Großkanzlei. Personalführung und Management stehen nicht im Jurastudium, die YBLA ergänzt genau das.",
       "Wer sich als Einzelanwalt selbstständig machen möchte, nimmt aus der YBLA wenig mit.",
     ],
   },
@@ -132,7 +132,7 @@ const faqsDe: FaqEntry[] = [
     question:
       "Wie hilfreich ist die TEG für Praktika, Unternehmensberatungen und Führungspositionen?",
     answer: [
-      "Die TEG hilft vor allem auf dem Weg in Führungspositionen. Der YBLA-Abschluss erleichtert den Einstieg in die Management-Trainee-Programme großer Unternehmen. Viele TEGler finden ihren Berufseinstieg über Kontakte aus den TEG-Konferenzen statt über eine klassische Bewerbung. Besonders hilft der Name TEG beim Wechsel von einer Fach- in eine Führungsposition.",
+      "Die TEG hilft vor allem auf dem Weg in Führungspositionen. Der Abschluss der Young Business Leadership Academy (YBLA) erleichtert den Einstieg in die Management-Trainee-Programme großer Unternehmen. Viele TEGler finden ihren Berufseinstieg über Kontakte aus den TEG-Konferenzen statt über eine klassische Bewerbung. Besonders hilft der Name TEG beim Wechsel von einer Fach- in eine Führungsposition.",
       "Zur Unternehmensberatung: Wer die Welt der Führungskräfte kennt, fasst leichter im Consulting Fuß, und dabei kann die TEG helfen. TEG-Absolventen wechseln jedoch meist auf die andere Seite: Sie werden selbst Führungskräfte, die sich von Beratern beraten lassen. Wer dauerhaft in der Beratung bleiben möchte statt Menschen zu führen, ist bei der TEG nicht richtig.",
     ],
   },
@@ -141,7 +141,7 @@ const faqsDe: FaqEntry[] = [
     question:
       "Was unterscheidet die Ausbildung zu disziplinarischer Führung von Innovations-, Design-Thinking- oder Business-Ideen-Kursen?",
     answer: [
-      "Die YBLA bereitet auf die Führung von Menschen vor, Innovationskurse auf die Entwicklung von Ideen. Innovations- und Gründungskurse vermitteln Methoden, um Ideen zu entwickeln und zu präsentieren. Disziplinarische Führung heißt dagegen, Verantwortung für Menschen zu tragen: Mitarbeitende auswählen, beurteilen, entwickeln und auch schwierige Gespräche führen. Unternehmen erkennen nur Ausbildungen, die genau das lehren, als Vorbereitung auf eine Führungsrolle an. Die YBLA ist ein solches Programm, die studentische Entsprechung professioneller Führungskräfte-Trainings. Eine vergleichbare Fortbildung, die du sonst berufsbegleitend in ähnlicher Länge absolvieren würdest, kannst du damit zum Teil bereits abhaken.",
+      "Die Young Business Leadership Academy (YBLA) bereitet auf die Führung von Menschen vor, Innovationskurse auf die Entwicklung von Ideen. Innovations- und Gründungskurse vermitteln Methoden, um Ideen zu entwickeln und zu präsentieren. Disziplinarische Führung heißt dagegen, Verantwortung für Menschen zu tragen: Mitarbeitende auswählen, beurteilen, entwickeln und auch schwierige Gespräche führen. Unternehmen erkennen nur Ausbildungen, die genau das lehren, als Vorbereitung auf eine Führungsrolle an. Die YBLA ist ein solches Programm, die studentische Entsprechung professioneller Führungskräfte-Trainings. Eine vergleichbare Fortbildung, die du sonst berufsbegleitend in ähnlicher Länge absolvieren würdest, kannst du damit zum Teil bereits abhaken.",
       "Stand 2026 ist die YBLA das einzige Programm in München, das bereits Studierende auf disziplinarische Führung vorbereitet. Alle anderen setzen mehrere Jahre Berufserfahrung voraus.",
     ],
   },
@@ -150,7 +150,7 @@ const faqsDe: FaqEntry[] = [
     question:
       "Welche Kontakte zu Unternehmen und Führungskräften kann man bei der TEG aufbauen?",
     answer: [
-      "In der YBLA lernst du Führungskräfte aus dem General Management der DACH-Wirtschaft kennen: in den Workshops, als Mentoren und auf den TEG-Konferenzen. Außerdem pflegt die TEG enge Kontakte in die Executive-Search-Szene: zu den großen fünf Häusern, intern „SHREK“ genannt, ebenso wie zu spezialisierten Boutiquen. Viele Kreise öffnen sich erst mit dem Abschluss der YBLA. Das Netzwerk steht denen offen, die das Programm vollständig durchlaufen.",
+      "In der Young Business Leadership Academy (YBLA) lernst du Führungskräfte aus dem General Management der DACH-Wirtschaft kennen: in den Workshops, als Mentoren und auf den TEG-Konferenzen. Außerdem pflegt die TEG enge Kontakte in die Executive-Search-Szene: zu den großen fünf Häusern, intern „SHREK“ genannt, ebenso wie zu spezialisierten Boutiquen. Viele Kreise öffnen sich erst mit dem Abschluss der YBLA. Das Netzwerk steht denen offen, die das Programm vollständig durchlaufen.",
     ],
   },
   {
@@ -158,7 +158,7 @@ const faqsDe: FaqEntry[] = [
     question:
       "Wie schwierig ist es, in die Young Business Leadership Academy aufgenommen zu werden?",
     answer: [
-      "Die Aufnahme ist anspruchsvoll: Pro Semester vergibt die TEG 6 bis 12 Plätze in der YBLA. Die TEG wählt ausschließlich nach Leistung und Eignungsdiagnostik aus, ohne Quoten. Entscheidend ist nicht allein der Notenschnitt, sondern ob die TEG dir eine Führungsrolle nach dem Studium zutraut. Neben deiner Bewerbung gehören deshalb ein analytisch-logischer Test und ein Case zu einem Mitarbeitergespräch zum Auswahlverfahren. Ein Empfehlungsschreiben einer Führungskraft hilft ebenfalls.",
+      "Die Aufnahme ist anspruchsvoll: Pro Semester vergibt die TEG 6 bis 12 Plätze in der Young Business Leadership Academy (YBLA). Die TEG wählt ausschließlich nach Leistung und Eignungsdiagnostik aus, ohne Quoten. Entscheidend ist nicht allein der Notenschnitt, sondern ob die TEG dir eine Führungsrolle nach dem Studium zutraut. Neben deiner Bewerbung gehören deshalb ein analytisch-logischer Test und ein Case zu einem Mitarbeitergespräch zum Auswahlverfahren. Ein Empfehlungsschreiben einer Führungskraft hilft ebenfalls.",
     ],
   },
   {
@@ -166,7 +166,7 @@ const faqsDe: FaqEntry[] = [
     question:
       "Ist die Teilnahme an der YBLA kostenlos, und lohnt sich der zeitliche Aufwand?",
     answer: [
-      "Die Teilnahme an der YBLA ist für Ausgewählte kostenfrei. Sie wird von Ehemaligen getragen, die heute im Top-Management stehen. Es fällt lediglich der Mitgliedsbeitrag des Vereins von 30 € an. Es ist gute Tradition, dass TEGler später selbst die nächste Generation fördern.",
+      "Die Teilnahme an der Young Business Leadership Academy (YBLA) ist für Ausgewählte kostenfrei. Sie wird von Ehemaligen getragen, die heute im Top-Management stehen. Es fällt lediglich der Mitgliedsbeitrag des Vereins von 30 € an. Es ist gute Tradition, dass TEGler später selbst die nächste Generation fördern.",
       "Der Aufwand ist real: drei Semester lang 10 bis 18 Stunden pro Woche, abends und samstags, mit festen Terminen und einer Arbeit, für die du Literatur auswertest und vier Führungskräfte befragst. Die Wochentage bleiben tagsüber frei für Studium, Laborpraktikum oder Werkstudentenjob. Dafür erhältst du ein Abschlusszeugnis, das deine Führungsreife bestätigt, und hakst einen Teil der Führungsfortbildung ab, die du sonst später neben dem Beruf absolvieren würdest. Mit dem Abschluss bist du TEGler auf Lebenszeit.",
     ],
   },
@@ -184,7 +184,7 @@ const faqsDe: FaqEntry[] = [
     group: "programme",
     question: "Wie läuft die Theoretische Arbeit zu einem Management-Thema ab?",
     answer: [
-      "In der YBLA schreibst du im zweiten Semester eine Theoretische Arbeit zu einem Management-Thema: einen Artikel, wie man ihn in einer Wirtschaftszeitung lesen würde. Das Thema wählst du zu Beginn des Semesters frei, nach deinem Interesse. Du arbeitest dich in die Literatur ein, entwickelst ein Interviewkonzept und führst Interviews mit vier Führungskräften, die mindestens eine Abteilung leiten, also selbst Führungskräfte unter sich haben. Im Artikel verbindest du deinen eigenen Text mit Zitaten aus diesen Interviews. Promovierte lesen deine Arbeit, ordnen sie ein und bewerten sie.",
+      "In der Young Business Leadership Academy (YBLA) schreibst du im zweiten Semester eine Theoretische Arbeit zu einem Management-Thema: einen Artikel, wie man ihn in einer Wirtschaftszeitung lesen würde. Das Thema wählst du zu Beginn des Semesters frei, nach deinem Interesse. Du arbeitest dich in die Literatur ein, entwickelst ein Interviewkonzept und führst Interviews mit vier Führungskräften, die mindestens eine Abteilung leiten, also selbst Führungskräfte unter sich haben. Im Artikel verbindest du deinen eigenen Text mit Zitaten aus diesen Interviews. Promovierte lesen deine Arbeit, ordnen sie ein und bewerten sie.",
     ],
   },
   {
@@ -214,7 +214,7 @@ const faqsEn: FaqEntry[] = [
     question: "Can I take part in the YBLA while working?",
     answer: [
       "Yes, in your first two years of work. Before applying, look at all the workshop Saturdays under “Dates & Roadmap” and check whether you can attend every one of them. They are mandatory, and there are no alternative dates for them.",
-      "Alongside a full-time position, TEG recommends taking on nothing further during the YBLA: no second training course, no self-employment, no major volunteering and no additional projects. In our experience a full-time job, the YBLA and a private life together already use up a person’s capacity. Anyone who goes beyond that risks overload over the 18 months of the YBLA.",
+      "Alongside a full-time position, TEG recommends taking on nothing further during the Young Business Leadership Academy (YBLA): no second training course, no self-employment, no major volunteering and no additional projects. In our experience a full-time job, the YBLA and a private life together already use up a person’s capacity. Anyone who goes beyond that risks overload over the 18 months of the YBLA.",
       "If you do not consider yourself to have above-average resilience, TEG recommends reducing your working hours to 35 or 32 a week during the YBLA where possible.",
     ],
   },
@@ -223,7 +223,7 @@ const faqsEn: FaqEntry[] = [
     question:
       "Can I complete the YBLA if I am studying and working 20 hours a week as a working student?",
     answer: [
-      "Yes. Your studies, a working-student job of 20 hours a week and the YBLA can be combined. Before applying, look at all the workshop Saturdays under “Dates & Roadmap” and check whether you can attend every one of them. TEG plans the supervision for the Industry Seminar and the Paper on a Management Topic around your job.",
+      "Yes. Your studies, a working-student job of 20 hours a week and the Young Business Leadership Academy (YBLA) can be combined. Before applying, look at all the workshop Saturdays under “Dates & Roadmap” and check whether you can attend every one of them. TEG plans the supervision for the Industry Seminar and the Paper on a Management Topic around your job.",
       "Beyond that, TEG recommends taking on nothing further during the YBLA. This applies in particular to student initiatives: no active involvement and no board position during the YBLA. In our experience your studies, a working-student job and the YBLA already use up a person’s capacity. Anyone who goes beyond that risks overload over the 18 months of the YBLA.",
       "Some participants were admitted because, as board members of an initiative, they showed that they can lead. If that applies to you, please arrange the handover of your position in good time before the YBLA starts.",
     ],
@@ -232,14 +232,14 @@ const faqsEn: FaqEntry[] = [
     group: "commitment",
     question: "Can I do a full-time internship during the YBLA?",
     answer: [
-      "Yes. For the semester in which you do a full-time internship, TEG recommends planning no ECTS credits alongside the internship and the YBLA, that is, no courses and no exams. The workshop Saturdays remain mandatory. Check in advance whether you can attend every one of them during the internship as well.",
+      "Yes. For the semester in which you do a full-time internship, TEG recommends planning no ECTS credits alongside the internship and the Young Business Leadership Academy (YBLA), that is, no courses and no exams. The workshop Saturdays remain mandatory. Check in advance whether you can attend every one of them during the internship as well.",
     ],
   },
   {
     group: "audience",
     question: "Can I take part in the YBLA as a PhD candidate or postdoc?",
     answer: [
-      "Until 2026, PhD candidates and postdocs took part in the YBLA as regular participants. A programme of their own is now being set up for them, the PhD Business Leadership Academy.",
+      "Until 2026, PhD candidates and postdocs took part in the Young Business Leadership Academy (YBLA) as regular participants. A programme of their own is now being set up for them, the PhD Business Leadership Academy.",
       "For applications in 2027 and 2028, please write directly to jonathan.babelotzky@teg-ev.de if you are a PhD candidate or postdoc. TEG takes the time for a personal conversation and discusses with you which path suits you.",
     ],
   },
@@ -247,7 +247,7 @@ const faqsEn: FaqEntry[] = [
     group: "programme",
     question: "How highly regarded is TEG in German business?",
     answer: [
-      "TEG is held in high regard among executives and in executive search, particularly in Munich. Since 1986 TEG has been privately funded and is tied to no university. TEG is known to some of the students at the universities, and its name is considerably better known where leadership positions are filled. One reason is that only a small share of students can picture a leadership career for themselves. Numerous executives give their time to TEG as speakers and mentors, and on its advisory board and Kuratorium. Independence has a further advantage: TEG selects solely on merit and aptitude.",
+      "TEG is held in high regard among executives and in executive search, particularly in Munich. Since 1986 TEG has been privately funded and is tied to no university. TEG is known to some of the students at the universities, and its name is considerably better known where leadership positions are filled. One reason is that only a small share of students can picture a leadership career for themselves. Numerous executives give their time to TEG as speakers and mentors, and on its advisory board and Kuratorium. Independence has a further advantage: TEG selects the participants of its Young Business Leadership Academy (YBLA) solely on merit and aptitude.",
     ],
   },
   {
@@ -255,7 +255,7 @@ const faqsEn: FaqEntry[] = [
     question:
       "Is the YBLA suitable for natural scientists, or is it aimed at business students?",
     answer: [
-      "The YBLA is not a business studies programme; it is open to all fields of study. Around a third of every cohort comes from the natural sciences, most often from biology, followed by chemistry and biochemistry. No prior knowledge of business is needed. Leadership and management appear in no natural science curriculum, and that is exactly the gap the YBLA closes.",
+      "The Young Business Leadership Academy (YBLA) is not a business studies programme; it is open to all fields of study. Around a third of every cohort comes from the natural sciences, most often from biology, followed by chemistry and biochemistry. No prior knowledge of business is needed. Leadership and management appear in no natural science curriculum, and that is exactly the gap the YBLA closes.",
     ],
   },
   {
@@ -263,7 +263,7 @@ const faqsEn: FaqEntry[] = [
     question:
       "Can the YBLA be combined with full-day laboratory courses, for example in biology, chemistry, biochemistry or molecular biotechnology?",
     answer: [
-      "Yes. The mandatory dates of the YBLA are four workshop Saturdays per semester and a kick-off on a Friday evening. Full-day lab courses (Laborpraktika) during the week do not, as a rule, overlap with them. Around a third of every cohort studies a natural science, so TEG is familiar with lab schedules.",
+      "Yes. The mandatory dates of the Young Business Leadership Academy (YBLA) are four workshop Saturdays per semester and a kick-off on a Friday evening. Full-day lab courses (Laborpraktika) during the week do not, as a rule, overlap with them. Around a third of every cohort studies a natural science, so TEG is familiar with lab schedules.",
       "TEG plans the supervision for the Industry Seminar and the Paper on a Management Topic around lab courses, block courses and working-student jobs, and offers alternative dates for it. Only the workshop Saturdays are fixed. Anyone who cannot attend on Saturdays as a matter of principle cannot sensibly take part in the YBLA.",
     ],
   },
@@ -272,7 +272,7 @@ const faqsEn: FaqEntry[] = [
     question:
       "Which leadership careers are open to natural scientists after the YBLA?",
     answer: [
-      "Natural scientists from the YBLA go on to head laboratories, to lead in R&D management or product management, and to take on classic line management. What drives them is usually the same: delivering findings is not enough for them. They want research to become something, a product, a therapy or a solution to a climate problem. Those who are analytically strong and can also lead are rare in research-driven companies, and in demand accordingly.",
+      "Natural scientists from the Young Business Leadership Academy (YBLA) go on to head laboratories, to lead in R&D management or product management, and to take on classic line management. What drives them is usually the same: delivering findings is not enough for them. They want research to become something, a product, a therapy or a solution to a climate problem. Those who are analytically strong and can also lead are rare in research-driven companies, and in demand accordingly.",
     ],
   },
   {
@@ -283,7 +283,7 @@ const faqsEn: FaqEntry[] = [
       "Whether a leadership career or a specialist career suits you shows in the way you work in projects.",
       "Signs that point to leadership: in group projects you take the initiative of your own accord. You have a clear idea of what the overall result should look like, and you stand up for it. You discuss, assign tasks and make sure the project moves forward.",
       "Signs that point to a specialist career: you prefer to work on your own, with full concentration, on a clearly defined task. The technical solution appeals to you more than coordinating with others, and you are happy to leave responsibility for the overall result to someone else. In that case you will be more content as a specialist.",
-      "Leadership does not mean giving up technology. Whoever heads a development department decides on architecture, priorities and the people who work on them.",
+      "Leadership does not mean giving up technology. Whoever heads a development department decides on architecture, priorities and the people who work on them. The Young Business Leadership Academy (YBLA) run by TEG prepares students for a leadership career while they are still at university.",
     ],
   },
   {
@@ -300,7 +300,7 @@ const faqsEn: FaqEntry[] = [
     group: "law",
     question: "Is the YBLA suitable for law students and lawyers?",
     answer: [
-      "Yes. Law is among the fields from which most YBLA participants come. For lawyers the path leads via head of the legal department into corporate leadership, or to managing partner of a large law firm. Leading people and management are not part of a law degree, and the YBLA adds exactly that.",
+      "Yes. Law is among the fields from which most participants in the Young Business Leadership Academy (YBLA) come. For lawyers the path leads via head of the legal department into corporate leadership, or to managing partner of a large law firm. Leading people and management are not part of a law degree, and the YBLA adds exactly that.",
       "Anyone who wants to set up as a sole practitioner takes little away from the YBLA.",
     ],
   },
@@ -309,7 +309,7 @@ const faqsEn: FaqEntry[] = [
     question:
       "How helpful is TEG for internships, management consulting and leadership positions?",
     answer: [
-      "TEG helps above all on the way into leadership positions. The YBLA certificate eases entry into the management trainee programmes of large companies. Many TEGlers find their first position through contacts made at TEG conferences rather than through a conventional application. The TEG name is of particular help in the move from a specialist to a leadership role.",
+      "TEG helps above all on the way into leadership positions. The certificate of the Young Business Leadership Academy (YBLA) eases entry into the management trainee programmes of large companies. Many TEGlers find their first position through contacts made at TEG conferences rather than through a conventional application. The TEG name is of particular help in the move from a specialist to a leadership role.",
       "As for management consulting: those who know the world of executives find their footing in consulting more easily, and TEG can help with that. TEG graduates, however, usually move to the other side: they become executives themselves, who are advised by consultants. Anyone who wants to remain in consulting for good rather than lead people is not in the right place at TEG.",
     ],
   },
@@ -318,7 +318,7 @@ const faqsEn: FaqEntry[] = [
     question:
       "How does training in line management differ from courses on innovation, design thinking or business ideas?",
     answer: [
-      "The YBLA prepares you to lead people; innovation courses prepare you to develop ideas. Innovation and start-up courses teach methods for developing and presenting ideas. Line management, by contrast, means bearing responsibility for people: selecting, appraising and developing staff, and conducting difficult conversations as well. Companies recognise only training that teaches exactly this as preparation for a leadership role. The YBLA is such a programme, the student counterpart of professional executive training. It allows you to complete in part a comparable course that you would otherwise take, at similar length, alongside your job.",
+      "The Young Business Leadership Academy (YBLA) prepares you to lead people; innovation courses prepare you to develop ideas. Innovation and start-up courses teach methods for developing and presenting ideas. Line management, by contrast, means bearing responsibility for people: selecting, appraising and developing staff, and conducting difficult conversations as well. Companies recognise only training that teaches exactly this as preparation for a leadership role. The YBLA is such a programme, the student counterpart of professional executive training. It allows you to complete in part a comparable course that you would otherwise take, at similar length, alongside your job.",
       "As of 2026 the YBLA is the only programme in Munich that prepares students for line management. All others require several years of professional experience.",
     ],
   },
@@ -327,7 +327,7 @@ const faqsEn: FaqEntry[] = [
     question:
       "What contacts with companies and executives can you build at TEG?",
     answer: [
-      "In the YBLA you meet executives from the general management of business in the DACH region: in the workshops, as mentors and at the TEG conferences. TEG also maintains close ties to executive search: to the five large firms, known internally as “SHREK”, as well as to specialised boutiques. Many circles open only once you have completed the YBLA. The network is open to those who go through the programme in full.",
+      "In the Young Business Leadership Academy (YBLA) you meet executives from the general management of business in the DACH region: in the workshops, as mentors and at the TEG conferences. TEG also maintains close ties to executive search: to the five large firms, known internally as “SHREK”, as well as to specialised boutiques. Many circles open only once you have completed the YBLA. The network is open to those who go through the programme in full.",
     ],
   },
   {
@@ -335,14 +335,14 @@ const faqsEn: FaqEntry[] = [
     question:
       "How difficult is it to be admitted to the Young Business Leadership Academy?",
     answer: [
-      "Admission is demanding: each semester TEG awards 6 to 12 places in the YBLA. TEG selects solely on merit and aptitude assessment, without quotas. What matters is not your grade average alone, but whether TEG trusts you with a leadership role after your studies. Alongside your application, the selection process therefore includes an analytical and logical reasoning test and a case on a staff appraisal conversation. A letter of recommendation from an executive also helps.",
+      "Admission is demanding: each semester TEG awards 6 to 12 places in the Young Business Leadership Academy (YBLA). TEG selects solely on merit and aptitude assessment, without quotas. What matters is not your grade average alone, but whether TEG trusts you with a leadership role after your studies. Alongside your application, the selection process therefore includes an analytical and logical reasoning test and a case on a staff appraisal conversation. A letter of recommendation from an executive also helps.",
     ],
   },
   {
     group: "programme",
     question: "Is the YBLA free of charge, and is it worth the time it takes?",
     answer: [
-      "Participation in the YBLA is free of charge for those selected. It is supported by alumni who are now in top management. The only cost is the association’s membership fee of €30. It is a fine tradition that TEGlers later support the next generation themselves.",
+      "Participation in the Young Business Leadership Academy (YBLA) is free of charge for those selected. It is supported by alumni who are now in top management. The only cost is the association’s membership fee of €30. It is a fine tradition that TEGlers later support the next generation themselves.",
       "The commitment is real: for three semesters, 10 to 18 hours a week, in the evenings and on Saturdays, with fixed dates and a paper for which you work through the literature and interview four executives. Weekdays stay free during the day for your studies, lab courses or a working-student job. In return you receive a certificate attesting to your readiness to lead, and complete part of the leadership training you would otherwise take later alongside your job. On graduating you are a TEGler for life.",
     ],
   },
@@ -360,7 +360,7 @@ const faqsEn: FaqEntry[] = [
     group: "programme",
     question: "How does the Paper on a Management Topic work?",
     answer: [
-      "In the second semester of the YBLA you write a Paper on a Management Topic: an article of the kind you would read in a business newspaper. You choose the topic freely at the start of the semester, according to your interests. You work through the literature, develop an interview concept and interview four executives who lead at least a department, and so have managers reporting to them. In the article you combine your own text with quotes from these interviews. PhD holders read your paper, place it in context and assess it.",
+      "In the second semester of the Young Business Leadership Academy (YBLA) you write a Paper on a Management Topic: an article of the kind you would read in a business newspaper. You choose the topic freely at the start of the semester, according to your interests. You work through the literature, develop an interview concept and interview four executives who lead at least a department, and so have managers reporting to them. In the article you combine your own text with quotes from these interviews. PhD holders read your paper, place it in context and assess it.",
     ],
   },
   {
