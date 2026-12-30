@@ -28,6 +28,14 @@ const faqsDe: FaqEntry[] = [
     ],
   },
   {
+    question:
+      "Kann ich als Promovierender (PhD-Kandidat) oder Postdoc an der YBLA teilnehmen?",
+    answer: [
+      "Bis 2026 haben Promovierende und Postdocs regulär an der YBLA teilgenommen. Derzeit entsteht für sie ein eigenes Programm, die PhD Business Leadership Academy.",
+      "Für Bewerbungen in den Jahren 2027 und 2028 schreibst du als Promovierender oder Postdoc bitte direkt an jonathan.babelotzky@teg-ev.de. TEG nimmt sich die Zeit für ein persönliches Gespräch und bespricht mit dir, welcher Weg zu dir passt.",
+    ],
+  },
+  {
     question: "Wie angesehen ist TEG in der deutschen Wirtschaft?",
     answer: [
       "TEG genießt hohes Ansehen bei Führungskräften und in der Executive-Search-Szene, besonders in München. TEG ist seit 1986 privatwirtschaftlich getragen und an keine Universität gebunden. Deshalb ist der Name an den Hochschulen weniger präsent, dafür umso mehr dort, wo Führungspositionen besetzt werden. Zahlreiche Führungskräfte engagieren sich bei TEG als Referenten, Mentoren, im Beirat und im Kuratorium. Die Unabhängigkeit hat einen weiteren Vorteil: TEG wählt ausschließlich nach Leistung und Eignung aus.",
@@ -152,6 +160,13 @@ const faqsEn: FaqEntry[] = [
       "Yes, in your first two years of work. Before applying, look at all the workshop Saturdays under “Dates & Roadmap” and check whether you can attend every one of them. They are mandatory, and there are no alternative dates for them.",
       "Alongside a full-time position, TEG recommends taking on nothing further during the YBLA: no second training course, no self-employment, no major volunteering and no additional projects. In our experience a full-time job, the YBLA and a private life together already use up a person’s capacity. Anyone who goes beyond that risks overload over the 18 months of the YBLA.",
       "If you do not consider yourself to have above-average resilience, TEG recommends reducing your working hours to 35 or 32 a week during the YBLA where possible.",
+    ],
+  },
+  {
+    question: "Can I take part in the YBLA as a PhD candidate or postdoc?",
+    answer: [
+      "Until 2026, PhD candidates and postdocs took part in the YBLA as regular participants. A programme of their own is now being set up for them, the PhD Business Leadership Academy.",
+      "For applications in 2027 and 2028, please write directly to jonathan.babelotzky@teg-ev.de if you are a PhD candidate or postdoc. TEG takes the time for a personal conversation and discusses with you which path suits you.",
     ],
   },
   {
