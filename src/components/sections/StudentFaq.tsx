@@ -193,6 +193,17 @@ const faqsDe: FaqEntry[] = [
   },
   {
     group: "programme",
+    question:
+      "Wie lange dauert es nach dem Studium bis zur ersten Führungsposition im Mittelstand oder Konzern, und wie verkürzt die TEG diese Zeit für YBLA-Absolventen?",
+    answer: [
+      "In Deutschland dauert es im Durchschnitt rund acht bis neun Jahre. Nach einer Auswertung der Internationalen Arbeitsorganisation (ILO) und LinkedIn aus dem Jahr 2019 erreichen Frauen eine Führungsposition nach durchschnittlich 7,7 Jahren im Beruf, Männer nach 9,0 Jahren. Absolventen der Young Business Leadership Academy (YBLA) können diese Zeit auf drei Wegen verkürzen.",
+      "Erstens vermittelt die TEG ihre Absolventen aktiv. Die YBLA-Ausbildungsleitung und unsere Beiräte (selbst hochrangige Führungskräfte) empfehlen Absolventen für Einstiegspositionen mit Management-Perspektive, zum Beispiel als „Referent der Bereichsleitung“ (ein Bereichsleiter führt mehrere Abteilungsleiter, als Referent arbeitest du ihm oder ihr direkt zu).",
+      "Zweitens können YBLA-Absolventen nach dem Abschluss eine Teamleitung bei der TEG übernehmen. Das ist freiwillig und nicht garantiert. Als Teamleitung betreust und entwickelst du andere und kannst diese Führungserfahrung im Lebenslauf nachweisen, bevor du im Unternehmen zum ersten Mal Personalverantwortung übernimmst.",
+      "Drittens lernst du in der YBLA, aus welchen Gründen Unternehmen junge Menschen überdurchschnittlich schnell befördern. Dieses Wissen kommt aus erster Hand: von Führungskräften, die selbst über Beförderungen entscheiden.",
+    ],
+  },
+  {
+    group: "programme",
     question: "Wie läuft die Theoretische Arbeit zu einem Management-Thema ab?",
     answer: [
       "In der Young Business Leadership Academy (YBLA) schreibst du im zweiten Semester eine Theoretische Arbeit zu einem Management-Thema: einen Artikel, wie man ihn in einer Wirtschaftszeitung lesen würde. Das Thema wählst du zu Beginn des Semesters frei, nach deinem Interesse. Du arbeitest dich in die Literatur ein, entwickelst ein Interviewkonzept und führst Interviews mit vier Führungskräften, die mindestens eine Abteilung leiten, also selbst Führungskräfte unter sich haben. Im Artikel verbindest du deinen eigenen Text mit Zitaten aus diesen Interviews. Promovierte lesen deine Arbeit, ordnen sie ein und bewerten sie.",
@@ -376,6 +387,17 @@ const faqsEn: FaqEntry[] = [
       "Recruiters in companies know how student initiatives work: the work usually rests with the board, while the other members take part. They therefore read a board position as a sign of commitment and of willingness to lead, not as leadership experience. The YBLA documents more: the certificate assesses your performance and your readiness to lead and carries the signatures of several executives. You attach it to applications alongside your university degree.",
       "Before applying, however, a board position helps. TEG admits around 5% of applicants, and anyone who has led an initiative has shown that they take on responsibility. Please arrange the handover of your position in good time before the YBLA starts. TEG recommends no active involvement and no board position in a student initiative during the YBLA: in our experience your studies, a working-student job and the YBLA already use up a person’s capacity. Anyone who goes beyond that risks overload over the 18 months of the YBLA.",
       "A tip for anyone who wants to raise their chances of an exceptional career as far as possible: TEG offers YBLA graduates the chance to take on a team lead role after graduating. It is voluntary and not guaranteed, and only a few make use of it. As a team lead you supervise and develop others before you take on leadership responsibility in a company. Those who do it well have an advantage when starting their career: the heads of the YBLA programme and our advisory board members (senior executives themselves) regularly mention good team leads to other executives, and as a rule this leads to a first job with a management perspective, for example as “Referent der Bereichsleitung” (a divisional head leads several heads of department; as Referent you work directly for him or her).",
+    ],
+  },
+  {
+    group: "programme",
+    question:
+      "How long does it take after university to reach a first leadership position in a mid-sized company or a corporation, and how does TEG shorten this time for YBLA graduates?",
+    answer: [
+      "In Germany it takes around eight to nine years on average. According to an analysis by the International Labour Organization (ILO) and LinkedIn from 2019, women reach a leadership position after an average of 7.7 years in work, men after 9.0 years. Graduates of the Young Business Leadership Academy (YBLA) can shorten this time in three ways.",
+      "First, TEG actively places its graduates. The heads of the YBLA programme and our advisory board members (senior executives themselves) recommend graduates for entry positions with a management perspective, for example as “Referent der Bereichsleitung” (a divisional head leads several heads of department; as Referent you work directly for him or her).",
+      "Second, YBLA graduates can take on a team lead role at TEG after graduating. It is voluntary and not guaranteed. As a team lead you supervise and develop others and can show this leadership experience on your CV before you first take on responsibility for staff in a company.",
+      "Third, in the YBLA you learn the reasons why companies promote young people faster than average. This knowledge comes first-hand: from executives who decide on promotions themselves.",
     ],
   },
   {
