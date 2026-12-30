@@ -1627,7 +1627,13 @@ const SideOutline = ({
     ).flatMap((heading) => {
       const block = heading.parentElement;
       return block?.id
-        ? [{ block, href: `#${block.id}`, label: heading.textContent ?? "" }]
+        ? [
+            {
+              block,
+              href: `#${block.id}`,
+              label: heading.dataset.faqGroup ?? "",
+            },
+          ]
         : [];
     });
     setFaqGroups(groups.map(({ href, label }) => ({ href, label })));

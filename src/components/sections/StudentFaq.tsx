@@ -409,6 +409,13 @@ const toGroups = (entries: FaqEntry[]) =>
     entries: entries.filter((faq) => faq.group === group),
   }));
 
+// Kürzere Bezeichnungen für die Gliederung am Seitenrand, wo der Platz knapp
+// ist. Ohne Eintrag steht dort die Überschrift der Gruppe.
+const outlineTitles: Record<"de" | "en", Partial<Record<FaqGroup, string>>> = {
+  de: { business: "BWL, VWL, WiWi" },
+  en: {},
+};
+
 const faqs = {
   de: toGroups(faqsDe),
   en: toGroups(faqsEn),
@@ -477,7 +484,9 @@ export default function StudentFaq() {
             {faqs[lang].map(({ group, entries }) => (
               <div key={group} id={`faq-${group}`} className="scroll-mt-24">
                 <h3
-                  data-faq-group
+                  data-faq-group={
+                    outlineTitles[lang][group] ?? groupTitles[lang][group]
+                  }
                   className="mb-4 text-2xl font-bold tracking-tight text-[#0F2B57]"
                 >
                   {groupTitles[lang][group]}
