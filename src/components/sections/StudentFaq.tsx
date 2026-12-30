@@ -460,7 +460,7 @@ export default function StudentFaq() {
     <section
       id="faq"
       aria-labelledby="faq-title"
-      className="py-24 bg-slate-50 border-y border-slate-200 text-left"
+      className="scroll-mt-20 py-24 bg-slate-50 border-y border-slate-200 text-left"
     >
       <div className="container-custom">
         <div className="max-w-4xl">

@@ -168,6 +168,14 @@ const copy = {
       eventsText:
         "Du möchtest wissen, was die Unternehmensführungen deutscher Firmen heute bewegt? Bewirb dich für die Teilnahme bei einem unserer Events.",
       eventsLink: "Zum Event-Kalender",
+      outlineLabel: "Inhalt dieser Seite",
+      outline: [
+        ["#ybla", "Young Business Leadership Academy – Überblick"],
+        ["#referenten", "YBLA – Referenten"],
+        ["#programm", "YBLA – Programmaufbau"],
+        ["#termine", "YBLA – Termine & Roadmap"],
+        ["#faq", "YBLA – Häufige Fragen (FAQ)"],
+      ],
     },
     ybla: {
       label: "Unser Flaggschiff-Programm",
@@ -463,6 +471,14 @@ const copy = {
       eventsText:
         "Would you like to know what occupies the leadership of German companies today? Apply to attend one of our events.",
       eventsLink: "View the event calendar",
+      outlineLabel: "On this page",
+      outline: [
+        ["#ybla", "Young Business Leadership Academy – Overview"],
+        ["#referenten", "YBLA – Speakers"],
+        ["#programm", "YBLA – Programme structure"],
+        ["#termine", "YBLA – Dates & Roadmap"],
+        ["#faq", "YBLA – Frequently asked questions (FAQ)"],
+      ],
     },
     ybla: {
       label: "Our flagship programme",
@@ -889,11 +905,36 @@ const ForStudents: React.FC = () => {
               </a>
             </div>
           </div>
+          <nav
+            aria-label={t.intro.outlineLabel}
+            className="mt-14 border-t border-slate-200 pt-8"
+          >
+            <ul className="grid grid-cols-1 gap-x-10 gap-y-3 md:grid-cols-2">
+              {t.intro.outline.map(([href, label]) => (
+                <li key={href}>
+                  <a
+                    href={href}
+                    className="flex items-start gap-2 text-base font-medium text-[#0F2B57] hover:text-[#B7860B] transition-colors"
+                  >
+                    <ChevronRight
+                      size={16}
+                      aria-hidden="true"
+                      className="mt-1 shrink-0 text-[#B7860B]"
+                    />
+                    {label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
         </div>
       </section>
 
       {/* SEKTION 2: FLAGGSCHIFF-PROGRAMM */}
-      <section className="py-20 bg-slate-50 border-y border-slate-200">
+      <section
+        id="ybla"
+        className="scroll-mt-20 py-20 bg-slate-50 border-y border-slate-200"
+      >
         <div className="container-custom text-left">
           <div className="mb-12">
             <div className="flex items-center gap-4 mb-4">
@@ -950,7 +991,10 @@ const ForStudents: React.FC = () => {
       </section>
 
       {/* SEKTION: REFERENTEN */}
-      <section className="py-16 bg-white text-left">
+      <section
+        id="referenten"
+        className="scroll-mt-20 py-16 bg-white text-left"
+      >
         <div className="container-custom">
           <h2 className="text-2xl md:text-4xl font-bold uppercase tracking-tighter mb-10 leading-[1.1] text-[#0F2B57]">
             {t.speakers.label}
@@ -1031,7 +1075,10 @@ const ForStudents: React.FC = () => {
       </section>
 
       {/* SEKTION 5: ROADMAP */}
-      <section className="py-24 bg-white relative overflow-hidden text-left">
+      <section
+        id="termine"
+        className="scroll-mt-20 py-24 bg-white relative overflow-hidden text-left"
+      >
         <div className="absolute inset-0 flex items-center justify-center pointer-events-none z-0">
           <span className="text-[25vw] font-black uppercase tracking-tighter text-[#B7860B]/5 whitespace-nowrap text-left">
             YBLA
@@ -1600,7 +1647,10 @@ const ProgramTimeline = () => {
     }`;
 
   return (
-    <section className="py-24 md:py-32 bg-[#0A1628] text-white border-b border-white/5">
+    <section
+      id="programm"
+      className="scroll-mt-20 py-24 md:py-32 bg-[#0A1628] text-white border-b border-white/5"
+    >
       <div className="container-custom">
         <div>
           <div className="mb-12">
