@@ -52,6 +52,17 @@ const faqsDe: FaqEntry[] = [
   },
   {
     group: "commitment",
+    question:
+      "Sollte ich neben der YBLA Führungsverantwortung in einer studentischen Initiative übernehmen, etwa als Vorstand oder als Projektleiter einer studentischen Unternehmensberatung?",
+    answer: [
+      "Nein, das ist nicht nötig. Die Führungsverantwortung ist Teil der Young Business Leadership Academy (YBLA): Als Projektleiter organisierst du hauptverantwortlich eine Industrie-Konferenz für 80 bis 150 Top-Manager. Du wirbst dafür Sponsoring in Höhe von mehreren tausend Euro ein und gewinnst Manager, Diplomaten und Handelsvertreter als Referenten und Gäste.",
+      "Personalverantwortliche in Unternehmen wissen, wie studentische Initiativen arbeiten: Die Arbeit liegt meist beim Vorstand, die übrigen Mitglieder nehmen teil. Ein Vorstandsamt werten sie deshalb als Zeichen von Engagement und der Bereitschaft, Führung zu übernehmen, nicht als Führungserfahrung. Die YBLA belegt mehr: Das Abschlusszeugnis bewertet deine Leistungen und deine Führungsreife und trägt die Unterschriften mehrerer Führungskräfte. Du legst es Bewerbungen neben deinem Hochschulabschluss bei.",
+      "Führungserfahrung im eigentlichen Sinn kannst du nach dem Abschluss sammeln: Absolventen übernehmen bei der TEG als Teamleitung Verantwortung dafür, andere zu betreuen und zu entwickeln.",
+      "Vor der Bewerbung ist ein Vorstandsamt dagegen hilfreich. Die TEG nimmt rund 5 % der Bewerber auf, und wer eine Initiative geleitet hat, hat gezeigt, dass er Verantwortung übernimmt. Zum Start der YBLA sollte das Amt übergeben sein, denn Studium, Job und YBLA schöpfen die Kapazität aus.",
+    ],
+  },
+  {
+    group: "commitment",
     question: "Kann ich während der YBLA ein Vollzeit-Praktikum machen?",
     answer: [
       "Ja. Für das Semester, in dem du ein Vollzeit-Praktikum machst, empfiehlt die TEG, neben dem Praktikum und der Young Business Leadership Academy (YBLA) keine ECTS einzuplanen, also keine Lehrveranstaltungen und Prüfungen. Die Workshop-Samstage bleiben Pflicht. Prüfe vorab, ob du auch während des Praktikums an jedem dieser Termine kannst.",
@@ -226,6 +237,17 @@ const faqsEn: FaqEntry[] = [
       "Yes. Your studies, a working-student job of 20 hours a week and the Young Business Leadership Academy (YBLA) can be combined. Before applying, look at all the workshop Saturdays under “Dates & Roadmap” and check whether you can attend every one of them. TEG plans the supervision for the Industry Seminar and the Paper on a Management Topic around your job.",
       "Beyond that, TEG recommends taking on nothing further during the YBLA. This applies in particular to student initiatives: no active involvement and no board position during the YBLA. In our experience your studies, a working-student job and the YBLA already use up a person’s capacity. Anyone who goes beyond that risks overload over the 18 months of the YBLA.",
       "Some participants were admitted because, as board members of an initiative, they showed that they can lead. If that applies to you, please arrange the handover of your position in good time before the YBLA starts.",
+    ],
+  },
+  {
+    group: "commitment",
+    question:
+      "Should I take on a leadership role in a student initiative alongside the YBLA, for example as a board member or as a project lead in a student consultancy?",
+    answer: [
+      "No, there is no need. Leadership responsibility is part of the Young Business Leadership Academy (YBLA): as project lead you organise, with full responsibility, an industry conference for 80 to 150 top managers. You raise several thousand euros in sponsorship for it and win managers, diplomats and trade representatives as speakers and guests.",
+      "Recruiters in companies know how student initiatives work: the work usually rests with the board, while the other members take part. They therefore read a board position as a sign of commitment and of willingness to lead, not as leadership experience. The YBLA documents more: the certificate assesses your performance and your readiness to lead and carries the signatures of several executives. You attach it to applications alongside your university degree.",
+      "Leadership experience in the proper sense is something you can gain after graduating: graduates take on responsibility at TEG as team leads, supervising and developing others.",
+      "Before applying, however, a board position helps. TEG admits around 5% of applicants, and anyone who has led an initiative has shown that they take on responsibility. By the start of the YBLA the position should be handed over, because your studies, a job and the YBLA already use up your capacity.",
     ],
   },
   {
