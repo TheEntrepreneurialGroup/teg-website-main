@@ -40,7 +40,7 @@ const copy = {
       "9:30 bis 18:00 Uhr",
       "Oberpfaffenhofen bei München",
     ],
-    lede: "Ein Tag für die Menschen, die über Flotten, Triebwerke, Lieferketten und den Luftverkehrsstandort Deutschland entscheiden. Vier Keynotes, drei Panels und 13 kurze Industry Talks auf einer Bühne.",
+    lede: "Ein Tag für die Menschen, die über Flotten, Triebwerke, Lieferketten und den Luftverkehrsstandort Deutschland entscheiden. Vier Keynotes, drei Panels und 13 kurze Industry Briefings auf einer Bühne.",
     viewProgramme: "Zum Programm",
     becomePartner: "Als Partner mitwirken",
     partnerSubject: "Aviation Management Conference 2027: Partnerschaft",
@@ -49,7 +49,7 @@ const copy = {
       ["150–200", "Teilnehmende, Teilnahme auf Bewerbung"],
       [
         "20",
-        "Programmpunkte: 4\u00a0Keynotes, 3\u00a0Panels, 13\u00a0Industry\u00a0Talks",
+        "Programmpunkte: 4\u00a0Keynotes, 3\u00a0Panels, 13\u00a0Industry\u00a0Briefings",
       ],
       ["1", "Tag, eine Bühne"],
     ],
@@ -99,9 +99,9 @@ const copy = {
     ],
     programmeHeading: "Programm",
     programmeNote:
-      "Stand Dezember 2026. Die Themen stehen weitgehend, sechs Talk-Slots sind noch offen. Die Besetzung geben wir Ende Februar 2027 bekannt.",
+      "Stand Dezember 2026. Die Themen stehen weitgehend, sechs Briefing-Slots sind noch offen. Die Besetzung geben wir Ende Februar 2027 bekannt.",
     span: (from: string, to: string) => `${from} bis ${to} Uhr`,
-    kinds: { keynote: "Keynote", panel: "Panel", talks: "Industry Talks" },
+    kinds: { keynote: "Keynote", panel: "Panel", talks: "Industry Briefings" },
     talkLength: "je 10 Minuten",
     openSlots: { 1: "Ein offener Slot:", 2: "Zwei offene Slots:" },
     proposeTopic: "Thema einreichen",
@@ -114,7 +114,7 @@ const copy = {
         "Oberpfaffenhofen bei München. Den genauen Ort geben wir mit der Anmeldung bekannt.",
       ],
       ["Sprache", "Deutsch"],
-      ["Format", "Eine Bühne mit Keynotes, Panels und Industry Talks"],
+      ["Format", "Eine Bühne mit Keynotes, Panels und Industry Briefings"],
       [
         "Publikum",
         "150 bis 200 Teilnehmende, vor allem Führungskräfte aus Luftfahrtindustrie, Luftverkehr und Forschung, dazu Young Professionals",
@@ -132,8 +132,8 @@ const copy = {
     involveSpeakers: {
       title: "Für Referentinnen und Referenten",
       text: [
-        "Eine Keynote besteht aus etwa 20 Minuten Vortrag und 10 Minuten Fragen, ein Panel aus 30 Minuten Gespräch und 10 Minuten Fragen. Industry Talks dauern 10 Minuten. Thema und Zuschnitt stimmen wir vorab ab. Durch Panels und Fragerunden führen gebriefte Mitglieder der TEG.",
-        "Sechs Talk-Slots von je 10 Minuten halten wir für Einreichungen frei. Schreiben Sie uns Thema und Referentin oder Referent in wenigen Sätzen.",
+        "Eine Keynote besteht aus etwa 20 Minuten Vortrag und 10 Minuten Fragen, ein Panel aus 30 Minuten Gespräch und 10 Minuten Fragen. Industry Briefings dauern 10 Minuten. Thema und Zuschnitt stimmen wir vorab ab. Durch Panels und Fragerunden führen gebriefte Mitglieder der TEG.",
+        "Sechs Briefing-Slots von je 10 Minuten halten wir für Einreichungen frei. Schreiben Sie uns Thema und Referentin oder Referent in wenigen Sätzen.",
       ],
     },
     involvePartners: {
@@ -164,7 +164,7 @@ const copy = {
   },
   en: {
     when: ["3 June 2027", "9:30 am to 6:00 pm", "Oberpfaffenhofen near Munich"],
-    lede: "One day for the people who decide on fleets, engines, supply chains and Germany's future as an aviation location. Four keynotes, three panels and 13 short industry talks on one stage. The conference is held in German.",
+    lede: "One day for the people who decide on fleets, engines, supply chains and Germany's future as an aviation location. Four keynotes, three panels and 13 short industry briefings on one stage. The conference is held in German.",
     viewProgramme: "View programme",
     becomePartner: "Become a partner",
     partnerSubject: "Aviation Management Conference 2027: Partnership",
@@ -173,7 +173,7 @@ const copy = {
       ["150–200", "Participants, by application"],
       [
         "20",
-        "Sessions: 4\u00a0keynotes, 3\u00a0panels, 13\u00a0industry\u00a0talks",
+        "Sessions: 4\u00a0keynotes, 3\u00a0panels, 13\u00a0industry\u00a0briefings",
       ],
       ["1", "Day, one stage"],
     ],
@@ -223,9 +223,9 @@ const copy = {
     ],
     programmeHeading: "Programme",
     programmeNote:
-      "As of December 2026. Most topics are set; six talk slots are still open. Speakers will be announced at the end of February 2027.",
+      "As of December 2026. Most topics are set; six briefing slots are still open. Speakers will be announced at the end of February 2027.",
     span: (from: string, to: string) => `${from} to ${to}`,
-    kinds: { keynote: "Keynote", panel: "Panel", talks: "Industry talks" },
+    kinds: { keynote: "Keynote", panel: "Panel", talks: "Industry briefings" },
     talkLength: "10 minutes each",
     openSlots: { 1: "One open slot:", 2: "Two open slots:" },
     proposeTopic: "submit a topic",
@@ -238,7 +238,7 @@ const copy = {
         "Oberpfaffenhofen near Munich. The exact venue will be announced with registration.",
       ],
       ["Language", "German"],
-      ["Format", "One stage with keynotes, panels and industry talks"],
+      ["Format", "One stage with keynotes, panels and industry briefings"],
       [
         "Audience",
         "150 to 200 participants, mainly executives from the aviation industry, air transport and research, plus young professionals",
@@ -256,8 +256,8 @@ const copy = {
     involveSpeakers: {
       title: "For speakers",
       text: [
-        "A keynote is about 20 minutes of talk followed by 10 minutes of questions; a panel is 30 minutes of discussion followed by 10 minutes of questions. Industry talks last 10 minutes. We agree on topic and angle in advance. Panels and Q&A sessions are moderated by briefed TEG members.",
-        "We are keeping six talk slots of 10 minutes each open for submissions. Send us your topic and speaker in a few sentences.",
+        "A keynote is about 20 minutes of talk followed by 10 minutes of questions; a panel is 30 minutes of discussion followed by 10 minutes of questions. Industry briefings last 10 minutes. We agree on topic and angle in advance. Panels and Q&A sessions are moderated by briefed TEG members.",
+        "We are keeping six briefing slots of 10 minutes each open for submissions. Send us your topic and speaker in a few sentences.",
       ],
     },
     involvePartners: {

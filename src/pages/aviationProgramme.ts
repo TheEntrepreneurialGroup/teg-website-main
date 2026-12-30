@@ -4,7 +4,7 @@
  * kept open for submissions. Speakers follow at the end of February 2027, so
  * no session carries a name yet.
  *
- * Industry talks run 10 minutes: 5 from 11:40, 4 from 14:50, 4 from 16:35,
+ * Industry briefings run 10 minutes: 5 from 11:40, 4 from 14:50, 4 from 16:35,
  * each slot with 5 to 10 minutes to spare for changing over. The totals (13
  * talks, 20 sessions, 6 open) also stand in words in AviationConference.tsx:
  * in the lede, the key figures, the programme note and "Mitwirken".
@@ -28,7 +28,7 @@ export interface Session {
   start: string;
   kind: SessionKind;
   title: L;
-  /** The 10-minute talks in an "Industry Talks" slot, by title. */
+  /** The 10-minute talks in an "Industry Briefings" slot, by title. */
   talks?: L[];
   /** Further talks in the same slot still open for submissions. */
   openSlots?: 1 | 2;
@@ -50,7 +50,10 @@ export function formatTime(time: string, lang: PageLang): string {
   }`;
 }
 
-const INDUSTRY_TALKS: L = { de: "Industry Talks", en: "Industry talks" };
+const INDUSTRY_TALKS: L = {
+  de: "Industry Briefings",
+  en: "Industry briefings",
+};
 const COFFEE: L = { de: "Kaffee und Gespräche", en: "Coffee and conversation" };
 
 export const programme: ProgrammeBlock[] = [
