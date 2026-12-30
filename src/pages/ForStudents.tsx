@@ -117,7 +117,12 @@ const speakers = [
   },
 ];
 
-const officeHourLinks = ["https://luma.com/4v5gsewr"];
+// Online-Sprechstunden zur Bewerbung. `ends` ist das Ende des Termins; danach
+// verschwindet er von selbst. Die Beschriftungen stehen in gleicher Reihenfolge
+// in copy.*.intro.officeHourSlots.
+const officeHours = [
+  { href: "https://luma.com/4v5gsewr", ends: "2026-12-21T21:00:00+01:00" },
+];
 
 const copy = {
   de: {
@@ -163,6 +168,8 @@ const copy = {
       whatsapp: "WhatsApp-Gruppe mit regelmäßigen Infos für Studierende",
       whatsappLink: "Zur WhatsApp-Gruppe",
       officeHours: "Nächste Online-Sprechstunde zur Bewerbung",
+      officeHoursNone:
+        "Online-Sprechstunde zur Bewerbung: derzeit keine geplant",
       officeHourSlots: ["Mo., 21. Dezember, 20–21 Uhr"],
       eventsText:
         "Du möchtest wissen, was die Unternehmensführungen deutscher Firmen heute bewegt? Bewirb dich für die Teilnahme bei einem unserer Events.",
@@ -463,6 +470,8 @@ const copy = {
       whatsapp: "WhatsApp group with regular updates for students",
       whatsappLink: "Join the WhatsApp group",
       officeHours: "Next online office hours on the application",
+      officeHoursNone:
+        "Online office hours on the application: none planned at present",
       officeHourSlots: ["Mon, 21 December, 8–9 pm"],
       eventsText:
         "Would you like to know what occupies the leadership of German companies today? Apply to attend one of our events.",
@@ -734,6 +743,20 @@ const ForStudents: React.FC = () => {
   // Builds wäre sonst eingebrannt.
   const [nextRound, setNextRound] = useState<Date | null>(null);
   useEffect(() => setNextRound(nextYblaRound(new Date())), []);
+  // Erst im Browser auswerten, damit das vorgerenderte HTML nicht vom
+  // Build-Zeitpunkt abhängt. null = noch nicht ausgewertet; bis dahin und im
+  // vorgerenderten HTML steht "derzeit keine geplant".
+  const [upcomingOfficeHours, setUpcomingOfficeHours] = useState<
+    number[] | null
+  >(null);
+  useEffect(() => {
+    const now = Date.now();
+    setUpcomingOfficeHours(
+      officeHours.flatMap(({ ends }, i) =>
+        new Date(ends).getTime() > now ? [i] : [],
+      ),
+    );
+  }, []);
   const lastRound = lastYblaRound(yblaSemesters[0].kickoff);
   const showNextRound = nextRound !== null && nextRound < lastRound;
 
@@ -828,12 +851,14 @@ const ForStudents: React.FC = () => {
                     <Video size={20} className="text-[#B7860B]" />
                   </span>
                   <span>
-                    {t.intro.officeHours}
+                    {upcomingOfficeHours?.length
+                      ? t.intro.officeHours
+                      : t.intro.officeHoursNone}
                     <span className="mt-1 flex flex-col gap-1">
-                      {officeHourLinks.map((href, i) => (
+                      {upcomingOfficeHours?.map((i) => (
                         <a
-                          key={href}
-                          href={href}
+                          key={officeHours[i].href}
+                          href={officeHours[i].href}
                           target="_blank"
                           rel="noopener noreferrer"
                           className="flex items-center gap-1 text-[#B7860B] hover:text-[#0F2B57] text-xs font-bold uppercase tracking-[0.2em] transition-colors"
