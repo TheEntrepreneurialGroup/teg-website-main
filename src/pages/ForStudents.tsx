@@ -1600,9 +1600,9 @@ const HeroAnnotations = () => {
 
 /*
  * Fester Weg zur Bewerbung überall dort, wo die Gliederung am Rand keinen Platz
- * hat (unter 1700 px): auf dem Handy als Leiste am unteren Rand, ab Tablet als
- * Schaltfläche unten rechts. Wer genug gelesen hat, muss nicht suchen. Sie
- * erscheint, sobald die Gliederung im Kurzüberblick aus dem Bild gescrollt ist.
+ * hat (unter 1700 px): eine schmale Leiste direkt unter der Navigation. Oben,
+ * weil eine Leiste am unteren Rand beim Lesen stört. Sie erscheint, sobald die
+ * Gliederung im Kurzüberblick aus dem Bild gescrollt ist.
  */
 const MobileApplyBar = ({
   anchorRef,
@@ -1630,13 +1630,13 @@ const MobileApplyBar = ({
       rel="noopener noreferrer"
       aria-hidden={!visible}
       tabIndex={visible ? undefined : -1}
-      className={`fixed inset-x-0 bottom-0 z-40 flex items-center justify-center gap-3 bg-[#0F2B57] px-4 pb-[calc(14px+env(safe-area-inset-bottom))] pt-[14px] text-xs font-bold uppercase tracking-[0.2em] text-white shadow-[0_-4px_16px_rgba(15,43,87,0.18)] transition-[opacity,transform] duration-300 motion-reduce:transition-none md:inset-x-auto md:bottom-6 md:right-6 md:rounded-sm md:px-6 md:pb-[14px] md:shadow-lg min-[1700px]:hidden ${
+      className={`fixed inset-x-0 top-[var(--site-nav-h)] z-40 flex items-center justify-center gap-2 border-b border-slate-200 bg-white/95 px-4 py-[9px] text-[11px] font-bold uppercase tracking-[0.2em] text-[#0F2B57] backdrop-blur-sm transition-[opacity,transform] duration-300 motion-reduce:transition-none min-[1700px]:hidden ${
         visible
           ? "translate-y-0 opacity-100"
-          : "pointer-events-none translate-y-full opacity-0"
+          : "pointer-events-none -translate-y-full opacity-0"
       }`}
     >
-      {label} <ArrowRight size={16} className="text-[#B7860B]" />
+      {label} <ArrowRight size={14} className="text-[#B7860B]" />
     </a>
   );
 };
